@@ -1,0 +1,9 @@
+[
+ {"slug":"geloof-in-jezelf","title":"Geloof in jezelf","tagline":"Durven beginnen, je eigen kwaliteiten zien en achter jezelf blijven staan.","ages":"8-10,10-12","price_cents":750,"tool_name":"Het Krachtkompas","tool_icon":"kompas","color":"#7B61FF"},
+ {"slug":"jouw-kracht-van-binnen","title":"Jouw kracht van binnen","tagline":"Wat je aandacht geeft, groeit. Positief tegen jezelf praten en een eerste stap zetten.","ages":"8-10,10-12","price_cents":750,"tool_name":"De Mogelijkheidsvonk","tool_icon":"vonk","color":"#F5A623"},
+ {"slug":"ik-blijf-mezelf","title":"Ik blijf mezelf","tagline":"Niet alles gaat over jou. Jezelf blijven, ook als anderen iets vinden.","ages":"8-10,10-12","price_cents":750,"tool_name":"De Eigen Ster","tool_icon":"ster","color":"#FF6B5B"},
+ {"slug":"wat-zie-je","title":"Wat zie je?","tagline":"Kijk naar het hele plaatje. Een gedachte is nog geen feit.","ages":"8-10,10-12","price_cents":750,"tool_name":"De Verrekijker","tool_icon":"verrekijker","color":"#2F8FE8"},
+ {"slug":"wat-doe-jij","title":"Wat doe jij?","tagline":"Zie de ander. Ontdek hoe jouw keuzes het verschil maken.","ages":"8-10,10-12","price_cents":750,"tool_name":"De Verschilmaker","tool_icon":"speldje","color":"#E8508A"},
+ {"slug":"wie-bepaalt-jouw-richting","title":"Wie bepaalt jouw richting?","tagline":"Stevig staan, slim volgen en zelf richting geven in een groep.","ages":"8-10,10-12","price_cents":750,"tool_name":"De Richtingwijzer","tool_icon":"wegwijzer","color":"#19B5A5"},
+ {"slug":"van-idee-naar-iets-bijzonders","title":"Van idee naar iets bijzonders","tagline":"Ondernemen voor kids: van probleem naar idee, met waarde, kosten en winst.","ages":"10-12","price_cents":750,"tool_name":"De Ideebouwer","tool_icon":"lamp","color":"#FF8A3D"}
+]
