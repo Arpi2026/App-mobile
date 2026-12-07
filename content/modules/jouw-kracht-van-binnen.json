@@ -1,0 +1,1443 @@
+{
+ "title": "Jouw kracht van binnen",
+ "chapters": [
+  {
+   "title": "Wat je aandacht geeft, groeit",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Jouw kracht van binnen"
+    },
+    {
+     "type": "p",
+     "html": "Er zit zoveel in jou om te ontdekken. Ideeën die je nog gaat krijgen. Dingen die je nog gaat leren. En dromen waarvan je benieuwd bent hoe je ze waar kunt maken."
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft niet alles al te kunnen. Je mag beginnen, oefenen, hulp vragen en onderweg steeds meer ontdekken van jouw kracht."
+    },
+    {
+     "type": "p",
+     "html": "In deze les ontdek je hoe je jezelf kunt aanmoedigen, hoe je hoofd en lichaam samenwerken en hoe een kleine stap iets groots in beweging kan zetten. Je leert aandacht geven aan wat mooi is en vertrouwen op wat er voor jou mogelijk is."
+    },
+    {
+     "type": "p",
+     "html": "Jij bent waardevol. Jouw ideeën verdienen een kans. En je mag met vertrouwen uitkijken naar wat er nog komt."
+    },
+    {
+     "type": "p",
+     "html": "Bij vragen kies je eerst zelf. Daarna open je de uitleg bij beide keuzes. Bij de proefjes volg je de stappen. Je krijgt geen cijfer en hoeft niets persoonlijks op te schrijven."
+    },
+    {
+     "type": "h",
+     "text": "Op zoek naar paars"
+    },
+    {
+     "type": "p",
+     "html": "Voor dit proefje kijk je naar de kamer om je heen. Je hoeft niets aan te raken of te pakken."
+    },
+    {
+     "type": "sub",
+     "text": "Stap 1: zoek paarse dingen"
+    },
+    {
+     "type": "p",
+     "html": "Kijk ongeveer twintig seconden om je heen. Zoek naar paarse dingen en probeer ze te onthouden. Zie je geen paars? Zoek dan naar blauw."
+    },
+    {
+     "type": "sub",
+     "text": "Stap 2: en de groene dingen?"
+    },
+    {
+     "type": "p",
+     "html": "Sluit even je ogen of kijk naar je handen. Welke groene dingen heb je net gezien? Probeer ze te herinneren zonder opnieuw rond te kijken."
+    },
+    {
+     "type": "sub",
+     "text": "Stap 3: kijk nu naar groen"
+    },
+    {
+     "type": "p",
+     "html": "Kijk weer rond. Hoeveel groene dingen kun je vinden? Je hoeft het aantal niet in te vullen."
+    },
+    {
+     "type": "sub",
+     "text": "Wat je zoekt, valt je meer op"
+    },
+    {
+     "type": "p",
+     "html": "De groene dingen waren er net ook. Maar jij zocht naar paars of blauw. Daardoor vielen die kleuren je meer op. Misschien had jij groen ook al gezien; je aandacht hoeft niet bij iedereen hetzelfde te werken. Zo werkt het ook met fijne momenten. Als je erop let, merk je bijvoorbeeld eerder dat iemand je helpt, dat je plezier hebt of dat je iets nieuws hebt geleerd."
+    },
+    {
+     "type": "h",
+     "text": "Een moment of de hele dag?"
+    },
+    {
+     "type": "p",
+     "html": "Jay heeft een gezellige schooldag. Hij lacht met zijn vrienden en speelt fijn buiten. Tijdens rekenen krijgt hij op zijn kop: hij heeft zijn schrift niet gebruikt om de sommen uit te werken."
+    },
+    {
+     "type": "p",
+     "html": "Jay baalt. De rest van de dag blijft hij eraan denken. Thuis zegt hij: “Het was een stomme dag.”"
+    },
+    {
+     "type": "q",
+     "id": "O01",
+     "prompt": "Wat kan Jay óók denken als hij terugkijkt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ik baal van dat moment. Maar ik heb ook iets geleerd: als ik de stappen opschrijf, kan ik de sommen makkelijker maken. Morgen ga ik dat oefenen.",
+       "explanation": "Jay mag ervan balen. Door te kijken naar wat hij heeft geleerd, ontdekt hij bovendien hoe hij zichzelf morgen kan helpen. Dat geeft hem iets om mee verder te gaan."
+      },
+      {
+       "key": "B",
+       "text": "Omdat ik op mijn kop kreeg, was de hele dag verpest.",
+       "explanation": "Dat ene moment kreeg veel ruimte in Jays gedachten. Maar het lachen en buitenspelen waren er óók. Hij hoeft die fijne momenten niet kwijt te raken doordat hij ergens van baalt."
+      }
+     ],
+     "takeaway": "Geef aandacht aan wat je helpt groeien: wat was fijn, wat heb je geleerd en wat kun je daarmee doen?"
+    },
+    {
+     "type": "h",
+     "text": "Hoe was de middag?"
+    },
+    {
+     "type": "p",
+     "html": "Twee kinderen hebben meegedaan aan een sportactiviteit. Na afloop vraagt iemand: “Hoe was het?”"
+    },
+    {
+     "type": "p",
+     "html": "Het eerste kind zegt: “Het was best moeilijk. Ik verstapte me en dat deed pijn.”"
+    },
+    {
+     "type": "p",
+     "html": "Het tweede zegt: “Het was zo leuk! Ik heb kinderen leren kennen, we hebben geoefend en veel gelachen. Ik verstapte me ook even, maar daarna kon ik weer meedoen.”"
+    },
+    {
+     "type": "q",
+     "id": "O02",
+     "prompt": "Hoe kan het dat ze dezelfde middag anders beschrijven?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een van de kinderen vertelt het verkeerd.",
+       "explanation": "Ze vertellen allebei over iets wat echt gebeurde. De pijn was echt en het plezier was ook echt. Een fijne terugblik betekent niet dat je pijn hoeft te verbergen."
+      },
+      {
+       "key": "B",
+       "text": "Ze geven aandacht aan verschillende dingen die zijn gebeurd.",
+       "explanation": "Het eerste kind denkt vooral aan het moeilijke moment. Het tweede geeft ook veel aandacht aan het plezier, het oefenen en de andere kinderen."
+      }
+     ],
+     "takeaway": "De leuke dingen verdienen óók een plek. Als je die bewust opmerkt, kun je ze beter onthouden."
+    }
+   ]
+  },
+  {
+   "title": "Je bent sterker dan je denkt",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Dat durf ik nooit"
+    },
+    {
+     "type": "p",
+     "html": "Noor wil iets vertellen tijdens de kinderraad. Daar mogen kinderen ideeën geven om hun school leuker te maken. Voor een groep praten vindt ze spannend."
+    },
+    {
+     "type": "p",
+     "html": "“Ik durf dit niet,” zegt ze."
+    },
+    {
+     "type": "q",
+     "id": "O03",
+     "prompt": "Betekent dit dat Noor haar idee niet kan laten horen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Dat weten we nog niet.",
+       "explanation": "Noor vraagt of een vriendin naast haar wil staan. Ze schrijft haar eerste zin op een kaartje. Haar hart klopt snel, maar ze begint: “Ik heb een idee voor het schoolplein.” Ze kan iets spannend vinden en het met hulp toch doen."
+      },
+      {
+       "key": "B",
+       "text": "Ja, dat kan ze niet.",
+       "explanation": "Noors gedachte vertelt dat ze spanning voelt. Ze vertelt nog niet wat er mogelijk wordt met oefenen, een kaartje of iemand naast haar. Ze hoeft niet eerst alle spanning kwijt te zijn."
+      }
+     ],
+     "takeaway": "Soms ontdek je jouw moed pas wanneer je jezelf de kans geeft om te beginnen."
+    },
+    {
+     "type": "h",
+     "text": "Eén stap zet iets in beweging"
+    },
+    {
+     "type": "p",
+     "html": "Sem wil een eigen stripboek maken. Hij ziet het al voor zich: een grappige held, vreemde uitvindingen en een groot avontuur."
+    },
+    {
+     "type": "p",
+     "html": "Maar dan denkt hij aan al die bladzijden. “Dat kan ik nooit.” Hij legt zijn potlood weg."
+    },
+    {
+     "type": "q",
+     "id": "O04",
+     "prompt": "Moet Sem nu al een heel stripboek kunnen maken om te beginnen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, hij moet het hele boek al kunnen maken.",
+       "explanation": "Sem hoeft nog niet te weten hoe iedere bladzijde eruitziet. Door meteen het hele boek te willen overzien, lijkt beginnen veel moeilijker."
+      },
+      {
+       "key": "B",
+       "text": "Nee, hij kan met één vakje beginnen.",
+       "explanation": "Sem tekent één vakje. Zijn held heeft schoenen uitgevonden die alleen achteruit lopen. Hij lacht en bedenkt het volgende vakje. Tijdens het tekenen leert hij bij. Na een paar weken ligt er een kort stripboek. Zijn stripboek."
+      }
+     ],
+     "takeaway": "Een kleine eerste stap kan je verder brengen dan je nu denkt. Je kunt onderweg leren."
+    },
+    {
+     "type": "h",
+     "text": "Je kon het al eerder leren"
+    },
+    {
+     "type": "p",
+     "html": "Lina wil leren skeeleren. Haar broer rijdt soepel over het plein."
+    },
+    {
+     "type": "p",
+     "html": "“Jij kunt dat gewoon. Ik niet,” zegt ze."
+    },
+    {
+     "type": "p",
+     "html": "Haar broer laat een oud filmpje zien. Daarop houdt hij met knikkende knieën het hek vast."
+    },
+    {
+     "type": "q",
+     "id": "O05",
+     "prompt": "Wat ontdekt Lina door dat filmpje?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Haar broer kon het ook niet meteen.",
+       "explanation": "Lina zag eerst alleen wat haar broer nú kan. Het oefenen daarvoor had ze niet gezien. Ze denkt aan leren fietsen: eerst hield papa haar vast, later fietste ze zelf de straat uit."
+      },
+      {
+       "key": "B",
+       "text": "Haar broer heeft het nooit hoeven leren.",
+       "explanation": "Het filmpje laat juist zien dat hij moest leren. Ook bij iemand die ergens goed in is, kan het begin onhandig zijn geweest."
+      }
+     ],
+     "takeaway": "Ik heb al eerder iets moeilijks geleerd. Ik mag mezelf nu ook de tijd geven."
+    },
+    {
+     "type": "h",
+     "text": "Ik durf niet!"
+    },
+    {
+     "type": "p",
+     "html": "Finn gaat voor het eerst binnen skydiven. In een grote, doorzichtige ruimte blaast lucht zo hard omhoog dat je erop kunt zweven. Een trainer blijft bij hem om te helpen."
+    },
+    {
+     "type": "p",
+     "html": "Finn heeft er de hele week zin in. Maar nu hij de lucht hoort, denkt hij: “Dat kan ik niet!”"
+    },
+    {
+     "type": "p",
+     "html": "De trainer oefent zijn houding met hem. “Goed zo. Ik help je zo bij het zweven.”"
+    },
+    {
+     "type": "q",
+     "id": "O06",
+     "prompt": "Weet Finn door zijn angst zeker dat hij het niet kan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, angst betekent dat hij het niet kan.",
+       "explanation": "Angst kan vertellen dat iets spannend voelt. Het is geen voorspelling van alles wat Finn met voorbereiding en begeleiding kan leren."
+      },
+      {
+       "key": "B",
+       "text": "Nee, hij vindt het spannend en heeft het nog niet geprobeerd.",
+       "explanation": "Finn wil het proberen. Hij luistert naar de trainer en gaat met hulp naar binnen. Eerst houdt de trainer hem vast. Daarna kan Finn zijn houding zelf vasthouden. Hij zweeft en lacht."
+      }
+     ],
+     "takeaway": "Je kunt spanning voelen en met goede begeleiding een stap proberen. Je mag vragen stellen en aangeven wanneer je wilt stoppen. Veiligheidsaanwijzingen volg je altijd."
+    },
+    {
+     "type": "h",
+     "text": "Denzel Dumfries: anderen zagen het nog niet"
+    },
+    {
+     "type": "p",
+     "html": "Denzel Dumfries droomde ervan om voor het Nederlands elftal te spelen toen hij nog bij een amateurclub voetbalde. Dat is een club waar hij toen niet als betaalde profvoetballer speelde."
+    },
+    {
+     "type": "p",
+     "html": "Er waren mensen die hem om die droom uitlachten. Toch bleef hij zich ontwikkelen. Later speelde hij daadwerkelijk voor Oranje, op Europese kampioenschappen en wereldkampioenschappen."
+    },
+    {
+     "type": "q",
+     "id": "O07",
+     "prompt": "Wisten de mensen die Denzel uitlachten zeker wat hij later zou kunnen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, dat konden ze toen al weten.",
+       "explanation": "Zij konden zijn toekomst niet kennen. Een mening over hoe je vandaag speelt is geen vaststaand oordeel over alles wat je nog kunt leren."
+      },
+      {
+       "key": "B",
+       "text": "Nee, ze zagen nog niet wat hij kon worden.",
+       "explanation": "Denzel bleef oefenen en stappen zetten. Hij gaf zijn eigen doel ruimte, ook toen andere mensen dat nog niet voor zich zagen."
+      }
+     ],
+     "takeaway": "Een ander hoeft jouw mogelijkheden nog niet te zien voordat jij erin mag geloven. Luister naar tips die je helpen groeien; “jij kunt dat nooit” bepaalt jouw toekomst niet."
+    },
+    {
+     "type": "h",
+     "text": "Boyan Slat: hoe kan het anders?"
+    },
+    {
+     "type": "p",
+     "html": "De Nederlandse Boyan Slat zag als zestienjarige tijdens het duiken veel plastic in zee. Hij vroeg zich af: waarom ruimen we dat niet op?"
+    },
+    {
+     "type": "p",
+     "html": "Hij onderzocht waarom dat zo moeilijk werd gevonden en testte ideeën. Zijn idee groeide uit tot The Ocean Cleanup: een organisatie die systemen maakt om plastic uit oceanen en rivieren te halen."
+    },
+    {
+     "type": "q",
+     "id": "O08",
+     "prompt": "Wat deed Boyan toen hij ontdekte hoeveel problemen er waren?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Hij onderzocht hoe het anders kon.",
+       "explanation": "Boyan begon met een vraag, deed onderzoek en probeerde ideeën uit. Later kwamen er mensen bij die met hem verder werkten. Hij hoefde niet alles alleen te weten."
+      },
+      {
+       "key": "B",
+       "text": "Hij besloot dat niemand er iets aan kon doen.",
+       "explanation": "Dat iets moeilijk is, vertelt nog niet welke nieuwe oplossing je kunt ontdekken. Boyan nam de problemen serieus en ging juist onderzoeken wat kon werken."
+      }
+     ],
+     "takeaway": "Je hoeft niet alle antwoorden te hebben om aan een groot idee te beginnen."
+    }
+   ]
+  },
+  {
+   "title": "Hoe praat je tegen jezelf?",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Woorden om mee te beginnen"
+    },
+    {
+     "type": "p",
+     "html": "Affirmaties zijn zinnen waarmee je jezelf aanmoedigt en herinnert aan je eigen kracht. Zoals een goede vriend dat zou doen."
+    },
+    {
+     "type": "p",
+     "html": "Lees elke kaart. Lees de zin rustig. Je mag hem zachtjes of in je hoofd zeggen."
+    },
+    {
+     "type": "sub",
+     "text": "Voordat je iets spannends doet"
+    },
+    {
+     "type": "p",
+     "html": "“Ik geloof in mezelf. Ik adem rustig en zet de eerste stap.”"
+    },
+    {
+     "type": "sub",
+     "text": "Als je wakker wordt"
+    },
+    {
+     "type": "p",
+     "html": "“Vandaag geef ik mezelf de ruimte om te ontdekken, te leren en plezier te maken.”"
+    },
+    {
+     "type": "sub",
+     "text": "Als je iets nieuws leert"
+    },
+    {
+     "type": "p",
+     "html": "“Ik hoef het nog niet te kunnen. Met elke keer oefenen word ik handiger.”"
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft je niet meteen anders te voelen. Je mag jezelf vriendelijk blijven toespreken."
+    },
+    {
+     "type": "h",
+     "text": "Jij staat aan jouw kant"
+    },
+    {
+     "type": "p",
+     "html": "Je kunt jezelf woorden geven die helpen om verder te kijken en jouw eigen weg te volgen. Lees de vier kaarten."
+    },
+    {
+     "type": "sub",
+     "text": "Als je jouw idee wilt vertellen"
+    },
+    {
+     "type": "p",
+     "html": "“Mijn ideeën zijn het waard om te delen. Misschien begint hier iets moois.”"
+    },
+    {
+     "type": "sub",
+     "text": "Als iets anders loopt dan je wilde"
+    },
+    {
+     "type": "p",
+     "html": "“Ik kan opnieuw kijken. Welke andere manier kan ik proberen?”"
+    },
+    {
+     "type": "sub",
+     "text": "Als iemand zegt dat jij iets niet kunt"
+    },
+    {
+     "type": "p",
+     "html": "“Die ander weet nog niet wat ik allemaal kan leren. Ik blijf in mezelf geloven.”"
+    },
+    {
+     "type": "sub",
+     "text": "Als je jezelf vergelijkt"
+    },
+    {
+     "type": "p",
+     "html": "“Ik mag mijn eigen weg volgen. Er zit zoveel in mij om te ontdekken.”"
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft je niet meteen anders te voelen. Je mag jezelf vriendelijk blijven toespreken."
+    },
+    {
+     "type": "h",
+     "text": "Mooie woorden voor jezelf"
+    },
+    {
+     "type": "p",
+     "html": "Ook als je even niet blij of zeker bent, blijf je even waardevol. Deze woorden mag je meenemen. Lees de drie kaarten."
+    },
+    {
+     "type": "sub",
+     "text": "Als je iets deed waar je tegenop zag"
+    },
+    {
+     "type": "p",
+     "html": "“Ik heb mezelf een kans gegeven. Daar ben ik trots op!”"
+    },
+    {
+     "type": "sub",
+     "text": "Als je gaat slapen"
+    },
+    {
+     "type": "p",
+     "html": "“Morgen wordt een fijne dag. Ik kijk uit naar de mooie dingen die ik ga beleven.”"
+    },
+    {
+     "type": "sub",
+     "text": "Gewoon, iedere dag"
+    },
+    {
+     "type": "p",
+     "html": "“Ik ben een mooi mens. Ik ben waardevol. Mooie dingen zijn ook voor mij mogelijk.”"
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft je niet meteen anders te voelen. Je mag jezelf vriendelijk blijven toespreken."
+    }
+   ]
+  },
+  {
+   "title": "Je hoofd en lichaam werken samen",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "De citroen die er niet is"
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft voor dit proefje niets te eten. Je gebruikt alleen jouw gedachten."
+    },
+    {
+     "type": "sub",
+     "text": "Stel je dit eens voor"
+    },
+    {
+     "type": "p",
+     "html": "Je houdt een gele citroen vast. Je snijdt hem doormidden. Er komt sap uit. Je brengt een partje naar je mond en neemt in gedachten een hap van het zure vruchtvlees."
+    },
+    {
+     "type": "sub",
+     "text": "Merk je iets in je mond?"
+    },
+    {
+     "type": "p",
+     "html": "Misschien komt er speeksel of trekt je mond samen. Misschien merk je niets. Beide kunnen. Je hoeft niets in te vullen."
+    },
+    {
+     "type": "sub",
+     "text": "Denken kan je lichaam laten reageren"
+    },
+    {
+     "type": "p",
+     "html": "Er was geen echte citroen. Toch kan alleen het denken eraan al een reactie in je mond oproepen. Niet iedereen reageert hetzelfde. Als je iets spannend vindt, kun je je voeten op de grond voelen, je schouders laten zakken en rustig in- en uitademen, zonder te forceren."
+    },
+    {
+     "type": "p",
+     "html": "<strong>Ik neem de tijd. Ik mag rustig beginnen.</strong>"
+    },
+    {
+     "type": "h",
+     "text": "De spanning loslaten"
+    },
+    {
+     "type": "p",
+     "html": "Soms trek je bij spanning je schouders op of knijp je je handen dicht. Met dit proefje ontdek je het verschil tussen aanspannen en loslaten."
+    },
+    {
+     "type": "sub",
+     "text": "Even aanspannen"
+    },
+    {
+     "type": "p",
+     "html": "Maak je handen stevig dicht, zonder pijn, en trek je schouders op. Houd dit drie tellen vast. Doe alleen mee als dit prettig voelt. Je mag ook alleen de uitleg lezen."
+    },
+    {
+     "type": "sub",
+     "text": "Laat maar los"
+    },
+    {
+     "type": "p",
+     "html": "Laat je handen los. Laat je schouders zakken en adem rustig uit. Voelt je lichaam meer ontspannen of merk je weinig verschil? Beide kunnen."
+    },
+    {
+     "type": "sub",
+     "text": "Opmerken helpt"
+    },
+    {
+     "type": "p",
+     "html": "Soms span je spieren aan als je iets spannend vindt. Door dat op te merken, kun je ze bewust weer loslaten. Misschien voel je meteen verschil, misschien maar een beetje."
+    },
+    {
+     "type": "p",
+     "html": "Je kunt dit proberen voor een toets, voordat je het veld op gaat of wanneer je voor een groep gaat staan."
+    },
+    {
+     "type": "p",
+     "html": "<strong>Schouders los. Handen ontspannen. Rustig ademen. Ik ben klaar voor mijn eerste stap.</strong>"
+    },
+    {
+     "type": "h",
+     "text": "Je hart maakt zich klaar"
+    },
+    {
+     "type": "p",
+     "html": "Bo staat klaar voor een wedstrijd. Zijn hart klopt sneller en hij voelt kriebels in zijn buik."
+    },
+    {
+     "type": "p",
+     "html": "“O nee,” denkt hij. “Dit gaat vast mis.”"
+    },
+    {
+     "type": "p",
+     "html": "Zijn trainer zegt: “Je lichaam maakt zich klaar om in actie te komen. Je hart klopt ook sneller als je rent of heel enthousiast bent.”"
+    },
+    {
+     "type": "q",
+     "id": "O09",
+     "prompt": "Betekent een snelle hartslag dat Bo het niet kan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, daardoor weet hij dat het misgaat.",
+       "explanation": "Zijn hartslag voorspelt niet hoe de wedstrijd gaat. Bo kan kriebels voelen én goed spelen. Hij hoeft niet te wachten tot zijn lichaam helemaal stil is."
+      },
+      {
+       "key": "B",
+       "text": "Nee, zijn lichaam reageert op de spanning.",
+       "explanation": "Bo zet zijn voeten stevig neer, ademt rustig uit en kijkt waar hij straks naartoe wil. Hij zegt: “Ik voel spanning en ik ben klaar om te beginnen.”"
+      }
+     ],
+     "takeaway": "Mijn hart klopt snel. Ik kan rustig mijn eerste stap zetten."
+    }
+   ]
+  },
+  {
+   "title": "Zie het voor je. Verwacht iets moois.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Dezelfde uitnodiging"
+    },
+    {
+     "type": "p",
+     "html": "Alex en Robin zijn uitgenodigd voor een verjaardagsfeest. Ze kennen alleen de jarige."
+    },
+    {
+     "type": "p",
+     "html": "Alex denkt: “Ik moet zorgen dat iedereen mij leuk vindt. Anders hoor ik er niet bij.”"
+    },
+    {
+     "type": "p",
+     "html": "Robin gaat ervan uit: “Ik ben uitgenodigd. Ik hoor erbij. Dit wordt gezellig.”"
+    },
+    {
+     "type": "q",
+     "id": "O10",
+     "prompt": "Wie kan waarschijnlijk makkelijker ontspannen en zichzelf zijn?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Alex, die steeds kijkt of iedereen hem leuk vindt.",
+       "explanation": "Alex is bezig te controleren: lachen ze om mijn grap? Vinden ze mij leuk? Dat kan het moeilijker maken om gewoon mee te doen en te genieten."
+      },
+      {
+       "key": "B",
+       "text": "Robin, die ervan uitgaat dat er al een plek is.",
+       "explanation": "Robin hoeft niet eerst te bewijzen dat er een plek is. Vanuit dat vertrouwen kijkt Robin rond, praat met kinderen en doet mee."
+      }
+     ],
+     "takeaway": "Je mag een situatie ingaan vanuit: er is ruimte voor mij. Dat kan veranderen hoe je je voelt en wat je doet."
+    },
+    {
+     "type": "h",
+     "text": "Was Alex ook welkom?"
+    },
+    {
+     "type": "p",
+     "html": "Alex was net als Robin uitgenodigd voor het feest."
+    },
+    {
+     "type": "q",
+     "id": "O11",
+     "prompt": "Moest Alex eerst zorgen dat iedereen hem leuk vond om welkom te zijn?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, Alex was ook uitgenodigd.",
+       "explanation": "Alex was al welkom. Hij hoefde niet eerst grappig of stoer te doen. Hij mocht gewoon zichzelf zijn en meedoen."
+      },
+      {
+       "key": "B",
+       "text": "Ja, hij moest eerst grappig of stoer genoeg zijn.",
+       "explanation": "Alex hoefde zijn uitnodiging niet nog te verdienen. Ieders reacties controleren was niet nodig om een plek te mogen innemen."
+      }
+     ],
+     "takeaway": "Je hoeft niet eerst iemand anders te worden om erbij te mogen horen."
+    },
+    {
+     "type": "h",
+     "text": "Waarom zou dat niet voor jou kunnen?"
+    },
+    {
+     "type": "p",
+     "html": "Mila leest een boek dat ze geweldig vindt. “Ik zou later ook zo’n boek willen maken.”"
+    },
+    {
+     "type": "p",
+     "html": "“Waarom later?” vraagt haar broer."
+    },
+    {
+     "type": "p",
+     "html": "“Omdat boeken worden geschreven door mensen die dat kunnen.”"
+    },
+    {
+     "type": "p",
+     "html": "“Hadden die hun eerste boek al geschreven voordat ze begonnen?”"
+    },
+    {
+     "type": "p",
+     "html": "Mila lacht. “Nee, natuurlijk niet.”"
+    },
+    {
+     "type": "q",
+     "id": "O12",
+     "prompt": "Mag Mila zichzelf nu al zien als iemand die verhalen maakt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, pas als haar boek af is.",
+       "explanation": "Mila hoeft niet op een af boek te wachten om te mogen beginnen. Ook iemand met een eerste verhaal is verhalen aan het maken."
+      },
+      {
+       "key": "B",
+       "text": "Ja, ze mag zichzelf die mogelijkheid geven.",
+       "explanation": "Mila pakt een schrift. Op de voorkant schrijft ze haar naam en: “Mijn eerste boek.” Ze moet nog veel ontdekken, maar kijkt al uit naar wat ze gaat maken."
+      }
+     ],
+     "takeaway": "Je mag jouw toekomst voor je zien met jezelf erin. Mooie mogelijkheden zijn ook voor jou."
+    },
+    {
+     "type": "h",
+     "text": "Een fout voorspelt niet de rest"
+    },
+    {
+     "type": "p",
+     "html": "Dani speelt een voetbalwedstrijd. Zijn eerste schot gaat naast."
+    },
+    {
+     "type": "p",
+     "html": "“Dit wordt weer zo’n wedstrijd waarin niets lukt,” denkt hij."
+    },
+    {
+     "type": "p",
+     "html": "Even later krijgt hij opnieuw de bal."
+    },
+    {
+     "type": "q",
+     "id": "O13",
+     "prompt": "Moet Dani wachten op een goed schot voordat hij weer vertrouwen mag hebben?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, hij mag nu al vertrouwen hebben in wat hij kan.",
+       "explanation": "Dani herinnert zich hoe fijn hij op de training speelde. Hij ziet voor zich hoe hij de bal goed raakt. “De volgende kans kan voor mij zijn.” Hij kijkt op, loopt vrij en vraagt om de bal."
+      },
+      {
+       "key": "B",
+       "text": "Ja, hij moet bij elk schot opnieuw bewijzen dat hij het kan.",
+       "explanation": "Eén misser maakt zijn eerdere oefenen en goede momenten niet ongedaan. Dani mag vertrouwen houden en zich richten op zijn volgende kans."
+      }
+     ],
+     "takeaway": "Wat net gebeurde, hoeft niet het verhaal te worden van wat hierna komt."
+    },
+    {
+     "type": "h",
+     "text": "Jim Carrey: zijn droom ging mee"
+    },
+    {
+     "type": "p",
+     "html": "Jim Carrey is een acteur die bekend werd met grappige films. Voordat hij een grote filmster was, stelde hij zich voor dat filmmakers hem graag in hun films wilden hebben."
+    },
+    {
+     "type": "p",
+     "html": "Hij schreef voor zichzelf een cheque van <strong>tien miljoen dollar</strong> . Een cheque is een betaalbriefje. Deze zelfgeschreven cheque was zijn droom op papier: hij kon er toen niet dat bedrag mee ophalen."
+    },
+    {
+     "type": "p",
+     "html": "Hij stopte het briefje in zijn portemonnee en bewaarde het jarenlang. Zo droeg hij zijn droom letterlijk met zich mee."
+    },
+    {
+     "type": "q",
+     "id": "O14",
+     "prompt": "Moest Jim eerst een grote filmster zijn voordat hij die toekomst voor zich mocht zien?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, eerst moest hij beroemd zijn.",
+       "explanation": "Jim hoefde niet te wachten tot iemand hem een grote rol gaf om zijn eigen droom serieus te nemen. Hij stelde zich al voor waar hij naartoe wilde."
+      },
+      {
+       "key": "B",
+       "text": "Nee, hij mocht zichzelf die toekomst al voorstellen.",
+       "explanation": "Hij zag zichzelf als iemand voor wie mooie rollen en succes mogelijk waren. Dat beeld gaf hij een plek in zijn leven."
+      }
+     ],
+     "takeaway": "Je mag jezelf al zien op de plek waar je naartoe wilt."
+    },
+    {
+     "type": "h",
+     "text": "Van een droom naar stappen"
+    },
+    {
+     "type": "p",
+     "html": "Jim bewaarde zijn briefje, maar kwam ook in actie. Hij trad op, ontwikkelde zijn grappen en deed audities. Bij een auditie laat je zien hoe je een rol zou spelen. Hij kreeg rollen op televisie en in films. Later vertelde Jim dat hij voor de film Dumb and Dumber precies het bedrag van zijn cheque zou verdienen. Dat was niet zijn eerste film."
+    },
+    {
+     "type": "p",
+     "html": "Dit is hoe Jim het zelf vertelde. Berichten uit die tijd noemen voor die film zeven miljoen dollar. Bij echte verhalen houden we ook de details eerlijk."
+    },
+    {
+     "type": "q",
+     "id": "O15",
+     "prompt": "Wat deed Jim met zijn droom?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Hij hield zijn droom voor ogen en zette stappen.",
+       "explanation": "Hij gaf zijn droom een duidelijke plek én zocht kansen om acteur te worden. Voorstellen wat je wilt en ernaar handelen kunnen samen gaan."
+      },
+      {
+       "key": "B",
+       "text": "Hij borg het briefje op en wachtte alleen af.",
+       "explanation": "Het briefje was geen automatische betaling. Jim bleef optreden, deed audities en bouwde ervaring op. Hij benadrukte zelf dat hij ook moest werken aan wat hij voor zich zag."
+      }
+     ],
+     "takeaway": "Je mag groot dromen. Houd voor ogen waar je naartoe wilt en geef die droom vandaag een eerste stap."
+    },
+    {
+     "type": "h",
+     "text": "Neem jouw kracht mee"
+    },
+    {
+     "type": "p",
+     "html": "Er zit veel in jou dat je nog gaat ontdekken."
+    },
+    {
+     "type": "p",
+     "html": "Je mag groot dromen en klein beginnen. Je mag iets spannend vinden en het toch proberen. Je mag hulp vragen en trots zijn op wat je leert."
+    },
+    {
+     "type": "p",
+     "html": "Geef aandacht aan wat groeit. Praat tegen jezelf als iemand die aan jouw kant staat. Kijk nieuwsgierig naar wat er mogelijk is."
+    },
+    {
+     "type": "p",
+     "html": "Mooie dingen zijn ook voor mij mogelijk. Mijn ideeën verdienen een kans. Ik mag laten zien wat er in mij zit."
+    },
+    {
+     "type": "p",
+     "html": "Rond dit scherm af. Als je alle onderdelen hebt doorlopen, komt de <strong>Mogelijkheidsvonk</strong> in jouw rugzak."
+    }
+   ]
+  },
+  {
+   "title": "Nieuwe situaties: probeer het zelf",
+   "blocks": [
+    {
+     "type": "p",
+     "html": "Maak eerst stap 1 van een situatie. Lees daarna de nieuwe informatie en maak stap 2. Je kunt het onderste deel met een vel papier afdekken totdat je eraan toe bent. De uitleg bij alle keuzes staat in het aparte antwoorddeel. De extra situaties mag je ook proberen; op papier kies je zelf waarmee je verder oefent."
+    },
+    {
+     "type": "h",
+     "text": "Een heel verslag van de dag"
+    },
+    {
+     "type": "p",
+     "html": "Jay had een gezellige schooldag en begreep de sommen beter. De leerkracht herinnerde hem eraan zijn schrift te gebruiken. Thuis zegt hij: “Het was een stomme dag.”"
+    },
+    {
+     "type": "q",
+     "id": "O16",
+     "prompt": "Welke beschrijving neemt meer van de dag mee?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Hij baalde van de herinnering én had plezier en leerde iets.",
+       "explanation": "Zo blijft de herinnering één deel van de dag."
+      },
+      {
+       "key": "B",
+       "text": "De herinnering maakt alle andere momenten onbelangrijk.",
+       "explanation": "Dan verdwijnen de fijne delen uit zijn beschrijving."
+      },
+      {
+       "key": "C",
+       "text": "Er is niets gebeurd waar Jay van baalde.",
+       "explanation": "Dat ontkent het vervelende moment."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Jay merkt dat hij met tussenstappen in zijn schrift de sommen beter begrijpt."
+    },
+    {
+     "type": "q",
+     "id": "O17",
+     "prompt": "Waar kan hij de volgende dag aandacht aan geven?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Zijn schrift thuislaten om het moment te vergeten.",
+       "explanation": "Dan kan hij de tussenstappen niet gebruiken."
+      },
+      {
+       "key": "B",
+       "text": "Zijn schrift gebruiken en opmerken welke sommen daardoor duidelijker worden.",
+       "explanation": "Hij maakt de herinnering bruikbaar voor zijn leren."
+      },
+      {
+       "key": "C",
+       "text": "Alleen wachten op een nieuw standje.",
+       "explanation": "Dan mist hij de mogelijkheid die hij heeft ontdekt."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een regenmiddag"
+    },
+    {
+     "type": "p",
+     "html": "Lina wilde buiten tekenen. Het regent. Binnen zijn papier, een raam met zicht op bomen en haar kleurenpotloden."
+    },
+    {
+     "type": "q",
+     "id": "O18",
+     "prompt": "Welke gedachte ziet wat er nog kan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Buiten tekenen lukt nu niet; binnen kan ze het uitzicht tekenen.",
+       "explanation": "Ze ziet een alternatief met wat er is."
+      },
+      {
+       "key": "B",
+       "text": "De hele middag heeft geen mogelijkheden meer.",
+       "explanation": "Er zijn nog materialen en een uitzicht."
+      },
+      {
+       "key": "C",
+       "text": "Het regent niet als Lina er niet aan denkt.",
+       "explanation": "Haar gedachte verandert het weer niet."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Een vogel gaat vlak bij het raam zitten. Lina wil hem tekenen maar kent nog niet alle details."
+    },
+    {
+     "type": "q",
+     "id": "O19",
+     "prompt": "Welke stap gebruikt deze kans?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Wachten tot ze de vogel helemaal uit haar hoofd kan tekenen.",
+       "explanation": "Dan kan de vogel alweer weg zijn."
+      },
+      {
+       "key": "B",
+       "text": "Haar potloden opbergen omdat het oorspronkelijke plan anders was.",
+       "explanation": "Ze kan haar plan aanpassen."
+      },
+      {
+       "key": "C",
+       "text": "Een snelle schets maken van de vormen die ze ziet.",
+       "explanation": "Ze kan beginnen met wat ze wel waarneemt."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een plan blijft in het hoofd"
+    },
+    {
+     "type": "p",
+     "html": "Sem wil een verhaal bedenken voor een spel. Hij denkt: “Ik heb nog nooit zoiets gemaakt, dus ik kan het niet.”"
+    },
+    {
+     "type": "q",
+     "id": "O20",
+     "prompt": "Welke gedachte helpt hem starten?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Ik moet eerst weten dat het hele spel perfect wordt.”",
+       "explanation": "Zo krijgt hij nog geen ervaring."
+      },
+      {
+       "key": "B",
+       "text": "“Als ik twijfel, betekent dat dat ik moet stoppen.”",
+       "explanation": "Twijfel voorspelt niet wat hij kan leren."
+      },
+      {
+       "key": "C",
+       "text": "“Ik kan beginnen met één plek en één probleem voor de speler.”",
+       "explanation": "Dat maakt zijn wens klein genoeg om te proberen."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Hij heeft een plek getekend maar weet niet hoe de speler er wegkomt."
+    },
+    {
+     "type": "q",
+     "id": "O21",
+     "prompt": "Welke volgende stap past?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Twee mogelijke uitgangen bedenken en één uitproberen.",
+       "explanation": "Hij werkt verder aan één concreet onderdeel."
+      },
+      {
+       "key": "B",
+       "text": "Zichzelf vertellen dat hij geen ideeën heeft.",
+       "explanation": "Er ligt al een begin."
+      },
+      {
+       "key": "C",
+       "text": "Het hele plan vervangen door de woorden “het lukt vanzelf”.",
+       "explanation": "Aanmoediging helpt meer met een echte handeling erbij."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Voor het spannende moment"
+    },
+    {
+     "type": "p",
+     "html": "Aya gaat iets vertellen voor de klas. Ze kent haar onderwerp, maar haar hoofd zegt: “Straks vergeet ik alles.”"
+    },
+    {
+     "type": "q",
+     "id": "O22",
+     "prompt": "Welke zin helpt haar zich op haar handeling te richten?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Ik mag geen enkele spanning voelen.”",
+       "explanation": "Spanning hoeft niet eerst helemaal weg te zijn."
+      },
+      {
+       "key": "B",
+       "text": "“Als ik één woord vergeet, kan ik niets.”",
+       "explanation": "Eén woord voorspelt niet haar hele verhaal."
+      },
+      {
+       "key": "C",
+       "text": "“Ik begin rustig met mijn eerste zin en mag op mijn kaartje kijken.”",
+       "explanation": "Die zin koppelt moed aan een beschikbare stap."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Ze oefent de eerste zin thuis en weet waar haar kaartje ligt."
+    },
+    {
+     "type": "q",
+     "id": "O23",
+     "prompt": "Wat kan ze nu meenemen naar de klas?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Haar kaartje en de geoefende start.",
+       "explanation": "Ze gebruikt haar voorbereiding."
+      },
+      {
+       "key": "B",
+       "text": "Alleen de eis dat alles perfect moet zijn.",
+       "explanation": "Die eis biedt geen hulp als ze even zoekt."
+      },
+      {
+       "key": "C",
+       "text": "De afspraak dat niemand een vraag mag stellen.",
+       "explanation": "Een vraag hoeft haar verhaal niet te laten mislukken."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een rustige start"
+    },
+    {
+     "type": "p",
+     "html": "Bo merkt vlak voor een muziekoptreden dat haar schouders hoog zitten. Ze heeft haar stuk geoefend."
+    },
+    {
+     "type": "q",
+     "id": "O24",
+     "prompt": "Welke handeling kan haar helpen rustig te beginnen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Besluiten dat spanning bewijst dat ze niet kan spelen.",
+       "explanation": "Spanning zegt niet wat haar oefening heeft opgeleverd."
+      },
+      {
+       "key": "B",
+       "text": "Haar schouders laten zakken en rustig ademen zonder te forceren.",
+       "explanation": "Dat is een eenvoudige manier om spanning op te merken en ruimte te maken."
+      },
+      {
+       "key": "C",
+       "text": "Haar adem zo lang mogelijk vasthouden.",
+       "explanation": "Dat is niet nodig voor een rustige start."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Bo denkt haar eerste noten even door en voelt haar voeten op de grond."
+    },
+    {
+     "type": "q",
+     "id": "O25",
+     "prompt": "Wat past bij een positieve verwachting?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Zich voorstellen hoe ze begint en daarna haar eerste noten spelen.",
+       "explanation": "Ze verbindt haar verwachting met doen."
+      },
+      {
+       "key": "B",
+       "text": "Aannemen dat ze door voorstellen niet meer hoeft te spelen.",
+       "explanation": "De voorstelling vervangt de handeling niet."
+      },
+      {
+       "key": "C",
+       "text": "Haar instrument wegleggen omdat ze nog iets voelt.",
+       "explanation": "Ze hoeft niet eerst elk gevoel kwijt te zijn."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nieuw in de groep"
+    },
+    {
+     "type": "p",
+     "html": "Mika begint bij een knutselclub. Hij weet nog niet wie hij kent. Hij wil verwachten dat er iets leuks kan ontstaan."
+    },
+    {
+     "type": "q",
+     "id": "O26",
+     "prompt": "Welke gedachte houdt die mogelijkheid open?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Ik weet nu al dat niemand wil praten.”",
+       "explanation": "Dat sluit een onbekende situatie vooraf af."
+      },
+      {
+       "key": "B",
+       "text": "“Er kunnen leuke mensen zijn; ik kan iemand begroeten.”",
+       "explanation": "Dat geeft een positieve verwachting en een eigen stap."
+      },
+      {
+       "key": "C",
+       "text": "“Iedereen moet mij meteen geweldig vinden.”",
+       "explanation": "Dat is een eis aan de reacties van anderen."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Het eerste kind dat hij begroet is druk met lijm. Een ander maakt plaats aan tafel."
+    },
+    {
+     "type": "q",
+     "id": "O27",
+     "prompt": "Welke reactie gebruikt wat er gebeurt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Aannemen dat het eerste kind expres onaardig is.",
+       "explanation": "De reden van diens aandacht is niet bekend."
+      },
+      {
+       "key": "B",
+       "text": "Bij de vrije plek vragen of hij mag aanschuiven.",
+       "explanation": "Er is een concrete uitnodiging om te onderzoeken."
+      },
+      {
+       "key": "C",
+       "text": "Concluderen dat de hele club hem afwijst.",
+       "explanation": "Dat past niet bij de vrije plek die wordt gemaakt."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: het experiment",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Noor test drie papieren vliegtuigjes. Twee landen snel. Het derde vliegt verder."
+    },
+    {
+     "type": "q",
+     "id": "O28",
+     "prompt": "Waar kan ze aandacht aan geven om verder te leren?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Aan de gedachte dat proeven nooit zin hebben.",
+       "explanation": "Deze proeven lieten juist een verschil zien."
+      },
+      {
+       "key": "B",
+       "text": "Aan wat het derde vliegtuig anders maakt én wat bij de andere niet werkte.",
+       "explanation": "Verschillen bieden informatie voor een volgende proef."
+      },
+      {
+       "key": "C",
+       "text": "Alleen aan het feit dat twee niet ver kwamen.",
+       "explanation": "Dan mist ze de werkende mogelijkheid."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Het derde vliegtuig heeft een scherpere vouw."
+    },
+    {
+     "type": "q",
+     "id": "O29",
+     "prompt": "Wat kan Noor proberen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Die vouw ook bij één ander vliegtuig testen.",
+       "explanation": "Ze onderzoekt een concrete mogelijke verklaring."
+      },
+      {
+       "key": "B",
+       "text": "Alle vliegtuigen ongezien weggooien.",
+       "explanation": "Dan kan ze niets vergelijken."
+      },
+      {
+       "key": "C",
+       "text": "Aannemen dat elke volgende vlucht perfect moet zijn.",
+       "explanation": "Een proef blijft iets om te onderzoeken."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: voor het slapen",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Liv wil de volgende dag beginnen aan haar eerste strip. Ze denkt aan alles wat ze nog niet kan."
+    },
+    {
+     "type": "q",
+     "id": "O30",
+     "prompt": "Welke zin helpt haar met een eerste stap?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Morgen geef ik mijn idee een kans. Ik begin met één plaatje.”",
+       "explanation": "De zin maakt haar plan vriendelijk en concreet."
+      },
+      {
+       "key": "B",
+       "text": "“Morgen moet ik de beste tekenaar van school zijn.”",
+       "explanation": "Dat is geen kleine beginstap."
+      },
+      {
+       "key": "C",
+       "text": "“Ik wacht tot ik nooit meer twijfel.”",
+       "explanation": "Dan kan het begin steeds opschuiven."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De volgende middag ligt papier klaar, maar Liv weet de naam van haar held nog niet."
+    },
+    {
+     "type": "q",
+     "id": "O31",
+     "prompt": "Hoe kan ze toch beginnen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De held tekenen en de naam later kiezen.",
+       "explanation": "Niet elk onderdeel hoeft vooraf vast te staan."
+      },
+      {
+       "key": "B",
+       "text": "Al het papier opruimen tot de perfecte naam er is.",
+       "explanation": "Dat maakt de naam onnodig een voorwaarde."
+      },
+      {
+       "key": "C",
+       "text": "Alleen blijven herhalen dat het af is.",
+       "explanation": "Woorden maken de tekening niet."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: de eerste beurt",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Ravi verwacht dat een nieuwe sportles fijn kan zijn. De trainer legt een veilige basisoefening uit."
+    },
+    {
+     "type": "q",
+     "id": "O32",
+     "prompt": "Welke aanpak past bij vertrouwen en voorbereiding?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Luisteren, vragen stellen en de basisoefening vrijwillig proberen.",
+       "explanation": "Vertrouwen kan samengaan met instructie en eigen grenzen."
+      },
+      {
+       "key": "B",
+       "text": "De uitleg overslaan omdat hij in zichzelf gelooft.",
+       "explanation": "Geloof vervangt veiligheidsinstructies niet."
+      },
+      {
+       "key": "C",
+       "text": "Denken dat onzekerheid altijd betekent dat iets gevaarlijk is.",
+       "explanation": "Hij kan vragen stellen om de situatie te begrijpen."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Hij merkt dat de oefening nog te snel gaat en zegt dat tegen de trainer."
+    },
+    {
+     "type": "q",
+     "id": "O33",
+     "prompt": "Welke stap past?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Toch de moeilijkste variant doen om indruk te maken.",
+       "explanation": "Dat gebruikt de aangeboden veilige opbouw niet."
+      },
+      {
+       "key": "B",
+       "text": "Zich schamen dat hij iets vroeg.",
+       "explanation": "Vragen helpt de trainer hem te begeleiden."
+      },
+      {
+       "key": "C",
+       "text": "De eenvoudigere variant proberen die de trainer aanbiedt.",
+       "explanation": "Een passende stap kan hem laten oefenen."
+      }
+     ]
+    }
+   ],
+   "kind": "practice"
+  }
+ ],
+ "backpack": {
+  "cards": [
+   {
+    "title": "Ik geef het mooie ook ruimte.",
+    "text": "Kijk naar wat moeilijk was én naar wat je hebt geleerd, wat fijn was en wat nog mogelijk is.",
+    "items": []
+   },
+   {
+    "title": "Ik kan een eerste stap zetten.",
+    "text": "Een aanmoedigende gedachte wordt bruikbaar als je er een kleine handeling aan koppelt.",
+    "items": []
+   },
+   {
+    "title": "Ik verwacht iets moois en doe mijn deel.",
+    "text": "Stel je jouw eerste handeling voor, adem rustig zonder te forceren en gebruik je voorbereiding.",
+    "items": []
+   }
+  ],
+  "tool": {
+   "title": "De Mogelijkheidsvonk",
+   "text": "Een herinnering aan wat je hebt ontdekt:",
+   "items": [
+    "Ik geef het mooie aandacht. Ik zie wat ik leer en wat mij helpt.",
+    "Ik moedig mezelf aan. Ik mag klein beginnen, hulp vragen en leren.",
+    "Ik zie mogelijkheden voor mij. Mijn ideeën verdienen een kans."
+   ]
+  }
+ },
+ "parent_info": [
+  {
+   "type": "h",
+   "text": "Voor jou en je ouder"
+  },
+  {
+   "type": "p",
+   "text": "Jouw kracht van binnen is een educatieve les voor kinderen van 8 tot 12 jaar, met vijf thema’s, korte verhalen en proefjes. Samen lezen mag. Je hoeft niets persoonlijks te vertellen."
+  },
+  {
+   "type": "p",
+   "text": "Een afgerond scherm betekent dat je bent doorgegaan nadat je de uitlegkaarten hebt geopend of de stappen hebt bekeken. De les kan niet meten of je alles hebt gelezen, begrepen of gedaan. Er zijn geen cijfers voor gedachten, gevoelens of moed."
+  },
+  {
+   "type": "p",
+   "text": "Het doel is oefenen met aandacht, helpende woorden, mogelijkheden zien en een volgende stap kiezen. Dit is geen psychologische test of behandeling. De les is niet onderzocht op een gegarandeerd effect op het brein of gedrag."
+  },
+  {
+   "type": "p",
+   "text": "Vertrouwen en een mooie toekomst voor je zien kunnen samengaan met oefenen en hulp vragen. Gedachten bepalen niet wat andere mensen doen. Een tegenvaller maakt jouw gedachten of jouzelf niet fout. Je hoeft niet altijd blij te zijn."
+  },
+  {
+   "type": "p",
+   "text": "Bij spannende activiteiten beslis je vrijwillig mee, stel je vragen en volg je veiligheidsaanwijzingen. Een oefening mag je overslaan als die onprettig voelt. Als iets je dwars blijft zitten, praat dan met een volwassene die je vertrouwt."
+  },
+  {
+   "type": "h",
+   "text": "De echte verhalen"
+  },
+  {
+   "type": "p",
+   "text": "De verhalen zijn vereenvoudigd voor kinderen. Denzel werd uitgelachen om zijn Oranje-droom; Boyan onderzocht een ingewikkeld probleem. Jim vertelde zelf over een cheque van tien miljoen dollar. Voor zijn filmvergoeding noemen berichten uit die tijd zeven miljoen. We presenteren die herinnering dus niet als bewezen exact bedrag. Acteerlessen zijn niet bevestigd en staan daarom niet in de les."
+  },
+  {
+   "type": "p",
+   "text": "• Denzel Dumfries: zijn verhaal bij Voetbal International"
+  },
+  {
+   "type": "p",
+   "text": "• Denzel bij de KNVB: plezier, steun en groeien"
+  },
+  {
+   "type": "p",
+   "text": "• The Ocean Cleanup: hoe het begon"
+  },
+  {
+   "type": "p",
+   "text": "• Jim Carreys verhaal bij Oprah"
+  },
+  {
+   "type": "p",
+   "text": "• Filmvergoeding: bericht uit 1994"
+  },
+  {
+   "type": "p",
+   "text": "• Jim Carreys loopbaan"
+  },
+  {
+   "type": "p",
+   "text": "De Mogelijkheidsvonk is een aandenken aan het doorlopen van de les. Je bent zonder beloning even waardevol."
+  }
+ ]
+}

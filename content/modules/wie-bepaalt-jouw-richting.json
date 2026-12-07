@@ -1,0 +1,1343 @@
+{
+ "title": "Wie bepaalt jouw richting?",
+ "chapters": [
+  {
+   "title": "Stoer doen of stevig staan?",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Wie bepaalt jouw richting?"
+    },
+    {
+     "type": "p",
+     "html": "Soms weet je precies wat je wilt. Soms kijk je naar de groep. Wat vinden zij leuk? Wat doen zij? En wat vind jij zelf eigenlijk?"
+    },
+    {
+     "type": "p",
+     "html": "Je mag samen lachen, meedoen en van anderen leren. Je mag ook een ander idee hebben, een vraag stellen of zeggen: “Dit doe ik niet.”"
+    },
+    {
+     "type": "p",
+     "html": "In deze les ontdek je hoe je achter jezelf kunt staan, goede voorbeelden herkent en een groep verder helpt. Soms neem je het voortouw. Soms volg je een goed idee. Jij blijft nadenken."
+    },
+    {
+     "type": "p",
+     "html": "Jouw ideeën tellen mee. Jouw keuzes doen ertoe. Je mag jouw eigen richting ontdekken."
+    },
+    {
+     "type": "p",
+     "html": "Lees de situaties, kies wat jij denkt en open daarna de uitleg bij beide keuzes. Je krijgt geen cijfer en hoeft niets over jezelf op te schrijven."
+    },
+    {
+     "type": "h",
+     "text": "Wie bepaalt wat stoer is?"
+    },
+    {
+     "type": "p",
+     "html": "Milan vertelt enthousiast dat hij met zijn opa vogels heeft gefotografeerd."
+    },
+    {
+     "type": "p",
+     "html": "“Vogels kijken? Lekker spannend,” zegt een klasgenoot spottend."
+    },
+    {
+     "type": "p",
+     "html": "Milan vond het een geweldige middag. Hij heeft zelfs een ijsvogel gezien."
+    },
+    {
+     "type": "q",
+     "id": "O01",
+     "prompt": "Moet Milan doen alsof hij het eigenlijk ook saai vond?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, anders vinden ze hem misschien niet stoer.",
+       "explanation": "Als Milan zijn plezier verstopt, doet hij alsof de smaak van de ander ook zijn smaak moet zijn. Ze mogen verschillende dingen leuk vinden."
+      },
+      {
+       "key": "B",
+       "text": "Nee, hij mag achter zijn eigen plezier blijven staan.",
+       "explanation": "Milan zegt rustig: “Ik vond het juist gaaf. We zagen een knalblauwe ijsvogel.” Hij hoeft geen heel betoog te houden of de ander naar beneden te halen."
+      }
+     ],
+     "takeaway": "Sta achter wat bij jou past. Je hoeft jouw enthousiasme niet kleiner te maken omdat iemand anders het niet deelt."
+    },
+    {
+     "type": "h",
+     "text": "Je hoeft jezelf niet kleiner te maken"
+    },
+    {
+     "type": "p",
+     "html": "Ravi begrijpt de opdracht en steekt zijn hand op. Naast hem fluistert iemand: “Daar heb je onze professor weer.”"
+    },
+    {
+     "type": "p",
+     "html": "Bij de volgende vraag weet Ravi het antwoord opnieuw. Hij twijfelt of hij zijn hand zal opsteken."
+    },
+    {
+     "type": "q",
+     "id": "O02",
+     "prompt": "Moet Ravi minder laten zien omdat iemand daar een opmerking over maakt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, hij mag plezier hebben in wat hij weet.",
+       "explanation": "Ravi kan anderen ruimte geven én zelf meedoen. Hij hoeft zijn nieuwsgierigheid niet te verstoppen om bij de groep te mogen horen."
+      },
+      {
+       "key": "B",
+       "text": "Ja, anders valt hij te veel op.",
+       "explanation": "Een ander kan een grapje maken. Ravi mag blijven kiezen voor wat hij wil leren. Zijn kennis en enthousiasme hoeven daardoor niet minder zichtbaar te worden."
+      }
+     ],
+     "takeaway": "Je hoeft jezelf niet kleiner te maken om naast anderen te passen."
+    },
+    {
+     "type": "h",
+     "text": "Stoer genoeg om iets niet te weten"
+    },
+    {
+     "type": "p",
+     "html": "Tijdens een spel doet Bo alsof hij de regels begrijpt. Hij wil niet dat anderen hem dom vinden."
+    },
+    {
+     "type": "p",
+     "html": "Maar telkens als hij aan de beurt is, weet hij niet wat hij moet doen."
+    },
+    {
+     "type": "q",
+     "id": "O03",
+     "prompt": "Welke zin helpt hem nu het meest?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ik doe wel alsof ik het snap.",
+       "explanation": "Doen alsof geeft Bo nog niet de uitleg die hij mist. Het kan daardoor juist moeilijker worden om mee te spelen. Niemand weet alles."
+      },
+      {
+       "key": "B",
+       "text": "Wacht even, leg die regel nog eens uit.",
+       "explanation": "Door één vraag te stellen, kan Bo daarna beter meespelen. Hij hoeft niet te doen alsof om serieus genomen te mogen worden."
+      }
+     ],
+     "takeaway": "Vragen stellen geeft je kennis die je daarvoor nog niet had."
+    },
+    {
+     "type": "h",
+     "text": "Stoer doen of iets opbouwen?"
+    },
+    {
+     "type": "p",
+     "html": "Een paar kinderen lachen om Yara. Ze oefent in de pauze een dans die nog niet helemaal lukt."
+    },
+    {
+     "type": "p",
+     "html": "“Waarom doe je dat als je het niet kunt?”"
+    },
+    {
+     "type": "p",
+     "html": "Een week later kan Yara een veel groter deel van de dans. De anderen hebben vooral staan kijken."
+    },
+    {
+     "type": "q",
+     "id": "O04",
+     "prompt": "Waarom kan Yara nu meer dan eerst?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ze durfde te oefenen terwijl ze nog aan het leren was.",
+       "explanation": "Yara gebruikte haar tijd om iets op te bouwen wat zij graag wilde kunnen. Ze hoefde daarvoor nog niet perfect te zijn."
+      },
+      {
+       "key": "B",
+       "text": "Ze wachtte tot niemand meer iets van haar vond.",
+       "explanation": "Yara had geen toestemming van alle toeschouwers nodig om te oefenen. Hun mening bepaalde niet wanneer zij mocht beginnen."
+      }
+     ],
+     "takeaway": "Je hoeft niet klaar te zijn om jezelf te laten zien. Oefenen is hoe je verder komt."
+    }
+   ]
+  },
+  {
+   "title": "Meedoen is ook een keuze",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Een lach is geen opdracht"
+    },
+    {
+     "type": "p",
+     "html": "Een jongen doet de stem van een klasgenoot na. Fleur lacht om het onverwachte geluid. Dan zegt hij: “Nu jij! Jij kunt haar vast nog beter nadoen.”"
+    },
+    {
+     "type": "p",
+     "html": "Fleur merkt dat die klasgenoot het niet leuk vindt."
+    },
+    {
+     "type": "q",
+     "id": "O05",
+     "prompt": "Kan Fleur besluiten om niet mee te doen, ook al lachte ze net?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, ze mag opnieuw kiezen.",
+       "explanation": "Fleur kan zeggen: “Nee, ik doe niet mee. Volgens mij vindt zij dit niet leuk.” Ze heeft iets opgemerkt en kiest wat ze nu wil doen."
+      },
+      {
+       "key": "B",
+       "text": "Nee, door te lachen heeft ze al gekozen.",
+       "explanation": "Een eerste reactie hoeft niet je volgende actie te bepalen. Fleur zit niet vast aan die ene lach."
+      }
+     ],
+     "takeaway": "Je mag op ieder moment opnieuw kiezen. Sta achter jezelf, ook als je net iets anders deed."
+    },
+    {
+     "type": "h",
+     "text": "Ik wil deze even snappen"
+    },
+    {
+     "type": "p",
+     "html": "Tijdens de les maakt een jongen steeds een gek geluid zodra de meester zich omdraait. Jesse vindt het eerst grappig, maar wil de uitleg graag horen."
+    },
+    {
+     "type": "p",
+     "html": "De jongen kijkt naar Jesse: “Doe jij de volgende?”"
+    },
+    {
+     "type": "q",
+     "id": "O06",
+     "prompt": "Moet Jesse meedoen omdat hij net zelf lachte?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, anders doet hij ineens anders.",
+       "explanation": "Dat Jesse even lachte, betekent niet dat hij wil doorgaan. Hij kan besluiten dat het genoeg is en zich richten op wat hij wil begrijpen."
+      },
+      {
+       "key": "B",
+       "text": "Nee, hij mag kiezen om nu te luisteren.",
+       "explanation": "Jesse zegt: “Nee, ik wil deze even snappen.” Daarna kijkt hij weer naar het bord. Hij hoeft zijn keuze niet eindeloos uit te leggen."
+      }
+     ],
+     "takeaway": "Als je rustig en duidelijk zegt wat jij belangrijk vindt, help je anderen jou te begrijpen. Jouw keuze blijft waardevol, ook als iemand blijft aandringen."
+    },
+    {
+     "type": "h",
+     "text": "Iedereen doet het toch?"
+    },
+    {
+     "type": "p",
+     "html": "Een paar kinderen gooien hun lege drinkpakjes op het schoolplein. De afvalbak staat verderop."
+    },
+    {
+     "type": "p",
+     "html": "“Gooi die van jou er ook maar bij,” zegt iemand tegen Finn. “Iedereen doet het.”"
+    },
+    {
+     "type": "q",
+     "id": "O07",
+     "prompt": "Wordt een keuze verstandig doordat veel kinderen haar maken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, de groep bepaalt wat verstandig is.",
+       "explanation": "Dat veel mensen iets doen, vertelt nog niet of het een goed idee is. Finn kan zelf kijken naar de gevolgen."
+      },
+      {
+       "key": "B",
+       "text": "Nee, je kunt zelf blijven nadenken.",
+       "explanation": "Finn ziet dat het plein vies wordt en iemand de rommel moet opruimen. Hij zegt: “Ik loop even naar de bak. Geef die van jullie ook maar.”"
+      }
+     ],
+     "takeaway": "Samen meedoen is leuk. Blijf kiezen waar je zelf achter staat. Soms breng jij een beter idee."
+    },
+    {
+     "type": "h",
+     "text": "Stoer voor tien seconden"
+    },
+    {
+     "type": "p",
+     "html": "Jay loopt met twee jongens de supermarkt in. Eén wijst naar het snoep."
+    },
+    {
+     "type": "p",
+     "html": "“Dat stoppen we gewoon in onze zak. Durf jij niet?”"
+    },
+    {
+     "type": "p",
+     "html": "Jay haalt hier vaak boodschappen met zijn moeder. Hij kent de medewerkers en wil hier gewoon kunnen komen, zonder gedoe of schaamte."
+    },
+    {
+     "type": "q",
+     "id": "O08",
+     "prompt": "Moet Jay bewijzen dat hij durft wat hij zelf niet wil doen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, hij kan weigeren en weggaan.",
+       "explanation": "Jay kan zeggen: “Nee, ik vind dit stom. Ik doe niet mee.” Of: “Ik kom hier vaak. Ik ga dat niet verpesten voor een zak snoep.” Kort weigeren en weggaan is genoeg."
+      },
+      {
+       "key": "B",
+       "text": "Ja, anders vinden ze hem misschien saai.",
+       "explanation": "Indruk maken is geen goede reden om iets mee te nemen zonder te betalen. Jay hoeft niet te blijven staan om te bewijzen dat hij niet bang is."
+      }
+     ],
+     "takeaway": "Je kunt ook zeggen: “Ik moet naar huis. Ik ga nu.” Blijven ze aandringen? “Je hebt mijn antwoord.” Voelt weigeren onveilig of houden ze je tegen, zoek dan hulp bij een medewerker of een volwassene die je vertrouwt."
+    }
+   ]
+  },
+  {
+   "title": "Leiden zonder de baas te spelen",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Wat kunnen jullie goed?"
+    },
+    {
+     "type": "p",
+     "html": "Vier kinderen organiseren een speurtocht. Omar heeft veel ideeën en begint taken uit te delen."
+    },
+    {
+     "type": "p",
+     "html": "Dan vraagt hij: “Wacht, wat kunnen jullie eigenlijk goed?”"
+    },
+    {
+     "type": "p",
+     "html": "Eén kind tekent graag, een ander bedenkt raadsels en een derde weet een goede route."
+    },
+    {
+     "type": "q",
+     "id": "O09",
+     "prompt": "Wat gebeurt er doordat Omar die vraag stelt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Alleen Omars ideeën tellen nog mee.",
+       "explanation": "Als alleen Omars ideeën meetellen, blijft onzichtbaar wat de anderen kunnen bijdragen. Zijn vraag geeft die ideeën juist ruimte."
+      },
+      {
+       "key": "B",
+       "text": "Er komen meer ideeën en talenten beschikbaar.",
+       "explanation": "Omar hoeft niet alles zelf te bedenken. Door te luisteren, helpt hij iedereen om iets bij te dragen. Daar kan de speurtocht beter van worden."
+      }
+     ],
+     "takeaway": "Een goede leider maakt de groep sterker."
+    },
+    {
+     "type": "h",
+     "text": "Wie neemt verantwoordelijkheid?"
+    },
+    {
+     "type": "p",
+     "html": "Een groep bouwt een hoge toren. Op voorstel van Sem maken ze de bovenkant breder. De toren valt om."
+    },
+    {
+     "type": "p",
+     "html": "Sem wil zeggen dat iemand anders hem aanstootte. Maar hij weet dat dat niet gebeurde."
+    },
+    {
+     "type": "q",
+     "id": "O10",
+     "prompt": "Welke reactie helpt de groep verder?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Mijn voorstel werkte niet. Zullen we de onderkant breder maken?",
+       "explanation": "Sem blijft achter de groep staan, ook als zijn idee niet werkt. Samen kunnen ze ontdekken wat er misging en opnieuw bouwen."
+      },
+      {
+       "key": "B",
+       "text": "Het kwam door jullie. Mijn idee was goed.",
+       "explanation": "De schuld bij anderen leggen helpt niet om te begrijpen waarom de toren viel. Een fout erkennen maakt Sems volgende idee niet minder waard."
+      }
+     ],
+     "takeaway": "Een goede leider neemt ook verantwoordelijkheid als iets anders loopt dan gehoopt."
+    },
+    {
+     "type": "h",
+     "text": "Je hoeft niet op een leider te wachten"
+    },
+    {
+     "type": "p",
+     "html": "Tijdens een groepsopdracht praat iedereen door elkaar. Niemand begint. De tijd loopt door. Aya is meestal rustig, maar heeft een voorstel."
+    },
+    {
+     "type": "q",
+     "id": "O11",
+     "prompt": "Moet ze wachten tot het luidste kind de leiding neemt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, die bepaalt meestal wat er gebeurt.",
+       "explanation": "Dat iemand vaak praat, betekent niet dat alleen diegene een groep kan helpen. Aya mag haar voorstel ook laten horen."
+      },
+      {
+       "key": "B",
+       "text": "Nee, zij kan ook een begin voorstellen.",
+       "explanation": "Aya zegt: “Zullen we eerst ieder één idee noemen? Daarna kiezen we waarmee we beginnen.” Ze helpt de groep aan een bruikbare eerste stap."
+      }
+     ],
+     "takeaway": "Leidinggeven kan beginnen met één rustige, duidelijke zin."
+    }
+   ]
+  },
+  {
+   "title": "Slim volgen en blijven nadenken",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Van wie neem jij iets over?"
+    },
+    {
+     "type": "p",
+     "html": "Tijdens voetbal maakt één jongen steeds opmerkingen over wie slecht speelt. Een andere jongen laat zien hoe hij de bal beter onder controle houdt."
+    },
+    {
+     "type": "p",
+     "html": "Levi wil zelf beter leren voetballen."
+    },
+    {
+     "type": "q",
+     "id": "O12",
+     "prompt": "Aan wie heeft Levi nu het meest als voorbeeld?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Aan degene die iets voordoet waarvan hij kan leren.",
+       "explanation": "Die jongen geeft Levi iets bruikbaars: een beweging die hij kan bekijken en oefenen. Levi kan ook vragen hoe hij dat doet."
+      },
+      {
+       "key": "B",
+       "text": "Aan degene die veel over anderen zegt.",
+       "explanation": "Veel zeggen over anderen maakt je zelf nog niet beter. Levi kan kiezen aan welk gedrag hij zijn aandacht geeft."
+      }
+     ],
+     "takeaway": "Wil je ergens goed in worden? Zoek bruikbare voorbeelden, stel vragen en probeer tips uit."
+    },
+    {
+     "type": "h",
+     "text": "Sterk genoeg om een ander te volgen"
+    },
+    {
+     "type": "p",
+     "html": "Sara heeft een plan voor een hut. Iedereen begint te bouwen."
+    },
+    {
+     "type": "p",
+     "html": "Amir ziet dat de ingang te smal wordt. Hij stelt voor om één wand te verplaatsen. Sara kijkt en merkt dat hij gelijk heeft."
+    },
+    {
+     "type": "q",
+     "id": "O13",
+     "prompt": "Wordt Sara een minder goede leider als ze zijn idee overneemt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, haar eigen plan moet blijven staan.",
+       "explanation": "Sara hoeft geen gelijk te houden om sterk te zijn. Als het doel een fijne hut is, mag het plan onderweg beter worden."
+      },
+      {
+       "key": "B",
+       "text": "Nee, een goede leider herkent ook goede ideeën van anderen.",
+       "explanation": "“Goed gezien,” zegt Sara. “Als we die wand verschuiven, kunnen we er makkelijker in.” Ze blijft betrokken en helpt het plan verbeteren."
+      }
+     ],
+     "takeaway": "Achter jezelf staan betekent ook vertrouwen dat je van gedachten mag veranderen."
+    },
+    {
+     "type": "h",
+     "text": "De goede tip van een jonger kind"
+    },
+    {
+     "type": "p",
+     "html": "Emma heeft met technisch speelgoed een voertuig gebouwd, maar de wielen draaien stroef."
+    },
+    {
+     "type": "p",
+     "html": "Een jonger kind laat zien hoe je ruimte tussen de wielen en het voertuig houdt. Emma probeert het. Haar voertuig rijdt veel beter."
+    },
+    {
+     "type": "q",
+     "id": "O14",
+     "prompt": "Wordt Emma minder slim doordat ze een tip van een jonger kind gebruikt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, ze herkent iets waarvan ze kan leren.",
+       "explanation": "Een goede tip wordt niet minder bruikbaar doordat iemand jonger is. Emma kijkt naar het idee en probeert het uit."
+      },
+      {
+       "key": "B",
+       "text": "Ja, ze had het zelf moeten weten.",
+       "explanation": "Emma hoeft niet alles zelf te ontdekken. Leren van een ander geeft haar juist iets wat ze nu ook weet."
+      }
+     ],
+     "takeaway": "Wie graag leert, kan op veel plekken iets ontdekken."
+    },
+    {
+     "type": "h",
+     "text": "Werkt die tip ook voor jou?"
+    },
+    {
+     "type": "p",
+     "html": "Tess onthoudt moeilijke woorden door ze op te schrijven en daarna de antwoorden te bedekken."
+    },
+    {
+     "type": "p",
+     "html": "“Dat werkt goed bij mij,” zegt ze tegen Mo."
+    },
+    {
+     "type": "p",
+     "html": "Mo leert meestal door woorden hardop te zeggen."
+    },
+    {
+     "type": "q",
+     "id": "O15",
+     "prompt": "Moet Mo meteen zijn eigen manier weggooien?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, Tess weet wat voor iedereen het beste is.",
+       "explanation": "Tess weet wat haar helpt, maar dat betekent nog niet dat iedereen precies hetzelfde leert. Mo mag zijn eigen ervaring ook gebruiken."
+      },
+      {
+       "key": "B",
+       "text": "Nee, hij kan haar tip proberen en ontdekken wat hem helpt.",
+       "explanation": "Misschien helpt haar manier, misschien werkt een combinatie beter. Mo kan luisteren, testen en daarna zelf kiezen."
+      }
+     ],
+     "takeaway": "Slim volgen betekent: luisteren, proberen en zelf blijven nadenken."
+    }
+   ]
+  },
+  {
+   "title": "Kijk één stap verder",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Geef die kar eens een duw!"
+    },
+    {
+     "type": "p",
+     "html": "Na het boodschappen doen klimt een jongen in een winkelwagen."
+    },
+    {
+     "type": "p",
+     "html": "“Duw me zo hard mogelijk!” roept hij naar Noah. “Dat wordt lachen!”"
+    },
+    {
+     "type": "p",
+     "html": "Noah ziet mensen met tassen en een klein kind dat het pad oversteekt."
+    },
+    {
+     "type": "q",
+     "id": "O16",
+     "prompt": "Welk voorstel helpt de groep aan een betere richting?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Laten we de kar terugzetten en naar het plein oversteken. Daar kunnen we spelen.",
+       "explanation": "Noah wil ook plezier maken. Hij kijkt om zich heen en bedenkt een andere manier. Ze zetten de kar terug en steken op een veilige plek over naar het plein."
+      },
+      {
+       "key": "B",
+       "text": "Ik duw extra hard, dan zijn we snel voorbij de mensen.",
+       "explanation": "Harder duwen maakt het moeilijker om op tijd te stoppen. Een winkelwagen is niet bedoeld om mee te racen, ook niet op een leeg plein."
+      }
+     ],
+     "takeaway": "Je kunt achter jezelf staan én met een goed alternatief komen. Dat is ook leiderschap."
+    },
+    {
+     "type": "h",
+     "text": "De grap blijft bestaan"
+    },
+    {
+     "type": "p",
+     "html": "Een paar kinderen willen een filmpje maken waarin ze een klasgenoot belachelijk maken. Ze vragen Isa om te filmen."
+    },
+    {
+     "type": "p",
+     "html": "“Ik zeg toch zelf niets?” denkt Isa."
+    },
+    {
+     "type": "q",
+     "id": "O17",
+     "prompt": "Doet Isa mee als zij alleen de camera vasthoudt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, alleen degene die praat doet mee.",
+       "explanation": "Isa zegt misschien niets, maar helpt de actie wel mogelijk te maken. Filmen is ook een bijdrage."
+      },
+      {
+       "key": "B",
+       "text": "Ja, zij helpt het filmpje maken.",
+       "explanation": "Het filmpje kan worden doorgestuurd. Wat even grappig lijkt voor de groep, kan veel langer vervelend blijven voor die klasgenoot."
+      }
+     ],
+     "takeaway": "Isa kan zeggen: “Ik film dit niet. Bedenk iets waarbij iedereen het leuk vindt.” Je mag verder denken dan het gelach van dit moment."
+    },
+    {
+     "type": "h",
+     "text": "Wat wil je eigenlijk winnen?"
+    },
+    {
+     "type": "p",
+     "html": "Jules en Amir testen een zelfgemaakt spel. Jules merkt dat Amir één regel verkeerd begrijpt. Daardoor wint Jules makkelijk."
+    },
+    {
+     "type": "p",
+     "html": "Hij kan niets zeggen en opnieuw winnen. Of hij kan de regel uitleggen, zodat ze het spel echt goed kunnen testen."
+    },
+    {
+     "type": "q",
+     "id": "O18",
+     "prompt": "Wat helpt Jules het meest om een beter spel te maken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De regel uitleggen en samen verder testen.",
+       "explanation": "Jules wilde een leuk spel maken. Door Amir te helpen, krijgt hij een betere tegenstander én kan hij meer ontdekken over zijn spel."
+      },
+      {
+       "key": "B",
+       "text": "De vergissing geheimhouden zodat hij blijft winnen.",
+       "explanation": "Makkelijk winnen voelt misschien even fijn, maar vertelt Jules weinig over hoe goed zijn spel werkt."
+      }
+     ],
+     "takeaway": "Kijk verder dan het voordeel van dit moment. Welke keuze helpt bij wat je echt wilt bereiken?"
+    },
+    {
+     "type": "h",
+     "text": "Jouw plan telt ook"
+    },
+    {
+     "type": "p",
+     "html": "Finn wil zijn zelfgemaakte spel afmaken. Zijn vrienden willen filmpjes kijken."
+    },
+    {
+     "type": "p",
+     "html": "“Kom nou, je kunt morgen toch verder?”"
+    },
+    {
+     "type": "p",
+     "html": "Finn heeft juist een idee gekregen voor het einde van zijn spel."
+    },
+    {
+     "type": "q",
+     "id": "O19",
+     "prompt": "Moet Finn stoppen om een goede vriend te zijn?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, vrienden moeten steeds hetzelfde kiezen.",
+       "explanation": "Vrienden hoeven niet steeds hetzelfde te doen. Samen plezier hebben kan samengaan met ruimte voor ieders eigen plannen."
+      },
+      {
+       "key": "B",
+       "text": "Nee, hij mag ook tijd geven aan zijn eigen plan.",
+       "explanation": "Finn zegt: “Ik maak dit stukje af. Daarna kom ik kijken.” Hij geeft ruimte aan iets wat voor hem belangrijk is."
+      }
+     ],
+     "takeaway": "Jouw eigen doelen serieus nemen en een goede vriend zijn kunnen allebei."
+    },
+    {
+     "type": "h",
+     "text": "De snelste oplossing?"
+    },
+    {
+     "type": "p",
+     "html": "Een groep maakt een presentatie. Eén kind stelt voor om een tekst van internet over te nemen."
+    },
+    {
+     "type": "p",
+     "html": "“Dan zijn we zo klaar.” Lina vraagt: “Maar als iemand straks een vraag stelt, begrijpen we het dan zelf?”"
+    },
+    {
+     "type": "q",
+     "id": "O20",
+     "prompt": "Waar denkt Lina aan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Aan wat ze straks willen begrijpen en kunnen uitleggen.",
+       "explanation": "Lina stelt voor om de informatie samen te begrijpen en in eigen woorden uit te leggen. Zo houden ze zelf kennis en ervaring aan hun werk over."
+      },
+      {
+       "key": "B",
+       "text": "Alleen aan hoe snel ze klaar zijn.",
+       "explanation": "Snel klaar zijn vertelt nog niet of de groep de inhoud begrijpt. Lina kijkt juist verder dan het inleveren."
+      }
+     ],
+     "takeaway": "Kies een aanpak waar je iets aan overhoudt: kennis, ervaring of een vaardigheid."
+    },
+    {
+     "type": "h",
+     "text": "Slotopdracht: geef de groep richting"
+    },
+    {
+     "type": "p",
+     "html": "Jullie maken een hindernisbaan op het plein. Iedereen heeft zin om te beginnen."
+    },
+    {
+     "type": "p",
+     "html": "De eerste opstelling blokkeert het pad waar mensen lopen. Eén kind roept: “Gewoon doen!” Een ander heeft een idee om de baan naast het pad te bouwen, maar komt niet aan het woord."
+    },
+    {
+     "type": "q",
+     "id": "O21",
+     "prompt": "Welke reactie combineert zelf nadenken, luisteren en initiatief nemen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "We wachten tot de hardste roeper beslist.",
+       "explanation": "De hardste stem hoeft niet de beste oplossing te hebben. Je kunt zelf helpen door een belangrijke vraag te stellen."
+      },
+      {
+       "key": "B",
+       "text": "Wacht even. Wat was jouw idee? Dan kunnen we de baan bouwen en het pad vrijhouden.",
+       "explanation": "Je ziet wat er kan gebeuren, geeft een ander ruimte en helpt de groep aan een beter plan. Je hoeft daarvoor niet iedereen de baas te zijn."
+      }
+     ],
+     "takeaway": "Je kunt meedoen én blijven nadenken. Je kunt een ander volgen én zelf richting geven."
+    },
+    {
+     "type": "h",
+     "text": "Jij neemt jouw richting mee"
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft niet het hardst te praten om stevig te staan. Je hoeft niet alles te weten om iets bij te dragen. En je hoeft jouw plezier of talent niet kleiner te maken om erbij te horen."
+    },
+    {
+     "type": "p",
+     "html": "Kijk naar mensen van wie je iets kunt leren. Luister naar goede ideeën, ook als ze van een ander komen. Denk verder dan dit ene moment en kom met een beter voorstel als dat nodig is."
+    },
+    {
+     "type": "p",
+     "html": "Ik denk zelf na. Ik sta achter mijn keuzes. Ik leer van anderen en durf een goede richting aan te geven."
+    },
+    {
+     "type": "p",
+     "html": "Als je alle schermen hebt afgerond, krijg je de <strong>Richtingwijzer</strong> voor jouw rugzak. Een herinnering aan wat je hebt geoefend."
+    }
+   ]
+  },
+  {
+   "title": "Nieuwe situaties: probeer het zelf",
+   "blocks": [
+    {
+     "type": "p",
+     "html": "Maak eerst stap 1 van een situatie. Lees daarna de nieuwe informatie en maak stap 2. Je kunt het onderste deel met een vel papier afdekken totdat je eraan toe bent. De uitleg bij alle keuzes staat in het aparte antwoorddeel. De extra situaties mag je ook proberen; op papier kies je zelf waarmee je verder oefent."
+    },
+    {
+     "type": "h",
+     "text": "Waar gaat jouw aandacht heen?"
+    },
+    {
+     "type": "p",
+     "html": "Milan wil beter worden in rekenen. Twee populaire jongens maken steeds grapjes tijdens de uitleg. Een andere klasgenoot noteert de tussenstappen en begrijpt de nieuwe aanpak."
+    },
+    {
+     "type": "q",
+     "id": "O22",
+     "prompt": "Welk gedrag helpt Milan bij zijn eigen doel?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Aannemen dat populaire kinderen altijd de beste aanpak hebben.",
+       "explanation": "Populariteit vertelt niet welke aanpak helpt bij rekenen."
+      },
+      {
+       "key": "B",
+       "text": "De tussenstappen volgen en vragen stellen als hij iets mist.",
+       "explanation": "Dat past bij beter begrijpen hoe de som werkt."
+      },
+      {
+       "key": "C",
+       "text": "Iedere grap volgen om niets te missen van de jongens.",
+       "explanation": "Dan kan hij juist uitleg missen die bij zijn doel past."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Milan heeft een stap gemist. De leerkracht geeft ruimte voor een vraag."
+    },
+    {
+     "type": "q",
+     "id": "O23",
+     "prompt": "Welke reactie helpt hem verder?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Doen alsof hij alles snapt zodat niemand iets merkt.",
+       "explanation": "Dan blijft de ontbrekende stap onduidelijk."
+      },
+      {
+       "key": "B",
+       "text": "Alleen de uitkomst van de buurman kopiëren.",
+       "explanation": "Dat laat hem nog niet zien hoe de stap werkt."
+      },
+      {
+       "key": "C",
+       "text": "Vragen hoe die stap werkt en hem in zijn schrift uitwerken.",
+       "explanation": "Hij gebruikt de beschikbare hulp."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een voorbeeld kiezen"
+    },
+    {
+     "type": "p",
+     "html": "Yara wil een betere verdediger worden. Een teamgenoot maakt veel indruk met grote verhalen. Een andere let goed op de tegenstander en vraagt de trainer om tips."
+    },
+    {
+     "type": "q",
+     "id": "O24",
+     "prompt": "Van welke aanpak kan Yara voor dit doel leren?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Van de teamgenoot volgen die het hardst praat.",
+       "explanation": "Hard praten zegt niet welke aanpak bruikbaar is."
+      },
+      {
+       "key": "B",
+       "text": "Van gericht kijken, oefenen en concrete tips vragen.",
+       "explanation": "Die handelingen passen bij verdedigen leren."
+      },
+      {
+       "key": "C",
+       "text": "Van alleen vertellen dat zij de beste is.",
+       "explanation": "Een uitspraak op zichzelf oefent geen vaardigheid."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De trainer laat zien hoe je eerst je positie kiest voordat je op de bal afgaat."
+    },
+    {
+     "type": "q",
+     "id": "O25",
+     "prompt": "Wat kan Yara proberen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Zichzelf vergelijken op wie het meest wordt bewonderd.",
+       "explanation": "Dat helpt haar positie in deze oefening niet."
+      },
+      {
+       "key": "B",
+       "text": "Tijdens een oefening bewust op haar positie letten.",
+       "explanation": "Ze maakt de tip concreet."
+      },
+      {
+       "key": "C",
+       "text": "Alle tips tegelijk uit haar hoofd leren zonder te oefenen.",
+       "explanation": "Onthouden is nog niet toepassen."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Het voorstel in de winkel"
+    },
+    {
+     "type": "p",
+     "html": "Jesse komt vaak met zijn ouder in dezelfde supermarkt. Een vriend zegt dat een snoepreep meenemen zonder betalen stoer is. Jesse wil daar niet aan meedoen."
+    },
+    {
+     "type": "q",
+     "id": "O26",
+     "prompt": "Welke reactie is duidelijk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Meelopen en pas bij de uitgang beslissen.",
+       "explanation": "Dan blijft hij dicht bij iets waaraan hij niet wil meedoen."
+      },
+      {
+       "key": "B",
+       "text": "De reep eerst aannemen om de vriend tevreden te houden.",
+       "explanation": "Dan handelt hij tegen zijn eigen keuze in."
+      },
+      {
+       "key": "C",
+       "text": "“Nee, ik doe niet mee. Ik ga naar huis.”",
+       "explanation": "Hij weigert en kiest zijn eigen volgende stap."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De vriend zegt: “Kom op, niemand ziet het.” Een medewerker staat verderop."
+    },
+    {
+     "type": "q",
+     "id": "O27",
+     "prompt": "Wat kan Jesse doen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Bij zijn nee blijven, afstand nemen en zo nodig een medewerker of ouder vragen om hulp.",
+       "explanation": "Hij hoeft niet verder te onderhandelen om te mogen weigeren."
+      },
+      {
+       "key": "B",
+       "text": "Het toch doen als de kans op zien klein lijkt.",
+       "explanation": "Weinig toezicht verandert zijn keuze en de diefstal niet."
+      },
+      {
+       "key": "C",
+       "text": "Bewijzen dat hij stoer is door iets groters te pakken.",
+       "explanation": "Dat vergroot juist het probleem."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Ruimte voor het spel"
+    },
+    {
+     "type": "p",
+     "html": "Een groep wil met een bal spelen aan de rand van een drukke straat. Aan de andere kant is een groot speelplein. Er is een zebrapad verderop."
+    },
+    {
+     "type": "q",
+     "id": "O28",
+     "prompt": "Welk voorstel geeft ruimte aan plezier en veiligheid?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Op de stoeprand blijven spelen en hopen dat de bal niet wegrolt.",
+       "explanation": "Dan blijft de straat direct deel van het risico."
+      },
+      {
+       "key": "B",
+       "text": "Via het zebrapad naar het plein gaan en daar spelen.",
+       "explanation": "Ze kiezen een geschikte plek en een veilige oversteek."
+      },
+      {
+       "key": "C",
+       "text": "Tussen de auto’s door rennen omdat dat sneller is.",
+       "explanation": "Snelheid maakt die oversteek niet veilig."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Een kind wil alvast de straat oprennen omdat de bal daarheen rolt."
+    },
+    {
+     "type": "q",
+     "id": "O29",
+     "prompt": "Welke reactie past?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Niet erachteraan rennen; eerst veilig stoppen en een volwassene om hulp vragen.",
+       "explanation": "De bal is geen reden om verkeer te negeren."
+      },
+      {
+       "key": "B",
+       "text": "De bal volgen zonder te kijken.",
+       "explanation": "Dan wordt het risico groter."
+      },
+      {
+       "key": "C",
+       "text": "Andere kinderen de straat op sturen.",
+       "explanation": "Dat verplaatst het risico naar iemand anders."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Wie doet wat?"
+    },
+    {
+     "type": "p",
+     "html": "Bo wil met vier kinderen een schoolquiz maken. Zij heeft het idee bedacht en wil alles zelf bepalen. De anderen hebben ook ideeën."
+    },
+    {
+     "type": "q",
+     "id": "O30",
+     "prompt": "Welke aanpak helpt de groep verder?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Alle taken zelf doen omdat het haar idee was.",
+       "explanation": "Dan gebruikt zij de bijdragen van de groep niet."
+      },
+      {
+       "key": "B",
+       "text": "Iedereen tegelijk dezelfde taak laten doen zonder afspraak.",
+       "explanation": "Dan kunnen onderdelen dubbel of helemaal niet gebeuren."
+      },
+      {
+       "key": "C",
+       "text": "Samen het doel bespreken en taken verdelen op wat ieder kan of wil leren.",
+       "explanation": "Initiatief kan samengaan met luisteren en samenwerken."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Eén kind maakt vragen, één controleert antwoorden en twee testen de quiz. Er blijken twee vragen onduidelijk."
+    },
+    {
+     "type": "q",
+     "id": "O31",
+     "prompt": "Wat past bij verantwoordelijkheid nemen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De quiz toch uitdelen omdat hij al was aangekondigd.",
+       "explanation": "Dan neemt de groep de gevonden problemen niet mee."
+      },
+      {
+       "key": "B",
+       "text": "De onduidelijke vragen samen verbeteren voordat de quiz wordt gebruikt.",
+       "explanation": "De test geeft informatie waarvoor de groep iets kan doen."
+      },
+      {
+       "key": "C",
+       "text": "De tester de schuld geven dat hij het niet snapte.",
+       "explanation": "Dan blijft de onduidelijkheid bestaan."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Het filmpje van de groep"
+    },
+    {
+     "type": "p",
+     "html": "Een groep wil een grappig filmpje opnemen. Een kind stelt voor iemand uit de klas stiekem na te doen. Ravi merkt dat de grap vooral om die persoon draait."
+    },
+    {
+     "type": "q",
+     "id": "O32",
+     "prompt": "Welke stap houdt rekening met de gevolgen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een grap bedenken die geen klasgenoot tot mikpunt maakt.",
+       "explanation": "Ze kunnen iets grappigs maken zonder iemand buiten de groep te raken."
+      },
+      {
+       "key": "B",
+       "text": "Opnemen zolang de naam niet wordt genoemd.",
+       "explanation": "Iemand kan ook zonder naam herkenbaar worden gemaakt."
+      },
+      {
+       "key": "C",
+       "text": "Alleen vragen of het veel reacties zal krijgen.",
+       "explanation": "Reacties zeggen niet wat het voor de persoon betekent."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De groep bedenkt een scène waarin hun eigen tassen zogenaamd ruzie maken. Iedereen wil meedoen."
+    },
+    {
+     "type": "q",
+     "id": "O33",
+     "prompt": "Wat blijft belangrijk voordat ze iets plaatsen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Het direct op een onbekende website zetten.",
+       "explanation": "Ze hebben nog geen veilige afspraak over plaatsen gemaakt."
+      },
+      {
+       "key": "B",
+       "text": "Samen bekijken wat er in beeld is en met een ouder over delen overleggen.",
+       "explanation": "Ook een nieuwe grap vraagt afspraken over beelden en delen."
+      },
+      {
+       "key": "C",
+       "text": "Aannemen dat een grappig filmpje nooit privégegevens toont.",
+       "explanation": "Er kan bijvoorbeeld toch een naam of school in beeld zijn."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: je eigen toets",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Sem wil zich voorbereiden op een toets. Vrienden sturen tijdens het leren steeds nieuwe filmpjes."
+    },
+    {
+     "type": "q",
+     "id": "O34",
+     "prompt": "Welke keuze past bij zijn doel?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Aannemen dat voorbereiding toch niets uitmaakt.",
+       "explanation": "Dat volgt niet uit de berichten."
+      },
+      {
+       "key": "B",
+       "text": "Een leermoment afmaken en daarna kiezen of hij filmpjes kijkt.",
+       "explanation": "Hij geeft zijn voorbereiding bewust tijd."
+      },
+      {
+       "key": "C",
+       "text": "Elk filmpje meteen openen zodat niemand hoeft te wachten.",
+       "explanation": "Dan wordt zijn aandacht steeds onderbroken."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Hij spreekt af dat hij na twintig minuten weer kijkt."
+    },
+    {
+     "type": "q",
+     "id": "O35",
+     "prompt": "Wat maakt dit bruikbaar?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Niemand mag hem nu meer aardig vinden.",
+       "explanation": "Een eigen afspraak zegt niets over zijn waarde als vriend."
+      },
+      {
+       "key": "B",
+       "text": "Hij maakt duidelijk wanneer hij beschikbaar is en bewaakt zijn leertijd.",
+       "explanation": "Dat verbindt zijn sociale contact met zijn eigen doel."
+      },
+      {
+       "key": "C",
+       "text": "Het garandeert dat hij een tien haalt.",
+       "explanation": "Een afspraak is geen garantie op een cijfer."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: een kort nee",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Noor wil geen filmpje maken terwijl ze van een hoog muurtje springt. Een vriend blijft aandringen."
+    },
+    {
+     "type": "q",
+     "id": "O36",
+     "prompt": "Welke zin maakt haar keuze duidelijk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Nee, ik spring niet. We kunnen daar op het plein iets anders filmen.”",
+       "explanation": "Ze weigert en biedt een andere mogelijkheid."
+      },
+      {
+       "key": "B",
+       "text": "“Misschien, als je nog harder roept.”",
+       "explanation": "Dat maakt haar grens niet duidelijk."
+      },
+      {
+       "key": "C",
+       "text": "“Ik doe het alleen omdat jij dat wilt.”",
+       "explanation": "Dan gaat zij toch tegen haar eigen keuze in."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De vriend wil het alternatief niet en blijft duwen."
+    },
+    {
+     "type": "q",
+     "id": "O37",
+     "prompt": "Wat kan Noor doen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Weggaan en een vertrouwde volwassene opzoeken.",
+       "explanation": "Zij hoeft zijn instemming niet af te wachten."
+      },
+      {
+       "key": "B",
+       "text": "Toch springen om van het aandringen af te zijn.",
+       "explanation": "Dat neemt het risico niet weg."
+      },
+      {
+       "key": "C",
+       "text": "Een jonger kind laten voorgaan.",
+       "explanation": "Dat maakt het voor een ander onveilig."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: de afspraak bewaken",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Aya organiseert een speurtocht. Er zijn opdrachten op het schoolplein, waar de begeleider toestemming voor gaf."
+    },
+    {
+     "type": "q",
+     "id": "O38",
+     "prompt": "Wat hoort bij het organiseren?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De route stiekem uitbreiden naar de straat.",
+       "explanation": "Dan verandert zij de afspraak zonder overleg."
+      },
+      {
+       "key": "B",
+       "text": "Aannemen dat een leuk idee geen begeleiding nodig heeft.",
+       "explanation": "Een idee vervangt de gemaakte afspraken niet."
+      },
+      {
+       "key": "C",
+       "text": "Controleren dat de opdrachten op de afgesproken plek blijven.",
+       "explanation": "Zij houdt rekening met de afspraak en het overzicht."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Een helper heeft een envelop buiten het hek gelegd."
+    },
+    {
+     "type": "q",
+     "id": "O39",
+     "prompt": "Wat is een bruikbare volgende stap?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Niets zeggen omdat de envelop er al ligt.",
+       "explanation": "Dan blijft de afwijking bestaan."
+      },
+      {
+       "key": "B",
+       "text": "Alle kinderen zelf buiten laten zoeken.",
+       "explanation": "Dat past niet bij de toestemming voor het plein."
+      },
+      {
+       "key": "C",
+       "text": "De begeleider vertellen wat er veranderde en de envelop naar een afgesproken plek verplaatsen.",
+       "explanation": "Zij herstelt de route in overleg."
+      }
+     ]
+    }
+   ],
+   "kind": "practice"
+  }
+ ],
+ "backpack": {
+  "cards": [
+   {
+    "title": "Ik kies wat mij verder helpt.",
+    "text": "Vraag jezelf af wat jouw doel is. Kijk naar gedrag waarvan je iets bruikbaars kunt leren.",
+    "items": []
+   },
+   {
+    "title": "Ik hoef niet mee om stevig te staan.",
+    "text": "Je mag kort weigeren, weggaan en hulp vragen. Een veilige andere plek kan een goed voorstel zijn.",
+    "items": []
+   },
+   {
+    "title": "Ik neem initiatief én verantwoordelijkheid.",
+    "text": "Een leider luistert, verdeelt taken en kijkt wat een plan voor anderen betekent.",
+    "items": []
+   }
+  ],
+  "tool": {
+   "title": "De Richtingwijzer",
+   "text": "Een herinnering aan wat je hebt ontdekt:",
+   "items": [
+    "Ik blijf nadenken. Ik kijk naar wat ik wil en wat de gevolgen zijn.",
+    "Ik sta achter mezelf. Ik mag meedoen, weigeren of opnieuw kiezen.",
+    "Ik leer en geef richting. Ik luister naar goede ideeën en maak ruimte voor anderen."
+   ]
+  }
+ },
+ "parent_info": [
+  {
+   "type": "h",
+   "text": "Voor jou en je ouder"
+  },
+  {
+   "type": "p",
+   "text": "Wie bepaalt jouw richting? is een educatieve les voor kinderen van 8 tot 12 jaar. Je kijkt van buitenaf naar korte situaties. Je hoeft niets persoonlijks te vertellen of op te schrijven."
+  },
+  {
+   "type": "p",
+   "text": "Na jouw keuze open je de uitleg bij beide antwoorden. Een afgerond scherm betekent dat de uitlegkaarten zijn geopend en je bent doorgegaan. De les kan niet meten of alles is gelezen of begrepen. Samen lezen en bespreken mag altijd."
+  },
+  {
+   "type": "p",
+   "text": "Er zijn geen cijfers voor gevoelens, karakter of leiderschap. Deze les is geen psychologische test of behandeling en belooft geen vast effect op het brein of gedrag."
+  },
+  {
+   "type": "p",
+   "text": "Meedoen kan leuk en verstandig zijn. Kinderen leren kijken naar hun eigen wens, goede voorbeelden en gevolgen. We noemen een keuze onverstandig, niet een kind dom."
+  },
+  {
+   "type": "p",
+   "text": "Zelf kiezen betekent ook luisteren naar ouders, begeleiders en veiligheidsaanwijzingen. Je kunt een grens stellen, een beter alternatief bedenken of weggaan. Bij bedreigen, tegenhouden of aanhoudend pesten zoek je hulp bij een volwassene die je vertrouwt."
+  },
+  {
+   "type": "p",
+   "text": "Rustig en duidelijk zijn kan anderen helpen jou te begrijpen. Respect van anderen is geen beloning die je eerst moet verdienen. Hun reactie bepaalt jouw waarde niet."
+  },
+  {
+   "type": "p",
+   "text": "De Richtingwijzer is een herinnering aan het doorlopen van de les, geen testuitslag."
+  }
+ ]
+}

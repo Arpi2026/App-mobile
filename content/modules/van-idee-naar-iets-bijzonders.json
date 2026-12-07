@@ -1,0 +1,1492 @@
+{
+ "title": "Van idee naar iets bijzonders",
+ "chapters": [
+  {
+   "title": "Een probleem kan een begin zijn",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Van idee naar iets bijzonders"
+    },
+    {
+     "type": "p",
+     "html": "Een eigen spel, een handige uitvinding of een activiteit die mensen graag bezoeken. Iets bijzonders kan beginnen met een gedachte van jou: kan dit slimmer, leuker of makkelijker?"
+    },
+    {
+     "type": "p",
+     "html": "Ondernemend zijn betekent dat je een mogelijkheid ziet en zelf een stap zet om er iets mee te doen. Je hoeft nog niet alles te weten of te kunnen."
+    },
+    {
+     "type": "p",
+     "html": "In deze les ontdek je hoe je begrijpt wat mensen nodig hebben, hulp vindt en samen iets opbouwt. Je leert ook wat kosten en winst zijn en hoe je slim kiest waar je tijd en geld naartoe gaan."
+    },
+    {
+     "type": "p",
+     "html": "Jouw ideeën verdienen een kans. Je kunt leren, onderzoeken en iets maken dat voor anderen waarde heeft."
+    },
+    {
+     "type": "p",
+     "html": "Kies bij elke situatie wat jij denkt. Open daarna de uitleg bij beide keuzes. Je krijgt geen cijfer en hoeft niets persoonlijks in te vullen. Doe één onderdeel of ga verder: de les onthoudt in deze browser waar je bent."
+    },
+    {
+     "type": "h",
+     "text": "Je eigen probleem als begin"
+    },
+    {
+     "type": "p",
+     "html": "Mila leest graag. Als haar boek dichtvalt, moet ze steeds zoeken waar ze gebleven was. Een losse boekenlegger raakt ze vaak kwijt."
+    },
+    {
+     "type": "p",
+     "html": "Ze bedenkt een boekenlegger die aan het boek vastblijft."
+    },
+    {
+     "type": "q",
+     "id": "O01",
+     "prompt": "Omdat Mila dit handig vindt, weet ze dan al dat anderen het ook willen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, iedereen heeft hetzelfde probleem.",
+       "explanation": "Mila kent haar eigen ervaring. Andere lezers kunnen al een oplossing hebben of iets anders belangrijk vinden."
+      },
+      {
+       "key": "B",
+       "text": "Nee, haar ervaring is een goed begin om het te onderzoeken.",
+       "explanation": "Mila vraagt hoe andere lezers hun bladzijde terugvinden. Sommigen herkennen haar probleem meteen. Zo ontdekt ze voor wie haar idee ook nuttig kan zijn."
+      }
+     ],
+     "takeaway": "Wat jij lastig vindt, kan je op een idee brengen. Onderzoek wie dat probleem ook heeft."
+    },
+    {
+     "type": "h",
+     "text": "Wat gebeurt er vóór het probleem?"
+    },
+    {
+     "type": "p",
+     "html": "Iedere ochtend zoekt Adam zijn gymschoenen. Hij wil een apparaat bedenken dat ze terugvindt."
+    },
+    {
+     "type": "p",
+     "html": "Zijn zus vraagt: “Wanneer raak je ze eigenlijk kwijt?” Ze ontdekken dat hij ze na de gym telkens ergens anders neerzet."
+    },
+    {
+     "type": "q",
+     "id": "O02",
+     "prompt": "Welke oplossing kunnen ze eerst eenvoudig proberen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een vaste plek waar Adam zijn schoenen meteen neerlegt.",
+       "explanation": "Een vaste plek kan voorkomen dat het zoeken nodig is. Adam kan proberen of die afspraak hem helpt."
+      },
+      {
+       "key": "B",
+       "text": "Een ingewikkeld zoekapparaat bouwen voordat ze iets anders proberen.",
+       "explanation": "Een apparaat zou kunnen helpen bij terugvinden. Maar eerst begrijpen waardoor het zoeken ontstaat, kan een eenvoudiger oplossing opleveren."
+      }
+     ],
+     "takeaway": "Kijk ook naar wat er vóór het probleem gebeurt. Misschien kun je het daar al oplossen."
+    },
+    {
+     "type": "h",
+     "text": "Een grotere tas of meer overzicht?"
+    },
+    {
+     "type": "p",
+     "html": "Lina wil een grotere tas. Haar tas is altijd vol en ze kan niets vinden."
+    },
+    {
+     "type": "p",
+     "html": "“Wat wil je met die grotere tas oplossen?” vraagt haar vader."
+    },
+    {
+     "type": "p",
+     "html": "“Ik wil mijn spullen snel kunnen pakken.”"
+    },
+    {
+     "type": "q",
+     "id": "O03",
+     "prompt": "Is meer ruimte vanzelf hetzelfde als meer overzicht?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, een grotere tas is altijd overzichtelijker.",
+       "explanation": "In een grotere tas kan Lina nog steeds moeten zoeken. Meer ruimte lost niet automatisch op wat haar stoort."
+      },
+      {
+       "key": "B",
+       "text": "Nee, misschien helpen vakken of minder losse spullen beter.",
+       "explanation": "Haar doel is overzicht. Nu kan ze verschillende manieren vergelijken, zoals vakken, een etui of een andere indeling."
+      }
+     ],
+     "takeaway": "Vraag eerst: wat wil ik eigenlijk makkelijker maken? Een product, een afspraak of een andere aanpak kan een oplossing zijn."
+    }
+   ]
+  },
+  {
+   "title": "Wat willen mensen echt?",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Mooi gemaakt. Maar voor wie?"
+    },
+    {
+     "type": "p",
+     "html": "Een klas verkoopt zelfgemaakte armbandjes. Er staat duidelijk een prijs bij, maar bijna niemand koopt iets."
+    },
+    {
+     "type": "p",
+     "html": "“Misschien moeten ze goedkoper,” zegt Sem. “Of andere kleuren,” zegt Lina."
+    },
+    {
+     "type": "p",
+     "html": "Aya vraagt: “Hebben we eigenlijk gevraagd wat mensen zelf graag willen?”"
+    },
+    {
+     "type": "q",
+     "id": "O04",
+     "prompt": "Welke vraag helpt het meest om dat te ontdekken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Onze armbandjes zijn toch mooi?",
+       "explanation": "Daarop hoor je misschien een vriendelijk “ja”. Dat vertelt nog niet wat iemand zelf zou kiezen of dragen."
+      },
+      {
+       "key": "B",
+       "text": "Als je zelf een armbandje mocht kiezen, hoe zou dat eruitzien?",
+       "explanation": "Sommigen willen rustige kleuren, anderen hun naam erop. Weer anderen dragen geen armbandjes. Dat geeft de kinderen nieuwe informatie."
+      }
+     ],
+     "takeaway": "Een goed idee begint ook met ontdekken wat een ander graag wil, nodig heeft of handig vindt."
+    },
+    {
+     "type": "h",
+     "text": "Een compliment is nog geen bestelling"
+    },
+    {
+     "type": "p",
+     "html": "Tien mensen bekijken de armbandjes. Acht zeggen dat ze mooi zijn."
+    },
+    {
+     "type": "p",
+     "html": "“Dan verkopen we er vast acht!” zegt Sem."
+    },
+    {
+     "type": "q",
+     "id": "O05",
+     "prompt": "Weet Sem dat al?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, mooi vinden betekent niet vanzelf willen kopen.",
+       "explanation": "Een compliment is fijn, maar iemand kan al genoeg armbandjes hebben of het geld liever anders besteden. De kinderen kunnen enkele voorbeelden aanbieden en zien wat mensen werkelijk kiezen."
+      },
+      {
+       "key": "B",
+       "text": "Ja, iedereen die iets mooi vindt koopt het ook.",
+       "explanation": "Een vriendelijk antwoord is geen toezegging om iets te kopen. De kinderen hebben nog iets te ontdekken voordat ze een grote voorraad maken."
+      }
+     ],
+     "takeaway": "Maak eerst een paar voorbeelden. Kijk wat mensen kiezen voordat je veel tijd en materiaal gebruikt."
+    },
+    {
+     "type": "h",
+     "text": "De planner die het probleem mist"
+    },
+    {
+     "type": "p",
+     "html": "Jules wil kinderen helpen met huiswerk. Hij ontwerpt een planner waarin je opdrachten kunt opschrijven."
+    },
+    {
+     "type": "p",
+     "html": "Hij vraagt een kind hoe het huiswerk gaat. “Ik weet prima wat ik moet doen. Maar ik blijf het uitstellen.”"
+    },
+    {
+     "type": "q",
+     "id": "O06",
+     "prompt": "Helpt de planner vanzelf bij dit probleem?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, een planner helpt bij ieder huiswerkprobleem.",
+       "explanation": "De opdrachten kennen is iets anders dan eraan beginnen. Jules kan eerst beter begrijpen waar dit kind vastloopt."
+      },
+      {
+       "key": "B",
+       "text": "Niet vanzelf: dit kind heeft vooral moeite met beginnen.",
+       "explanation": "Jules vraagt: “Wanneer lukt beginnen je wél?” Het kind vertelt dat samen starten helpt. Nu kan Jules bijvoorbeeld een vast samenwerkmoment laten uitproberen."
+      }
+     ],
+     "takeaway": "Vul niet voor iemand in wat die nodig heeft. Een goede vervolgvraag kan je idee veranderen."
+    },
+    {
+     "type": "h",
+     "text": "Veel belangstelling, weinig bezoekers"
+    },
+    {
+     "type": "p",
+     "html": "Noor wil een tekenmiddag organiseren. Bijna iedereen in de klas zegt tekenen leuk te vinden. Toch komen er maar twee kinderen."
+    },
+    {
+     "type": "p",
+     "html": "“Blijkbaar vinden ze tekenen toch niet leuk,” denkt Noor."
+    },
+    {
+     "type": "q",
+     "id": "O07",
+     "prompt": "Wat kan Noor het beste eerst onderzoeken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Of tijdstip, uitnodiging en aanmelden duidelijk en passend waren.",
+       "explanation": "Sommige kinderen moesten sporten. Anderen wisten niet dat ze zich moesten aanmelden. Noor had wel belangstelling gevraagd, maar nog niet of ze op dit moment konden komen."
+      },
+      {
+       "key": "B",
+       "text": "Hoe ze kan zorgen dat iedereen voortaan tekenen leuk vindt.",
+       "explanation": "Noor hoeft niet ieders smaak te veranderen. Ze kan onderzoeken wie belangstelling heeft en wat het meedoen voor hen mogelijk maakt."
+      }
+     ],
+     "takeaway": "Stel een vraag waarmee je ontdekt wat je echt moet weten."
+    }
+   ]
+  },
+  {
+   "title": "Je hoeft niet alles zelf te weten",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Wie kan je verder helpen?"
+    },
+    {
+     "type": "p",
+     "html": "Yara maakt een tijdschrift over dieren. Ze weet nog niet hoe ze tekst en afbeeldingen netjes op een pagina zet."
+    },
+    {
+     "type": "p",
+     "html": "Haar vriendin weet veel over dieren. Haar tante maakt folders voor haar werk."
+    },
+    {
+     "type": "q",
+     "id": "O08",
+     "prompt": "Wie kan waarschijnlijk vooral helpen met de indeling van de pagina’s?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Haar vriendin, omdat die veel dierenkennis heeft.",
+       "explanation": "Haar vriendin kan meedenken over de inhoud. Dat is een andere soort hulp dan de pagina’s overzichtelijk maken."
+      },
+      {
+       "key": "B",
+       "text": "Haar tante, omdat die ervaring heeft met tekst en afbeeldingen indelen.",
+       "explanation": "Haar tante kan voordoen hoe je tekst en afbeeldingen indeelt. Yara zoekt hulp bij het stukje dat ze nog niet weet."
+      }
+     ],
+     "takeaway": "Bedenk eerst welke kennis of vaardigheid je nodig hebt. Zoek daar iemand bij."
+    },
+    {
+     "type": "h",
+     "text": "Maak je vraag duidelijk"
+    },
+    {
+     "type": "p",
+     "html": "Amir wil een middag organiseren waarop kinderen iets uitvinden. Zijn buurvrouw werkt bij een buurthuis."
+    },
+    {
+     "type": "q",
+     "id": "O09",
+     "prompt": "Met welke vraag kan zij makkelijker helpen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ik zoek een plek voor tien kinderen op woensdagmiddag. Weet jij waar ik dat kan navragen?",
+       "explanation": "De buurvrouw begrijpt wat Amir zoekt. Ze hoeft niet het hele plan over te nemen om hem verder te helpen. Amir kan samen met een ouder verder navragen."
+      },
+      {
+       "key": "B",
+       "text": "Wil je mij helpen met mijn hele idee?",
+       "explanation": "Die vraag is zo groot dat de buurvrouw nog niet weet welk stukje Amir bedoelt. Hij kan vertellen waar hij precies vastloopt."
+      }
+     ],
+     "takeaway": "Eén duidelijke vraag kan jouw volgende stap mogelijk maken."
+    },
+    {
+     "type": "h",
+     "text": "Waar kun je kennis vinden?"
+    },
+    {
+     "type": "p",
+     "html": "Noor wil een animatie maken: een filmpje waarin tekeningen of voorwerpen lijken te bewegen. Ze kent niemand die dat kan."
+    },
+    {
+     "type": "q",
+     "id": "O10",
+     "prompt": "Moet ze wachten tot ze toevallig iemand ontmoet?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, zonder zo iemand kan ze niet beginnen.",
+       "explanation": "Iemand persoonlijk kennen is niet de enige manier om te leren. Je kunt ook vragen waar goede beginnersuitleg te vinden is."
+      },
+      {
+       "key": "B",
+       "text": "Nee, ze kan op meerdere plekken uitleg vinden.",
+       "explanation": "De bibliotheek kan helpen zoeken naar een passend boek. Een leerkracht kent misschien een workshop. Samen met een ouder kan Noor zoeken naar een uitlegfilmpje dat rustig voordoet wat ze nodig heeft."
+      }
+     ],
+     "takeaway": "Een schets of eerste poging helpt om jouw vraag uit te leggen. Bij online contact, aanmelden en betalen vraag je een ouder om mee te kijken."
+    }
+   ]
+  },
+  {
+   "title": "Samen kun je meer opbouwen",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Moet de directeur overal de beste in zijn?"
+    },
+    {
+     "type": "p",
+     "html": "Sofia wil een bedrijf beginnen dat spellen maakt. Ze heeft ideeën, maar kan nog niet programmeren: een computer vertellen hoe het spel moet werken."
+    },
+    {
+     "type": "p",
+     "html": "Ze kent iemand die dat kan. Een ander kan figuren tekenen. Weer iemand anders merkt welke uitleg onduidelijk is."
+    },
+    {
+     "type": "q",
+     "id": "O11",
+     "prompt": "Moet Sofia eerst alles beter kunnen dan deze mensen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, ze kan mensen met verschillende kwaliteiten bij elkaar brengen.",
+       "explanation": "Sofia kan zorgen voor een duidelijk plan, goede afspraken en wat mensen nodig hebben om hun werk te doen. Ze luistert naar hun kennis en neemt verantwoordelijkheid voor het geheel."
+      },
+      {
+       "key": "B",
+       "text": "Ja, de directeur moet iedere taak het beste kunnen.",
+       "explanation": "Een directeur doet het werk niet alleen. Dat een medewerker ergens beter in is, kan het team juist sterker maken."
+      }
+     ],
+     "takeaway": "Je kunt degene zijn die ervoor zorgt dat mensen samen iets bijzonders maken."
+    },
+    {
+     "type": "h",
+     "text": "De medewerker met betere ideeën"
+    },
+    {
+     "type": "p",
+     "html": "Milan begint een bedrijf dat spellen maakt. Hij ontmoet iemand die veel betere spelregels bedenkt dan hijzelf."
+    },
+    {
+     "type": "p",
+     "html": "“Als die meedoet, heb ik straks niet meer de beste ideeën,” denkt hij."
+    },
+    {
+     "type": "q",
+     "id": "O12",
+     "prompt": "Maakt een sterke medewerker Milan een minder goede leider?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, een leider moet steeds boven iedereen uitsteken.",
+       "explanation": "Steeds willen bewijzen dat je de beste bent kan goede bijdragen in de weg zitten. Het gezamenlijke doel is een goed spel maken."
+      },
+      {
+       "key": "B",
+       "text": "Nee, diegene kan het bedrijf juist sterker maken.",
+       "explanation": "Milan kan herkennen wat iemand toevoegt en die persoon ruimte geven. Hij kan zelf ook van die kennis leren."
+      }
+     ],
+     "takeaway": "Een goede leider durft mensen te kiezen van wie hij zelf kan leren."
+    },
+    {
+     "type": "h",
+     "text": "Werk verdelen is ook afstemmen"
+    },
+    {
+     "type": "p",
+     "html": "Sofia vraagt iemand om een uitnodiging voor een spelletjesmiddag te maken. Ze bespreken niet welke informatie erop moet."
+    },
+    {
+     "type": "p",
+     "html": "De uitnodiging ziet er prachtig uit, maar het adres ontbreekt."
+    },
+    {
+     "type": "p",
+     "html": "“Jij zou dat toch doen?” zegt Sofia."
+    },
+    {
+     "type": "q",
+     "id": "O13",
+     "prompt": "Wat had Sofia zelf kunnen doen om dit te helpen voorkomen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Aannemen dat de ander precies wist wat zij bedoelde.",
+       "explanation": "De ander kan niet in Sofia’s hoofd kijken. Alleen een taak noemen geeft nog niet alle informatie om die goed uit te voeren."
+      },
+      {
+       "key": "B",
+       "text": "Bespreken wat erop moest en samen controleren of alles compleet was.",
+       "explanation": "Ze kunnen afspreken wat nodig is, ruimte geven voor vragen en een moment kiezen om samen te kijken. Zo houden ze de verantwoordelijkheid niet alleen bij de maker."
+      }
+     ],
+     "takeaway": "Je hoeft niet alles zelf te doen. Je helpt anderen wel om hun werk goed te kunnen doen."
+    }
+   ]
+  },
+  {
+   "title": "Waarde, prijs, kosten en winst",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Waarom betaalt iemand voor water?"
+    },
+    {
+     "type": "p",
+     "html": "Op een sportdag verkoopt een kraam flesjes water. Er is ook een gratis drinkwatertappunt."
+    },
+    {
+     "type": "p",
+     "html": "Iemand koopt toch een flesje: die heeft geen fles bij zich en wil water meenemen naar de volgende wedstrijd."
+    },
+    {
+     "type": "q",
+     "id": "O14",
+     "prompt": "Waar betaalt die persoon ook voor?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Alleen voor het water. De fles maakt geen verschil.",
+       "explanation": "Het gratis water kan prima zijn. Voor deze persoon maakt de verpakking iets mogelijk wat die nu nodig heeft."
+      },
+      {
+       "key": "B",
+       "text": "Voor het gemak van een fles die je kunt meenemen.",
+       "explanation": "Wat iets iemand oplevert noemen we hier de waarde: bijvoorbeeld gemak, plezier, tijd of een oplossing. Dat kan per persoon verschillen."
+      }
+     ],
+     "takeaway": "Vraag niet alleen wat je verkoopt. Vraag ook wat de ander eraan heeft. De prijs is het bedrag dat je ervoor vraagt."
+    },
+    {
+     "type": "h",
+     "text": "Is alles in het kistje winst?"
+    },
+    {
+     "type": "p",
+     "html": "Noor koopt papier en enveloppen voor <strong>€ 8</strong> . Daarmee maakt ze twintig kaarten. Ze verkoopt ze alle twintig voor <strong>€ 1 per stuk</strong> ."
+    },
+    {
+     "type": "p",
+     "html": "Er zit nu <strong>€ 20</strong> in haar geldkistje. “Twintig euro winst!” zegt Noor."
+    },
+    {
+     "type": "q",
+     "id": "O15",
+     "prompt": "Klopt dat als de materialen haar enige kosten waren?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, ze heeft € 12 winst.",
+       "explanation": "Al het geld dat binnenkomt door verkopen heet omzet: hier € 20. Kosten zijn de uitgaven voor maken en verkopen: hier € 8. Winst is wat na de kosten overblijft. € 20 - € 8 = € 12 winst."
+      },
+      {
+       "key": "B",
+       "text": "Ja, ze heeft € 20 winst.",
+       "explanation": "De € 20 in het kistje is de omzet. De € 8 die Noor eerder uitgaf hoort ook bij het verhaal. Ze heeft die uitgave terugverdiend en houdt daarnaast € 12 over."
+      }
+     ],
+     "takeaway": "Omzet - alle kosten = winst. In deze rekenvoorbeelden staan alle kosten erbij."
+    },
+    {
+     "type": "h",
+     "text": "Meer verkocht. Ook meer verdiend?"
+    },
+    {
+     "type": "p",
+     "html": "Sem en Lina verkopen zelfgemaakte posters. Alle kosten staan in dit overzicht."
+    },
+    {
+     "type": "p",
+     "html": "Twee verkoopmiddagen vergelijken"
+    },
+    {
+     "type": "p",
+     "html": "Bedrag"
+    },
+    {
+     "type": "p",
+     "html": "Sem"
+    },
+    {
+     "type": "p",
+     "html": "Lina"
+    },
+    {
+     "type": "p",
+     "html": "Omzet"
+    },
+    {
+     "type": "p",
+     "html": "€ 30"
+    },
+    {
+     "type": "p",
+     "html": "€ 18"
+    },
+    {
+     "type": "p",
+     "html": "Kosten"
+    },
+    {
+     "type": "p",
+     "html": "€ 24"
+    },
+    {
+     "type": "p",
+     "html": "€ 6"
+    },
+    {
+     "type": "p",
+     "html": "Winst"
+    },
+    {
+     "type": "p",
+     "html": "€ 6"
+    },
+    {
+     "type": "p",
+     "html": "€ 12"
+    },
+    {
+     "type": "p",
+     "html": "Sem zegt: “Er kwam bij mij meer binnen. Dus ik heb meer winst.”"
+    },
+    {
+     "type": "q",
+     "id": "O16",
+     "prompt": "Wie hield na de kosten het meest over?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Sem.",
+       "explanation": "Sem kreeg meer geld binnen, maar gaf ook veel meer uit. Zijn winst is € 30 - € 24 = € 6."
+      },
+      {
+       "key": "B",
+       "text": "Lina.",
+       "explanation": "Lina’s winst is € 18 - € 6 = € 12. Dat is twee keer zoveel als Sem overhield."
+      }
+     ],
+     "takeaway": "Veel verkopen vertelt nog niet het hele verhaal. Kijk ook naar alle kosten."
+    },
+    {
+     "type": "h",
+     "text": "Hogere prijs, automatisch meer winst?"
+    },
+    {
+     "type": "p",
+     "html": "Amir maakt een stripboek. Hij laat alleen verkochte exemplaren drukken. Elk exemplaar kost € 2 en er zijn in dit voorbeeld geen andere kosten."
+    },
+    {
+     "type": "p",
+     "html": "Bij een prijs van € 4 verkoopt hij tien boeken: € 40 omzet − € 20 kosten = <strong>€ 20 winst</strong> ."
+    },
+    {
+     "type": "p",
+     "html": "Nu wil hij € 6 vragen."
+    },
+    {
+     "type": "q",
+     "id": "O17",
+     "prompt": "Weet hij al dat hij daardoor in totaal meer winst maakt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, een hogere prijs geeft altijd meer totale winst.",
+       "explanation": "Per verkocht boek houdt hij meer over. Maar hij moet ook weten hoeveel mensen voor die prijs willen kopen."
+      },
+      {
+       "key": "B",
+       "text": "Nee, het hangt ook af van hoeveel mensen kopen.",
+       "explanation": "Tien kopers bij € 6 geven € 60 omzet - € 20 kosten = € 40 winst. Vier kopers geven € 24 omzet - € 8 kosten = € 16 winst. Dat is minder dan eerst."
+      }
+     ],
+     "takeaway": "Onderzoek wat jouw idee waard is voor de koper. Prijs én verkochte aantallen doen ertoe."
+    },
+    {
+     "type": "h",
+     "text": "Hoeveel zou je kunnen verdienen?"
+    },
+    {
+     "type": "p",
+     "html": "Jules denkt: “Als ik duizend spellen verkoop en na alle kosten vijf euro per spel overhoud, verdien ik vijfduizend euro!”"
+    },
+    {
+     "type": "q",
+     "id": "O18",
+     "prompt": "Wat heeft Jules berekend?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een mogelijke uitkomst als hij duizend spellen verkoopt.",
+       "explanation": "Zijn berekening klopt als hij die spellen verkoopt en die vijf euro werkelijk na alle kosten overblijft. Hij kan nu onderzoeken wie wil kopen en zijn spel laten testen."
+      },
+      {
+       "key": "B",
+       "text": "Geld dat hij al zeker heeft verdiend.",
+       "explanation": "Jules heeft een mogelijk doel berekend. De verkopen hebben nog niet plaatsgevonden. Hij kan zijn grote plan vertalen naar een eerste groep spelers en kopers."
+      }
+     ],
+     "takeaway": "Groot denken geeft richting. Onderzoeken, oefenen en handelen helpen je ontdekken hoe je daar kunt komen."
+    }
+   ]
+  },
+  {
+   "title": "Slim omgaan met tijd en geld",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Wat laat je plan werken?"
+    },
+    {
+     "type": "p",
+     "html": "Ravi verkoopt fietsverlichting op de schoolmarkt. Hij heeft geld voor een opvallend bord óf batterijen waarmee bezoekers de lampjes kunnen uitproberen."
+    },
+    {
+     "type": "q",
+     "id": "O19",
+     "prompt": "Wat helpt nu vooral om te laten zien wat zijn product doet?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De batterijen.",
+       "explanation": "Mensen kunnen ontdekken hoe de lampjes werken. Ravi kan voorlopig zelf een eenvoudig bord maken."
+      },
+      {
+       "key": "B",
+       "text": "Het opvallende bord.",
+       "explanation": "Een bord kan aandacht trekken, maar bezoekers kunnen de lampjes dan nog niet proberen. Ravi kan kiezen wat nu het belangrijkste probleem oplost."
+      }
+     ],
+     "takeaway": "Geef eerst geld uit aan wat jouw plan laat werken. Kijk wat je zelf kunt maken of anders kunt oplossen."
+    },
+    {
+     "type": "h",
+     "text": "Kopen, lenen of eerst proberen?"
+    },
+    {
+     "type": "p",
+     "html": "Noor wil één interview opnemen voor haar schooltijdschrift. Een mooie microfoon kost bijna al haar geld."
+    },
+    {
+     "type": "p",
+     "html": "Haar oom heeft er een die ze mag lenen. Ze kan ook eerst proberen hoe een opname met een telefoon klinkt."
+    },
+    {
+     "type": "q",
+     "id": "O20",
+     "prompt": "Moet Noor meteen een eigen microfoon kopen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja, anders neemt ze haar idee niet serieus.",
+       "explanation": "Een idee serieus nemen betekent ook slim kiezen welke spullen je nodig hebt. Eigendom is niet altijd nodig om te beginnen."
+      },
+      {
+       "key": "B",
+       "text": "Nee, ze kan eerst ontdekken wat nodig is.",
+       "explanation": "Noor test eerst met een telefoon. Als dat duidelijk genoeg klinkt, kan ze daarmee werken. Anders kan ze de microfoon lenen. Zo houdt ze geld over."
+      }
+     ],
+     "takeaway": "Je kunt een idee serieus nemen zonder meteen alles zelf te kopen."
+    },
+    {
+     "type": "h",
+     "text": "Druk bezig of echt verder?"
+    },
+    {
+     "type": "p",
+     "html": "Amir organiseert een toernooi. Hij heeft nog één uur voordat hij de uitnodiging wil versturen."
+    },
+    {
+     "type": "p",
+     "html": "De locatie is nog niet bevestigd. Hij wil ook een mooiere afbeelding voor de uitnodiging maken."
+    },
+    {
+     "type": "q",
+     "id": "O21",
+     "prompt": "Wat moet hij eerst regelen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De afbeelding mooier maken.",
+       "explanation": "Een mooiere afbeelding maakt de locatie nog niet zeker. Die informatie is nodig voordat Amir mensen goed kan uitnodigen."
+      },
+      {
+       "key": "B",
+       "text": "Zeker weten waar het toernooi plaatsvindt.",
+       "explanation": "Amir kiest eerst de taak waarvan de volgende stap afhangt. Daarna kan hij bekijken hoeveel tijd er nog is voor de afbeelding."
+      }
+     ],
+     "takeaway": "Wat moet nu gebeuren zodat je daarna verder kunt?"
+    },
+    {
+     "type": "h",
+     "text": "Een aanbieding voor honderd"
+    },
+    {
+     "type": "p",
+     "html": "Lina heeft materiaal nodig voor tien kaarten. Er is een pakket in de aanbieding voor honderd kaarten. De prijs per kaart is lager, maar het hele pakket kost meer dan een klein pakket."
+    },
+    {
+     "type": "p",
+     "html": "Lina weet nog niet of ze na deze tien kaarten verder wil."
+    },
+    {
+     "type": "q",
+     "id": "O22",
+     "prompt": "Is het grote pakket automatisch de slimste aankoop?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, ze moet kijken wat ze werkelijk gaat gebruiken.",
+       "explanation": "Lina kan eerst klein beginnen. Een lagere prijs per kaart helpt weinig als veel materiaal ongebruikt blijft en ze nu meer geld uitgeeft."
+      },
+      {
+       "key": "B",
+       "text": "Ja, meer krijgen is altijd slimmer kopen.",
+       "explanation": "Meer krijgen is iets anders dan minder uitgeven. De aanbieding kan handig zijn als Lina het materiaal echt nodig heeft, maar dat weet ze nu nog niet."
+      }
+     ],
+     "takeaway": "Een aanbieding is pas handig als ze past bij wat je nodig hebt."
+    },
+    {
+     "type": "h",
+     "text": "Wat levert extra tijd op?"
+    },
+    {
+     "type": "p",
+     "html": "Tess maakt een uitlegfilmpje. Ze blijft de opening opnieuw opnemen omdat haar glimlach nog niet goed genoeg is."
+    },
+    {
+     "type": "p",
+     "html": "Het stukje waarin ze laat zien hoe haar uitvinding werkt ontbreekt nog."
+    },
+    {
+     "type": "q",
+     "id": "O23",
+     "prompt": "Waar heeft de kijker nu het meeste aan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nog een opname van de glimlach.",
+       "explanation": "Tess mag haar filmpje mooi willen maken. Maar de opening perfectioneren helpt de kijker nog niet om haar uitvinding te begrijpen."
+      },
+      {
+       "key": "B",
+       "text": "Een duidelijke uitleg van de uitvinding.",
+       "explanation": "Tess zorgt eerst dat de inhoud duidelijk is. Daarna kan ze kiezen welke verbeteringen nog de moeite waard zijn."
+      }
+     ],
+     "takeaway": "Besteed je tijd aan wat jouw werk beter maakt voor degene die het gaat gebruiken."
+    },
+    {
+     "type": "h",
+     "text": "Slotopdracht: van idee naar proef"
+    },
+    {
+     "type": "p",
+     "html": "Een groep wil een middag organiseren waarop kinderen hun eigen uitvinding maken."
+    },
+    {
+     "type": "p",
+     "html": "Ze hebben ideeën, maar weten nog niet welke kinderen willen komen of wat die leuk vinden. Ze hebben ook nog geen ruimte gereserveerd."
+    },
+    {
+     "type": "q",
+     "id": "O24",
+     "prompt": "Welke eerste stap helpt het plan het meest?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Met een paar mogelijke deelnemers praten en samen met een ouder een geschikte plek navragen.",
+       "explanation": "Zo leren ze voor wie de middag is en wat nodig is. Daarna kunnen ze een kleine proef organiseren, passende taken verdelen en gericht materialen regelen."
+      },
+      {
+       "key": "B",
+       "text": "Meteen veel dure materialen kopen omdat dat professioneel voelt.",
+       "explanation": "Materialen kunnen later nodig zijn, maar de groep weet nog niet welke. Eerst iets belangrijks uitzoeken kan geld en tijd besparen."
+      }
+     ],
+     "takeaway": "Begin met begrijpen. Vind hulp, probeer klein en verbeter met wat je ontdekt."
+    },
+    {
+     "type": "h",
+     "text": "Slotopdracht: wat kan je volgende stap zijn?"
+    },
+    {
+     "type": "p",
+     "html": "De proefmiddag is geweest. De groep kreeg € 40 aan betalingen. Alle kosten samen waren € 25. Ze hielden dus € 15 winst over."
+    },
+    {
+     "type": "p",
+     "html": "Bezoekers vonden het leuk, maar moesten lang wachten op de ene beschikbare schaar."
+    },
+    {
+     "type": "q",
+     "id": "O25",
+     "prompt": "Wat is een gerichte manier om een deel van de winst te gebruiken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Onderzoeken hoeveel extra scharen nodig zijn en die lenen of aanschaffen.",
+       "explanation": "Ze gebruiken de reacties om de volgende middag beter te maken. Geld gebruiken om jouw onderneming verder te helpen heet investeren. Eerst lenen kan ook een manier zijn om geld beschikbaar te houden."
+      },
+      {
+       "key": "B",
+       "text": "Al het geld aan versiering besteden zonder naar het wachten te kijken.",
+       "explanation": "Versiering kan leuk zijn, maar lost het wachten niet op. De groep kan eerst kiezen wat de ervaring van de bezoekers echt verbetert."
+      }
+     ],
+     "takeaway": "Kijk wat je hebt geleerd, wat je overhoudt en welke volgende stap daardoor mogelijk wordt."
+    },
+    {
+     "type": "h",
+     "text": "Van jouw idee naar jouw volgende stap"
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft niet alles zelf te kunnen. Je kunt iets opmerken, goede vragen stellen en mensen vinden die jou verder helpen."
+    },
+    {
+     "type": "p",
+     "html": "Ontdek voor wie jouw idee waarde heeft. Probeer iets kleins, luister naar wat er gebeurt en verbeter jouw aanpak. Kijk naar alle kosten, jouw tijd en wat je overhoudt."
+    },
+    {
+     "type": "p",
+     "html": "Ik zie mogelijkheden. Ik leer van mensen. Ik geef mijn ideeën een kans en zet mijn volgende stap."
+    },
+    {
+     "type": "p",
+     "html": "Als je alle schermen hebt doorlopen, komt de <strong>Ideebouwer</strong> in jouw rugzak. Een herinnering aan wat je hebt onderzocht."
+    }
+   ]
+  },
+  {
+   "title": "Nieuwe situaties: probeer het zelf",
+   "blocks": [
+    {
+     "type": "p",
+     "html": "Maak eerst stap 1 van een situatie. Lees daarna de nieuwe informatie en maak stap 2. Je kunt het onderste deel met een vel papier afdekken totdat je eraan toe bent. De uitleg bij alle keuzes staat in het aparte antwoorddeel. De extra situaties mag je ook proberen; op papier kies je zelf waarmee je verder oefent."
+    },
+    {
+     "type": "h",
+     "text": "Een oplossing voor losse boeken"
+    },
+    {
+     "type": "p",
+     "html": "Inez ziet dat geleende boeken in de klas door elkaar raken. Ze bedenkt gekleurde kaartjes voor in de boeken. Ze weet nog niet waardoor het misgaat."
+    },
+    {
+     "type": "q",
+     "id": "O26",
+     "prompt": "Welke eerste stap geeft bruikbare informatie?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Meteen voor de hele school kaartjes drukken.",
+       "explanation": "Ze weet nog niet of kaartjes bij de oorzaak passen."
+      },
+      {
+       "key": "B",
+       "text": "Alleen vragen welke kleur het mooist is.",
+       "explanation": "Dat vertelt nog niet waarom het overzicht verdwijnt."
+      },
+      {
+       "key": "C",
+       "text": "Aan gebruikers vragen wanneer zij het overzicht kwijtraken.",
+       "explanation": "Zo ontdekt ze het probleem voordat ze de oplossing vastlegt."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Kinderen vertellen dat vooral onduidelijk is wie welk boek heeft geleend."
+    },
+    {
+     "type": "q",
+     "id": "O27",
+     "prompt": "Welke kleine proef sluit hierop aan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Alleen nieuwe omslagen tekenen.",
+       "explanation": "Dat maakt nog niet zichtbaar wie welk boek heeft."
+      },
+      {
+       "key": "B",
+       "text": "De boeken een andere kast geven zonder afspraak over uitlenen.",
+       "explanation": "Dan kan dezelfde onduidelijkheid blijven bestaan."
+      },
+      {
+       "key": "C",
+       "text": "Met toestemming bij vijf boeken een eenvoudig uitleenbriefje testen.",
+       "explanation": "De proef richt zich op het gevonden probleem."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een compliment is een begin"
+    },
+    {
+     "type": "p",
+     "html": "Amir toont een zelfgemaakte speluitleg met plaatjes. Drie kinderen zeggen: “Mooi!” Hij wil weten of ze er echt een spel mee kunnen leren."
+    },
+    {
+     "type": "q",
+     "id": "O28",
+     "prompt": "Welke vraag levert daar informatie over op?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Kun je met deze uitleg de eerste beurt spelen? Laat maar zien.”",
+       "explanation": "Een proef laat zien hoe de uitleg wordt gebruikt."
+      },
+      {
+       "key": "B",
+       "text": "“Vind je mij nu een goede ontwerper?”",
+       "explanation": "Dat gaat over een oordeel over hem, niet over de werking."
+      },
+      {
+       "key": "C",
+       "text": "“Welke kleur vindt iedereen mooi?”",
+       "explanation": "Kleur kan meespelen, maar beantwoordt zijn gebruiksvraag niet."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Twee kinderen snappen de start niet, omdat de beginopstelling ontbreekt."
+    },
+    {
+     "type": "q",
+     "id": "O29",
+     "prompt": "Wat kan Amir gericht aanpassen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een plaatje van de beginopstelling toevoegen en opnieuw testen.",
+       "explanation": "Dat pakt de gevonden onduidelijkheid aan."
+      },
+      {
+       "key": "B",
+       "text": "Honderd extra exemplaren maken.",
+       "explanation": "Dan vermenigvuldigt hij de onduidelijkheid."
+      },
+      {
+       "key": "C",
+       "text": "De kinderen vragen alleen nog complimenten te geven.",
+       "explanation": "Dan krijgt hij minder informatie om te verbeteren."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Samen een buurtquiz maken"
+    },
+    {
+     "type": "p",
+     "html": "Bo heeft een idee voor een buurtquiz. Ze kan vragen bedenken maar weet niet hoe ze een duidelijk invulblad maakt."
+    },
+    {
+     "type": "q",
+     "id": "O30",
+     "prompt": "Welke hulpvraag is concreet?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Wie wil alles voor mij doen?”",
+       "explanation": "Dan blijft onduidelijk wat zij zelf en anderen bijdragen."
+      },
+      {
+       "key": "B",
+       "text": "“Wie kan garanderen dat iedereen komt?”",
+       "explanation": "Dat kan een helper niet garanderen."
+      },
+      {
+       "key": "C",
+       "text": "“Wie kan met mij één overzichtelijk invulblad maken?”",
+       "explanation": "Ze vraagt hulp voor een afgebakende taak."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Een ouder wil helpen met de opmaak. Een vriend wil de vragen testen."
+    },
+    {
+     "type": "q",
+     "id": "O31",
+     "prompt": "Welke taakverdeling gebruikt die hulp?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Bo maakt vijf vragen, de ouder helpt met het blad en de vriend test het.",
+       "explanation": "De taken sluiten aan op ieders bijdrage."
+      },
+      {
+       "key": "B",
+       "text": "Iedereen maakt zonder overleg hetzelfde blad.",
+       "explanation": "Dan missen misschien nog de vragen en de test."
+      },
+      {
+       "key": "C",
+       "text": "De ouder doet alles terwijl Bo niets afspreekt.",
+       "explanation": "Zo is er geen duidelijke samenwerking rond haar idee."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een afspraak met een helper"
+    },
+    {
+     "type": "p",
+     "html": "Lina maakt samen met een vriend een uitlegvideo. Lina schrijft de uitleg. De vriend zou het geluid opnemen, maar de deadline is morgen en Lina weet niet of het lukt."
+    },
+    {
+     "type": "q",
+     "id": "O32",
+     "prompt": "Welke stap geeft duidelijkheid?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Vragen hoe ver hij is en samen afspreken wat morgen haalbaar is.",
+       "explanation": "Zo kan het plan worden aangepast op echte informatie."
+      },
+      {
+       "key": "B",
+       "text": "Aannemen dat hij niets doet omdat zij het nog niet ziet.",
+       "explanation": "Zijn voortgang is nog onbekend."
+      },
+      {
+       "key": "C",
+       "text": "Op het laatste moment alle taken zonder overleg overnemen.",
+       "explanation": "Dan kunnen zij dubbel werken en blijft de afspraak onduidelijk."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De vriend heeft opgenomen, maar er zit veel achtergrondgeluid in. Ze kunnen in een rustige kamer opnieuw opnemen."
+    },
+    {
+     "type": "q",
+     "id": "O33",
+     "prompt": "Wat is een bruikbaar plan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De video zonder luisteren versturen.",
+       "explanation": "Dan blijft het geluid mogelijk onduidelijk."
+      },
+      {
+       "key": "B",
+       "text": "De helper overal de schuld van geven.",
+       "explanation": "Dat verbetert de opname niet."
+      },
+      {
+       "key": "C",
+       "text": "Een kort moment samen plannen om het belangrijkste stuk opnieuw op te nemen.",
+       "explanation": "Ze richten hun tijd op het gevonden probleem."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Wat blijft er over?"
+    },
+    {
+     "type": "p",
+     "html": "Sem maakt zes boekenleggers. Alle materialen samen kosten €6. Hij verkoopt ze alle zes voor €2 per stuk. Zijn eigen tijd rekenen we in dit voorbeeld niet als geldbedrag mee."
+    },
+    {
+     "type": "q",
+     "id": "O34",
+     "prompt": "Wat is zijn winst in dit voorbeeld?",
+     "options": [
+      {
+       "key": "A",
+       "text": "€12, want dat betalen de kopers samen.",
+       "explanation": "Dat is de omzet; de kosten zijn nog niet afgetrokken."
+      },
+      {
+       "key": "B",
+       "text": "€2, want dat is de prijs per stuk.",
+       "explanation": "De prijs van één stuk is niet de totale winst."
+      },
+      {
+       "key": "C",
+       "text": "€6: hij ontvangt €12 en trekt €6 kosten af.",
+       "explanation": "Winst is het bedrag dat na de genoemde kosten overblijft."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Voor een nieuwe serie zijn de materialen weer €6. Hij verkoopt deze keer maar twee boekenleggers voor €2 per stuk. De materialen zijn al gekocht."
+    },
+    {
+     "type": "q",
+     "id": "O35",
+     "prompt": "Wat betekent dat voor deze nieuwe serie?",
+     "options": [
+      {
+       "key": "A",
+       "text": "€4 ontvangen min €6 kosten is €2 verlies.",
+       "explanation": "De kosten verdwijnen niet doordat hij minder verkoopt."
+      },
+      {
+       "key": "B",
+       "text": "Hij heeft opnieuw €6 winst.",
+       "explanation": "Er kwamen nu maar €4 aan verkoopontvangsten binnen."
+      },
+      {
+       "key": "C",
+       "text": "De kosten zijn nu automatisch €2.",
+       "explanation": "Alle materialen voor deze serie zijn al gekocht."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Eerst testen of mooier maken?"
+    },
+    {
+     "type": "p",
+     "html": "Yara heeft twee uur om een eenvoudig spel klaar te maken. Ze moet de regels nog testen. Ze wil ook een mooie doos versieren."
+    },
+    {
+     "type": "q",
+     "id": "O36",
+     "prompt": "Wat helpt het spel nu het meest?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Meteen dure drukbestanden bestellen.",
+       "explanation": "Dan geeft ze geld uit voordat de regels zijn getest."
+      },
+      {
+       "key": "B",
+       "text": "Eerst een korte proef spelen om te zien of de regels werken.",
+       "explanation": "Een werkend spel is belangrijk voor het doel."
+      },
+      {
+       "key": "C",
+       "text": "Alle tijd aan de doos besteden.",
+       "explanation": "Dan weet zij nog niet of het spel te spelen is."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Bij de proef blijkt één ronde veel te lang te duren. Ze heeft nog een uur."
+    },
+    {
+     "type": "q",
+     "id": "O37",
+     "prompt": "Welke stap gebruikt haar tijd gericht?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Meer exemplaren maken om de lange ronde te compenseren.",
+       "explanation": "Meer exemplaren maken de regels niet beter."
+      },
+      {
+       "key": "B",
+       "text": "Eén regel aanpassen en een korte ronde opnieuw testen.",
+       "explanation": "Ze richt zich op het gevonden probleem."
+      },
+      {
+       "key": "C",
+       "text": "Alleen de doos een andere kleur geven.",
+       "explanation": "Dat verandert de lengte van de ronde niet."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: een probleem bij jezelf",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Ravi raakt steeds zijn fietslichtjes kwijt. Hij bedenkt een opbergplek."
+    },
+    {
+     "type": "q",
+     "id": "O38",
+     "prompt": "Hoe ontdekt hij of anderen hetzelfde probleem hebben?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Eerst een grote voorraad bakjes bestellen.",
+       "explanation": "Dan investeert hij voordat hij de behoefte kent."
+      },
+      {
+       "key": "B",
+       "text": "Vragen hoe zij hun lichtjes bewaren en wanneer dat lastig is.",
+       "explanation": "Zo ontdekt hij hun ervaring in plaats van die in te vullen."
+      },
+      {
+       "key": "C",
+       "text": "Aannemen dat iedereen precies hetzelfde probleem heeft.",
+       "explanation": "Zijn eigen ervaring geldt niet automatisch voor iedereen."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Twee kinderen hebben vooral moeite hun lichtjes in het donker terug te vinden."
+    },
+    {
+     "type": "q",
+     "id": "O39",
+     "prompt": "Wat kan hij klein testen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een opvallende vaste opbergplek met hen uitproberen.",
+       "explanation": "De proef sluit aan op hun concrete probleem."
+      },
+      {
+       "key": "B",
+       "text": "Alleen vragen of zij Ravi aardig vinden.",
+       "explanation": "Dat zegt niet of de opbergplek helpt."
+      },
+      {
+       "key": "C",
+       "text": "Iedereen verplichten een bakje te kopen.",
+       "explanation": "Daarmee onderzoekt hij de werking niet."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: gerichte hulp zoeken",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Noor wil een eenvoudig vogelhuisje ontwerpen, maar weet niet hoe hout veilig wordt bewerkt."
+    },
+    {
+     "type": "q",
+     "id": "O40",
+     "prompt": "Wie kan haar bij de volgende stap helpen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Zonder uitleg gereedschap proberen.",
+       "explanation": "Voor gereedschap zijn passende instructies en begeleiding nodig."
+      },
+      {
+       "key": "B",
+       "text": "Een ouder of ervaren begeleider die samen veilig kan plannen en werken.",
+       "explanation": "Ze zoekt passende kennis en begeleiding."
+      },
+      {
+       "key": "C",
+       "text": "Een onbekende online haar adres geven en om bezoek vragen.",
+       "explanation": "Dat is geen veilige manier om hulp te organiseren."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De begeleider kan zaterdag helpen en vraagt of Noor eerst een schets maakt."
+    },
+    {
+     "type": "q",
+     "id": "O41",
+     "prompt": "Welke stap past?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Zonder overleg alle materialen kopen.",
+       "explanation": "Ze weten nog niet wat nodig en passend is."
+      },
+      {
+       "key": "B",
+       "text": "De schets maken en samen materiaal en werkwijze bespreken.",
+       "explanation": "Zo bereidt zij haar deel van het samenwerken voor."
+      },
+      {
+       "key": "C",
+       "text": "Beloven dat het huisje vrijdag al klaar is.",
+       "explanation": "Dat past niet bij de beschikbare begeleiding."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: twee mogelijkheden",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Mila verkoopt met toestemming vier zelfgemaakte kaarten voor €3 per stuk. Alle kosten samen zijn €5."
+    },
+    {
+     "type": "q",
+     "id": "O42",
+     "prompt": "Wat blijft na de genoemde kosten over?",
+     "options": [
+      {
+       "key": "A",
+       "text": "€7: €12 omzet min €5 kosten.",
+       "explanation": "Je trekt alle genoemde kosten van de verkoopontvangsten af."
+      },
+      {
+       "key": "B",
+       "text": "€12 winst.",
+       "explanation": "Dat bedrag is de omzet, niet wat na kosten overblijft."
+      },
+      {
+       "key": "C",
+       "text": "€3 winst.",
+       "explanation": "Dat is de prijs van één kaart."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Ze kan voor €4 extra een mooie verpakking kopen. Ze weet nog niet of een koper die wil."
+    },
+    {
+     "type": "q",
+     "id": "O43",
+     "prompt": "Welke stap gebruikt tijd en geld bewust?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Haar eerdere kosten vergeten.",
+       "explanation": "Die horen bij de berekening van haar plan."
+      },
+      {
+       "key": "B",
+       "text": "Eerst aan een mogelijke koper één verpakkingsvoorbeeld laten zien.",
+       "explanation": "Ze onderzoekt de waarde voordat ze extra kosten maakt."
+      },
+      {
+       "key": "C",
+       "text": "Aannemen dat een duurdere verpakking altijd meer winst geeft.",
+       "explanation": "Extra kosten leiden niet vanzelf tot meer opbrengst."
+      }
+     ]
+    }
+   ],
+   "kind": "practice"
+  }
+ ],
+ "backpack": {
+  "cards": [
+   {
+    "title": "Eerst ontdekken, dan maken.",
+    "text": "Een compliment is nog geen bestelling. Vraag waarvoor iemand jouw idee wil gebruiken en test klein.",
+    "items": []
+   },
+   {
+    "title": "Ik hoef het niet alleen te doen.",
+    "text": "Zoek wie kan helpen bij een concrete volgende stap. Spreek af wie wat doet.",
+    "items": []
+   },
+   {
+    "title": "Ik reken en test voordat ik uitbreid.",
+    "text": "Tel eerst alle genoemde kosten en vergelijk mogelijkheden. Houd tijd over om te testen en verbeteren.",
+    "items": []
+   }
+  ],
+  "tool": {
+   "title": "De Ideebouwer",
+   "text": "Een herinnering aan wat je hebt ontdekt:",
+   "items": [
+    "Ik onderzoek wat nodig is. Ik stel vragen, kijk en probeer uit.",
+    "Ik bouw samen. Ik zoek passende hulp en herken de kracht van anderen.",
+    "Ik kies mijn volgende stap. Ik kijk naar waarde, kosten, winst en mijn tijd."
+   ]
+  }
+ },
+ "parent_info": [
+  {
+   "type": "h",
+   "text": "Voor jou en je ouder"
+  },
+  {
+   "type": "p",
+   "text": "Van idee naar iets bijzonders is een educatieve ondernemersles voor kinderen van 8 tot 12 jaar. De zes onderdelen gaan over problemen herkennen, mensen begrijpen, passende hulp, samenwerken, waarde en winst en slim omgaan met tijd en geld."
+  },
+  {
+   "type": "p",
+   "text": "Je bekijkt verzonnen situaties van buitenaf. Na een eigen keuze open je de uitleg bij beide antwoorden. Je hoeft niets persoonlijks in te vullen en krijgt geen cijfer."
+  },
+  {
+   "type": "p",
+   "text": "Een afgerond scherm betekent dat de uitlegkaarten zijn geopend en je bent doorgegaan. De les kan niet meten of alles gelezen of begrepen is. Samen lezen of bespreken mag altijd."
+  },
+  {
+   "type": "p",
+   "text": "De voorbeelden gaan over leren en uitproberen. Het zijn vereenvoudigde berekeningen, geen echte winkel of betaalomgeving. Waar winst wordt berekend, zijn alle kosten van het voorbeeld genoemd. Er worden geen inkomsten of andere uitkomsten beloofd."
+  },
+  {
+   "type": "p",
+   "text": "Bij echte activiteiten helpen ouders of begeleiders met toestemming, veilig werken, afspraken, aankopen en contact met onbekenden. Hulp vragen is een onderdeel van ondernemend zijn."
+  },
+  {
+   "type": "p",
+   "text": "De Ideebouwer is een aandenken aan het doorlopen van de les. Het is geen beoordeling van talent of een garantie op succes."
+  }
+ ]
+}

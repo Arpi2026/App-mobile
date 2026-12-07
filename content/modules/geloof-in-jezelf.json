@@ -1,0 +1,1270 @@
+{
+ "title": "Geloof in jezelf",
+ "chapters": [
+  {
+   "title": "Vertrouw op jezelf",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Er zit zoveel in jou"
+    },
+    {
+     "type": "p",
+     "html": "Je bent mooi, slim en krachtig. Je hebt ideeën, talenten en eigenschappen die jou bijzonder maken. Sommige ken je al. Andere ga je nog ontdekken."
+    },
+    {
+     "type": "p",
+     "html": "<strong>Je mag groot dromen en geloven dat er voor jou veel mogelijk is.</strong> Als je iets echt graag wilt, geef dat verlangen dan ruimte. Ontdek hoe je kunt beginnen. Probeer, oefen, stel vragen en zoek mensen die met je meedenken."
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft vandaag nog niet te weten hoe de hele weg eruitziet."
+    },
+    {
+     "type": "h",
+     "text": "Geef jezelf de ruimte"
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft niet alles te kunnen. Ontdek wat jij leuk vindt, waar je nieuwsgierig naar bent en waar je van gaat stralen. Daar mag je verder in groeien, op jouw manier en in jouw tempo."
+    },
+    {
+     "type": "p",
+     "html": "Zegt iemand dat jij niet goed genoeg bent? <strong>Die uitspraak bepaalt niet wie jij bent of wat jij kunt worden. Jij bent waardevol, precies zoals je bent.</strong> Een ander kan niet van tevoren weten wat jij allemaal zult leren en ontdekken."
+    },
+    {
+     "type": "p",
+     "html": "Tips kunnen je helpen groeien. Iemand die uitlegt hoe je iets kunt oefenen, geeft je iets om mee verder te gaan. Dat is iets anders dan zeggen dat jij het nooit zult kunnen."
+    },
+    {
+     "type": "p",
+     "html": "En twijfel je een keer aan jezelf? Dan is jouw kracht niet verdwenen. Je mag steun zoeken, opnieuw proberen en jezelf herinneren aan wat je al hebt geleerd."
+    },
+    {
+     "type": "p",
+     "html": "Geloof in jezelf. Geef jouw ideeën een kans. Wees lief voor jezelf en voor anderen, geniet van wat je ontdekt en durf te stralen."
+    },
+    {
+     "type": "h",
+     "text": "Jouw eigen weg"
+    },
+    {
+     "type": "p",
+     "html": "Je gaat naar school. Je kunt fietsen via de korte route of samen met mama lopen. Misschien gaan jullie langs het park, omdat je dat een fijne weg vindt."
+    },
+    {
+     "type": "p",
+     "html": "Alle routes brengen je naar school. De ene duurt wat langer dan de andere. Dat geeft niet: als je op tijd vertrekt, kun je ook onderweg genieten. Welke route je veilig kunt nemen, spreek je met je ouders af. <strong>Zo kun jij ook op verschillende manieren iets leren of bereiken. Je hoeft niet even snel te gaan als iemand anders. Je mag jouw eigen weg ontdekken.</strong>"
+    },
+    {
+     "type": "h",
+     "text": "Wat betekent zelfvertrouwen?"
+    },
+    {
+     "type": "p",
+     "html": "<strong>Zelfvertrouwen betekent dat je op jezelf durft te rekenen.</strong> Je gelooft dat jouw ideeën het proberen waard zijn en dat je kunt leren, keuzes kunt maken en hulp kunt vragen."
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft daarvoor niet alles al te kunnen. Misschien vind je iets spannend of weet je nog niet hoe het moet. Toch kun je denken:"
+    },
+    {
+     "type": "p",
+     "html": "Ik kan een begin maken. Onderweg ontdek ik hoe ik verderkom."
+    },
+    {
+     "type": "p",
+     "html": "Als iets meer tijd kost, zegt dat niet dat jij het niet kunt. Net als bij de weg naar school kun je een andere route proberen, samen op weg gaan of rustig verder oefenen."
+    },
+    {
+     "type": "p",
+     "html": "In de volgende vier situaties kies je welke gedachte iemand helpt. Na je keuze open je de uitleg bij alle antwoorden. Zo onderzoek je ook de andere gedachten. Je krijgt geen cijfer."
+    },
+    {
+     "type": "h",
+     "text": "1 · Spannend én mogelijk"
+    },
+    {
+     "type": "p",
+     "html": "Mila wil iets vertellen voor de klas. Ze vindt dat spannend en oefent haar verhaal eerst thuis."
+    },
+    {
+     "type": "q",
+     "id": "O01",
+     "prompt": "Heeft Mila zelfvertrouwen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee, want met zelfvertrouwen vind je het niet spannend.",
+       "explanation": "Je kunt zelfvertrouwen hebben en iets spannend vinden. Mila hoeft niet te wachten tot de spanning verdwenen is. Ze kan zich voorbereiden en het proberen. Door ervaring op te doen, ontdekt ze steeds beter wat haar helpt."
+      },
+      {
+       "key": "B",
+       "text": "Ja, ze durft het te proberen en helpt zichzelf door te oefenen.",
+       "explanation": "Mila vindt het spannend en gelooft toch dat ze een stap kan zetten. Door te oefenen helpt ze zichzelf. Zelfvertrouwen betekent ook dat je jezelf de kans geeft om iets te leren."
+      },
+      {
+       "key": "C",
+       "text": "Dat weet je pas als haar presentatie goed gaat.",
+       "explanation": "Zelfvertrouwen hangt niet af van één goede presentatie. Ook als Mila een stukje vergeet, heeft ze iets durven proberen en ervaring opgedaan. Daarna kan ze ontdekken wat ze een volgende keer wil gebruiken of oefenen."
+      }
+     ],
+     "takeaway": "Ik mag iets spannend vinden en het toch proberen."
+    },
+    {
+     "type": "h",
+     "text": "2 · Geef jouw idee een kans"
+    },
+    {
+     "type": "p",
+     "html": "In de klas bedenken jullie ideeën voor een feestmiddag. Jij hebt een idee waar je enthousiast over bent. Je wilt het vertellen, maar denkt ineens: misschien vinden ze het niet leuk."
+    },
+    {
+     "type": "q",
+     "id": "O02",
+     "prompt": "Welke gedachte geeft jou vertrouwen om je idee te delen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Mijn idee is het vertellen waard. Ik mag laten horen waar ik enthousiast over ben.”",
+       "explanation": "Jouw ideeën verdienen ruimte. Je hoeft vooraf niet te weten wat iedereen ervan vindt om iets te mogen vertellen. Door jouw idee te delen, geef je anderen de kans om er enthousiast over te worden of met je mee te denken."
+      },
+      {
+       "key": "B",
+       "text": "“Ik luister eerst naar alle andere ideeën. Alleen als het mijne beter is, vertel ik het.”",
+       "explanation": "Luisteren naar anderen kan je nieuwe ideeën geven. Jouw idee hoeft alleen geen wedstrijd te winnen voordat je het mag delen. Misschien voegt het juist iets toe waar nog niemand aan had gedacht."
+      },
+      {
+       "key": "C",
+       "text": "“Ik vraag eerst aan mijn vriend of iedereen mijn idee leuk zal vinden.”",
+       "explanation": "Je mag steun vragen aan je vriend. Maar je vriend kan niet voorspellen wat iedereen zal vinden. Je kunt ook zelf achter jouw idee staan: jij weet waarom je er enthousiast over bent, en dat mag je vertellen."
+      }
+     ],
+     "takeaway": "Mijn stem telt. Ik geef mijn ideeën de ruimte."
+    },
+    {
+     "type": "h",
+     "text": "3 · Jij mag ook beginnen"
+    },
+    {
+     "type": "p",
+     "html": "Je gaat voor het eerst naar een tekenclub. Naast je zit iemand die een prachtige draak tekent. Diegene vertelt dat hij al drie jaar iedere week tekent."
+    },
+    {
+     "type": "p",
+     "html": "Jij wilde ook een draak tekenen, maar je hebt het nog nooit geprobeerd."
+    },
+    {
+     "type": "q",
+     "id": "O03",
+     "prompt": "Welke gedachte helpt jou om te beginnen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Ik kies iets wat ik al kan. Een draak mag ik pas tekenen als ik zeker weet dat hij mooi wordt.”",
+       "explanation": "Je mag kiezen voor iets vertrouwds. Maar je hoeft geen toestemming te verdienen om iets nieuws te proberen. Juist door een draak te tekenen, kun je ontdekken welke vormen, kleuren en ideeën jij wilt gebruiken."
+      },
+      {
+       "key": "B",
+       "text": "“Hij heeft veel geoefend. Ik mag mijn eigen draak maken en ontdekken hoe ik dat wil doen.”",
+       "explanation": "Je ziet dat de ander ervaring heeft en geeft jezelf ook ruimte. Jouw tekening hoeft geen kopie van zijn tekening te worden. Misschien bedenk jij een draak met veren, kleine vleugels of een grappige uitdrukking. Je kunt iets van hem leren en tegelijk jouw eigen ideeën volgen."
+      },
+      {
+       "key": "C",
+       "text": "“Ik moet zorgen dat mijn eerste draak minstens zo goed wordt als die van hem.”",
+       "explanation": "Dan maak je van jouw eerste poging meteen een wedstrijd met iemand die al jaren oefent. Je kunt zijn tekening ook als inspiratie gebruiken: iets wat je op ideeën brengt. Jij mag beginnen waar jij nu bent en plezier hebben in wat je ontdekt."
+      }
+     ],
+     "takeaway": "Ik hoef niet te zijn waar een ander is om mijn eigen begin te maken."
+    },
+    {
+     "type": "h",
+     "text": "4 · Hulp maakt jou niet kleiner"
+    },
+    {
+     "type": "p",
+     "html": "Je wilt zelf een vogelhuisje bouwen. Je hebt een ontwerp getekend en hout uitgezocht. Bij het vastmaken van de onderdelen weet je niet goed welke schroeven geschikt zijn."
+    },
+    {
+     "type": "p",
+     "html": "Je opa heeft ervaring met bouwen en biedt hulp aan."
+    },
+    {
+     "type": "q",
+     "id": "O04",
+     "prompt": "Welke keuze past bij vertrouwen op jezelf?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Als ik echt goed ben, moet ik dit zonder hulp kunnen uitzoeken.”",
+       "explanation": "Zelf iets willen uitzoeken kan leuk zijn. Je hoeft alleen niet alles al te weten om een goede bouwer te zijn. Door uitleg te vragen, leer je iets waarmee je verder kunt. Bij gereedschap en bouwen is hulp van een ervaren volwassene ook belangrijk om veilig te werken."
+      },
+      {
+       "key": "B",
+       "text": "“Opa kan uitleggen welke schroeven passen. Ik vertel mijn plan en we spreken af wat ik zelf veilig kan doen.”",
+       "explanation": "Jij blijft de bedenker en werkt mee aan jouw project. Opa voegt kennis toe die jij kunt gebruiken. Samen bespreken jullie welke stappen jij veilig kunt doen en waarbij hij helpt. Zo bouw je aan het huisje én aan jouw ervaring."
+      },
+      {
+       "key": "C",
+       "text": "“Dan laat ik opa alles maken. Blijkbaar was mijn idee te moeilijk voor mij.”",
+       "explanation": "Dat je bij één onderdeel hulp nodig hebt, betekent niet dat je het hele project moet afgeven. Je hebt al een ontwerp gemaakt en materiaal gekozen. Bespreek welke delen je zelf wilt doen en waar je uitleg bij nodig hebt."
+      }
+     ],
+     "takeaway": "Ik mag hulp gebruiken en zelf verder groeien."
+    },
+    {
+     "type": "h",
+     "text": "Jij hebt een begin gemaakt"
+    },
+    {
+     "type": "sub",
+     "text": "Dit neem je mee"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Je mag iets spannend vinden en toch een stap zetten.",
+      "Jouw ideeën mogen gehoord worden.",
+      "Je mag op jouw eigen niveau beginnen.",
+      "Hulp vragen kan je zelfstandiger maken doordat je iets nieuws leert."
+     ]
+    },
+    {
+     "type": "p",
+     "html": "Ik geloof in mezelf en geef mezelf de kans om te ontdekken wat ik kan."
+    },
+    {
+     "type": "p",
+     "html": "Je kunt verdergaan of hier stoppen. In deze browser blijft je voortgang bewaard."
+    }
+   ]
+  },
+  {
+   "title": "Zie wie jij bent",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Hoe kijk jij naar jezelf?"
+    },
+    {
+     "type": "p",
+     "html": "Je <strong>zelfbeeld</strong> is het beeld dat je van jezelf hebt: hoe je over jezelf denkt en welke eigenschappen je bij jezelf opmerkt."
+    },
+    {
+     "type": "p",
+     "html": "Misschien denk je bij jezelf meteen aan iets waar je goed in bent. Misschien valt je juist iets op wat je nog wilt leren. Maar jij bestaat uit veel meer dan één eigenschap, één moment of één prestatie."
+    },
+    {
+     "type": "p",
+     "html": "Een <strong>prestatie</strong> is iets wat je hebt gedaan of bereikt, bijvoorbeeld een verhaal schrijven of een wedstrijd spelen."
+    },
+    {
+     "type": "p",
+     "html": "In dit hoofdstuk oefen je om jezelf vollediger te bekijken. Je ontdekt kwaliteiten die je misschien al gebruikt zonder erbij stil te staan. Een <strong>kwaliteit</strong> is een waardevolle eigenschap of vaardigheid, zoals nieuwsgierigheid, geduld of duidelijk kunnen uitleggen."
+    },
+    {
+     "type": "h",
+     "text": "1 · Eén puzzel vertelt niet wie jij bent"
+    },
+    {
+     "type": "p",
+     "html": "Noor probeert een moeilijke puzzel op te lossen. Haar vriend ziet de oplossing eerder. Noor denkt: hij is slim en ik niet."
+    },
+    {
+     "type": "p",
+     "html": "Maar Noor bedenkt vaak originele verhalen, kan goed uitleggen hoe een spel werkt en merkt het op wanneer iemand hulp nodig heeft."
+    },
+    {
+     "type": "q",
+     "id": "O05",
+     "prompt": "Welke gedachte helpt Noor om zichzelf eerlijker te bekijken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Mijn vriend was sneller. Dus hij is slim en ik niet.”",
+       "explanation": "Je ziet hoe snel je vriend deze puzzel oploste. Daarmee weet je nog niet wat jullie allemaal kunnen. Slim denken kan op verschillende manieren zichtbaar worden: in een verhaal bedenken, iets begrijpen, goede vragen stellen of een handige oplossing vinden."
+      },
+      {
+       "key": "B",
+       "text": "“Mijn vriend zag deze oplossing eerder. Ik heb ook kwaliteiten en kan nieuwe dingen leren.”",
+       "explanation": "Je geeft de prestatie van je vriend ruimte én ziet wat jij zelf in huis hebt. Jouw kwaliteiten verdwijnen niet doordat iemand anders ergens goed in is. Je mag ze herkennen, waarderen en verder ontwikkelen."
+      },
+      {
+       "key": "C",
+       "text": "“Om mezelf slim te mogen vinden, moet ik de volgende puzzel winnen.”",
+       "explanation": "Je hoeft geen wedstrijd te winnen om jezelf te waarderen. Je kunt plezier hebben in het puzzelen en trots zijn op wat je ontdekt. Jouw waarde hangt niet af van wie het eerst klaar is."
+      }
+     ],
+     "takeaway": "Ik ben meer dan één prestatie. Ik zie mijn kwaliteiten en geef mezelf ruimte om te groeien."
+    },
+    {
+     "type": "h",
+     "text": "2 · Dat doe ik toch gewoon?"
+    },
+    {
+     "type": "p",
+     "html": "Jules speelt een zelfbedacht spel met zijn jongere neefje. Zijn neefje begrijpt de regels nog niet."
+    },
+    {
+     "type": "p",
+     "html": "Jules legt ze rustig uit, doet een ronde voor en bedenkt een eenvoudigere beginregel. Even later kunnen ze samen spelen."
+    },
+    {
+     "type": "p",
+     "html": "“Jij kunt goed uitleggen,” zegt zijn tante. Jules denkt: ik deed toch niets bijzonders?"
+    },
+    {
+     "type": "q",
+     "id": "O06",
+     "prompt": "Wat kan Jules over zichzelf ontdekken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Omdat het voor mij gewoon voelt, is het geen echte kwaliteit.”",
+       "explanation": "Iets wat voor jou vanzelfsprekend voelt, kan voor een ander juist heel waardevol zijn. Jules hielp zijn neefje begrijpen hoe het spel werkt. Dat verdient aandacht, ook als Jules het zelf heel gewoon vindt."
+      },
+      {
+       "key": "B",
+       "text": "“Ik heb blijkbaar talent voor alles wat met lesgeven te maken heeft.”",
+       "explanation": "Dit moment laat zien dat Jules iets waardevols deed: hij legde rustig uit en paste een regel aan. Daar mag hij trots op zijn. Hij hoeft daar nog geen grote conclusie over alles wat hij kan aan vast te maken."
+      },
+      {
+       "key": "C",
+       "text": "“Ik kan rustig uitleggen en mijn uitleg aanpassen aan iemand anders. Dat is een kwaliteit.”",
+       "explanation": "Jules herkent precies wat hij deed. Hij bleef rustig, gaf een voorbeeld en bedacht een aanpassing. Door zulke dingen bij jezelf op te merken, leer je jouw kwaliteiten beter kennen. Misschien kun je die ook op andere momenten gebruiken."
+      }
+     ],
+     "takeaway": "Wat voor mij gewoon voelt, kan ook een kwaliteit zijn."
+    },
+    {
+     "type": "h",
+     "text": "3 · Een fout is iets wat je doet"
+    },
+    {
+     "type": "p",
+     "html": "Je maakt een uitnodiging voor jouw verjaardag. Nadat de uitnodigingen zijn uitgedeeld, ontdek je dat je de verkeerde begintijd hebt opgeschreven."
+    },
+    {
+     "type": "p",
+     "html": "Je schrikt en denkt: wat ben ik toch onhandig."
+    },
+    {
+     "type": "q",
+     "id": "O07",
+     "prompt": "Welke gedachte beschrijft de situatie eerlijk én helpt je verder?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Ik heb een verkeerde tijd opgeschreven. Ik kan zorgen dat iedereen de juiste tijd krijgt.”",
+       "explanation": "Je benoemt wat er gebeurde zonder er een oordeel over jezelf als persoon van te maken. Je kunt samen met een ouder de juiste tijd doorgeven. Voor een volgende uitnodiging kun je bedenken hoe je de gegevens wilt controleren."
+      },
+      {
+       "key": "B",
+       "text": "“Als ik slim was, zou ik zulke fouten nooit maken.”",
+       "explanation": "Ook slimme, zorgvuldige mensen maken fouten. Deze vergissing vertelt dat de tijd verkeerd op de uitnodiging staat. Ze vertelt niet dat jij als persoon onhandig bent. Je kunt verantwoordelijkheid nemen en iets herstellen."
+      },
+      {
+       "key": "C",
+       "text": "“Het doet er niet toe. Ik hoef er niets mee te doen.”",
+       "explanation": "Je hoeft jezelf niet naar beneden te halen. Tegelijk hebben de gasten wel de juiste tijd nodig. Vriendelijk naar jezelf kijken en iets rechtzetten kunnen prima samengaan."
+      }
+     ],
+     "takeaway": "Ik kan een fout herstellen zonder mezelf kleiner te maken."
+    },
+    {
+     "type": "h",
+     "text": "4 · Mag een compliment binnenkomen?"
+    },
+    {
+     "type": "p",
+     "html": "Je hebt een verhaal geschreven. Een klasgenoot zegt: “Ik zag het helemaal voor me. Vooral dat stukje in het bos vond ik mooi beschreven.”"
+    },
+    {
+     "type": "p",
+     "html": "Jij bent blij, maar wilt meteen zeggen: “Het was gewoon geluk.”"
+    },
+    {
+     "type": "q",
+     "id": "O08",
+     "prompt": "Welke reactie geeft jouw eigen werk eerlijk de ruimte?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Dan ben ik dus beter in schrijven dan de anderen.”",
+       "explanation": "Je klasgenoot vertelt wat diegene mooi vond aan jouw verhaal. Je kunt daarvan genieten zonder jezelf met anderen te vergelijken. Het compliment gaat over iets wat jij hebt gemaakt."
+      },
+      {
+       "key": "B",
+       "text": "“Dank je. Ik heb geprobeerd om dat bos echt tot leven te laten komen. Fijn dat je dat merkte.”",
+       "explanation": "Je neemt het compliment aan en herkent jouw eigen bijdrage. Je hebt nagedacht over de beschrijving en iemand merkt dat op. Daar mag je blij mee zijn. Je hoeft jouw werk niet perfect te vinden om een compliment te kunnen ontvangen."
+      },
+      {
+       "key": "C",
+       "text": "“Je zegt dat vast alleen om aardig te zijn.”",
+       "explanation": "Misschien voelt een compliment een beetje ongemakkelijk. Toch heeft je klasgenoot een concreet voorbeeld genoemd. Je mag luisteren naar wat iemand waardeert, zonder het meteen weg te duwen."
+      }
+     ],
+     "takeaway": "Ik mag erkennen wat ik goed heb gedaan."
+    },
+    {
+     "type": "h",
+     "text": "Zie wat je in huis hebt"
+    },
+    {
+     "type": "sub",
+     "text": "Dit neem je mee"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Eén prestatie vertelt niet alles over jou.",
+      "Ook in gewone momenten gebruik je kwaliteiten.",
+      "Een fout verandert jouw waarde niet.",
+      "Je mag een compliment ontvangen en trots zijn op jouw bijdrage."
+     ]
+    },
+    {
+     "type": "p",
+     "html": "Ik zie wat ik in huis heb. Ik ben waardevol en mag verder groeien."
+    }
+   ]
+  },
+  {
+   "title": "Blijf achter jezelf staan",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Jouw stem telt"
+    },
+    {
+     "type": "p",
+     "html": "Andere mensen kunnen je aanmoedigen, tips geven of iets anders vinden dan jij. Soms zegt iemand iets afwijzends over jouw idee of over wat jij kunt."
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft niet iedere uitspraak over te nemen. Je kunt onderzoeken: <strong>krijg ik informatie waarmee ik verder kan, of spreekt iemand alleen een oordeel uit?</strong> Een oordeel is wat iemand ergens van vindt."
+    },
+    {
+     "type": "p",
+     "html": "Achter jezelf staan betekent dat je jouw waarde, wensen en ideeën serieus neemt. Daarbij kun je blijven luisteren en leren."
+    },
+    {
+     "type": "p",
+     "html": "Als iemand je herhaaldelijk kwetst of je je onveilig voelt, hoef je dat niet alleen op te lossen. Vraag hulp aan een ouder of een andere volwassene die je vertrouwt."
+    },
+    {
+     "type": "h",
+     "text": "1 · Een ander kent jouw mogelijkheden nog niet"
+    },
+    {
+     "type": "p",
+     "html": "Je hebt jouw idee voor de feestmiddag verteld. Een klasgenoot zegt: “Een speurtocht? Daar kun jij toch helemaal geen leuke opdrachten voor bedenken?”"
+    },
+    {
+     "type": "p",
+     "html": "Jij had er juist zin in."
+    },
+    {
+     "type": "q",
+     "id": "O09",
+     "prompt": "Welke gedachte helpt je om op jezelf te blijven vertrouwen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Misschien heeft diegene gelijk. Ik kan mijn idee beter laten vallen.”",
+       "explanation": "Eén reactie vertelt niet wat jij allemaal kunt. Je klasgenoot heeft jouw opdrachten nog niet gezien. Je mag zelf ontdekken wat je kunt bedenken en welke hulp je daarbij prettig vindt."
+      },
+      {
+       "key": "B",
+       "text": "“Diegene weet nog niet wat ik kan bedenken. Ik geef mijn idee een kans en werk een eerste opdracht uit.”",
+       "explanation": "Je laat iemand anders niet vooraf bepalen wat er voor jou mogelijk is. Je vertrouwt erop dat jouw idee het onderzoeken waard is. Met een eerste opdracht maak je iets wat je kunt uitproberen en verder ontwikkelen."
+      },
+      {
+       "key": "C",
+       "text": "“Ik moet nu bewijzen dat ik alles alleen kan, zonder hulp.”",
+       "explanation": "Je hoeft jouw waarde niet te bewijzen door alles alleen te doen. Zelfvertrouwen betekent ook dat je hulp durft te gebruiken. Samen nadenken kan jouw idee juist sterker maken."
+      }
+     ],
+     "takeaway": "Een ander bepaalt niet wat ik kan worden. Ik geef mezelf de kans om het te ontdekken."
+    },
+    {
+     "type": "h",
+     "text": "2 · Een tip kan jouw idee sterker maken"
+    },
+    {
+     "type": "p",
+     "html": "Je laat je broer de eerste speurtochtopdracht proberen."
+    },
+    {
+     "type": "p",
+     "html": "“Ik begrijp niet naar welke deur ik moet zoeken. Er zijn drie rode deuren. Misschien kun je er een herkenbaar detail bij zetten.”"
+    },
+    {
+     "type": "p",
+     "html": "Een <strong>detail</strong> is een klein onderdeel waaraan je iets kunt herkennen, zoals een nummer of een bijzondere deurknop."
+    },
+    {
+     "type": "q",
+     "id": "O10",
+     "prompt": "Hoe kun je deze reactie gebruiken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Hij begrijpt mijn opdracht niet. Dus mijn hele speurtocht is slecht.”",
+       "explanation": "Je broer heeft één onduidelijk stukje gevonden. Hij zegt daarmee niet dat jouw hele speurtocht slecht is. Je kunt onderzoeken welk detail helpt, bijvoorbeeld een raam, een nummer of iets naast de deur."
+      },
+      {
+       "key": "B",
+       "text": "“Als ik in mezelf geloof, hoef ik mijn opdracht niet te veranderen.”",
+       "explanation": "In jezelf geloven en een tip gebruiken passen bij elkaar. Jij blijft de bedenker. Nieuwe informatie kan je helpen om jouw idee beter te laten werken."
+      },
+      {
+       "key": "C",
+       "text": "“Hij laat zien waar de aanwijzing onduidelijk is. Ik kan die preciezer maken en opnieuw proberen.”",
+       "explanation": "Je gebruikt zijn ervaring om verder te bouwen. De tip is concreet: je weet welk stukje je kunt bekijken. Daarna kun je opnieuw testen of de aanwijzing duidelijk genoeg is."
+      }
+     ],
+     "takeaway": "Ik vertrouw op mezelf en sta open voor tips waarmee ik verder kan."
+    },
+    {
+     "type": "h",
+     "text": "3 · Mijn voorkeur telt ook"
+    },
+    {
+     "type": "p",
+     "html": "Jij en je vriend mogen ieder een workshop kiezen tijdens een activiteitendag. Een <strong>workshop</strong> is een bijeenkomst waarin je iets leert door het zelf te doen."
+    },
+    {
+     "type": "p",
+     "html": "Jij wilt animatie proberen: tekeningen of voorwerpen zo laten bewegen dat er een filmpje ontstaat. Je vriend kiest voor trommelen."
+    },
+    {
+     "type": "p",
+     "html": "“Ga gewoon met mij mee,” zegt hij. “Alleen naar die andere workshop is toch niet leuk?”"
+    },
+    {
+     "type": "q",
+     "id": "O11",
+     "prompt": "Welke reactie geeft ruimte aan jouw keuze én jullie vriendschap?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Ik wil graag animatie proberen. Jij hebt zin in trommelen. Daarna kunnen we elkaar laten zien wat we hebben gedaan.”",
+       "explanation": "Jullie mogen verschillende dingen leuk vinden. Jij geeft jouw nieuwsgierigheid ruimte en laat je vriend hetzelfde doen. Daarna hebben jullie allebei iets te vertellen. Vriendschap hoeft niet te betekenen dat je altijd dezelfde keuze maakt."
+      },
+      {
+       "key": "B",
+       "text": "“Dan kies ik ook trommelen, want anders is mijn vriend misschien teleurgesteld.”",
+       "explanation": "Je mag samen voor trommelen kiezen als je daar zelf ook zin in hebt. Maar jouw belangstelling telt ook mee. Je hoeft een eigen wens niet meteen op te geven omdat je vriend iets anders kiest."
+      },
+      {
+       "key": "C",
+       "text": "“Als hij mijn workshop niet kiest, is hij blijkbaar geen goede vriend.”",
+       "explanation": "Een andere voorkeur maakt iemand geen slechte vriend. Jullie kunnen elkaars keuze respecteren en toch graag samen zijn. Vertel wat je leuk lijkt aan jouw workshop en luister ook naar zijn enthousiasme."
+      }
+     ],
+     "takeaway": "Mijn voorkeur mag er zijn. We hoeven niet hetzelfde te kiezen om vrienden te zijn."
+    },
+    {
+     "type": "h",
+     "text": "4 · Je kunt jezelf moed geven"
+    },
+    {
+     "type": "p",
+     "html": "Je oefent een nieuw muziekstuk. Thuis lukte een groot deel al. Wanneer je het aan je familie laat horen, raak je halverwege de melodie kwijt."
+    },
+    {
+     "type": "p",
+     "html": "Je stopt. Je voelt je teleurgesteld, want je had graag laten horen wat je geleerd hebt."
+    },
+    {
+     "type": "q",
+     "id": "O12",
+     "prompt": "Wat kun je nu tegen jezelf zeggen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Ik mag pas weer iets laten horen als ik zeker weet dat ik geen fouten maak.”",
+       "explanation": "Je hoeft niet foutloos te spelen om muziek te mogen delen. Door voor iemand te spelen, doe je ook ervaring op. Je kunt een volgende keer bijvoorbeeld een korter stukje kiezen of je bladmuziek erbij houden."
+      },
+      {
+       "key": "B",
+       "text": "“Ik baal, want ik had het anders gehoopt. Ik heb al veel geleerd. Ik kan kiezen of ik opnieuw begin, een stukje speel of later verderga.”",
+       "explanation": "Je erkent jouw teleurstelling en ziet ook wat je al hebt opgebouwd. Daarna geef je jezelf mogelijkheden. Opnieuw proberen, een bekend stukje spelen of even pauzeren kunnen allemaal passende keuzes zijn. Jij hoeft jezelf niet af te schrijven vanwege dit moment."
+      },
+      {
+       "key": "C",
+       "text": "“Ik moet nu doorgaan, ook als ik eigenlijk even rust wil.”",
+       "explanation": "Doorzetten kan fijn zijn wanneer je verder wilt proberen. Je mag ook even rust nemen. Luisteren naar wat je nodig hebt, helpt je om een volgende stap te kiezen. Je hoeft jezelf niet te dwingen om te laten zien dat je vertrouwen hebt."
+      }
+     ],
+     "takeaway": "Ik blijf aan mijn eigen kant staan, ook wanneer iets anders loopt dan ik hoopte."
+    },
+    {
+     "type": "h",
+     "text": "5 · Blijf in jezelf geloven"
+    },
+    {
+     "type": "p",
+     "html": "Je speelt voetbal en wilt beter worden in passen. Een teamgenoot zegt steeds: “Jij kunt er niks van.” Je begint te twijfelen, terwijl je graag speelt en wilt blijven oefenen."
+    },
+    {
+     "type": "q",
+     "id": "O13",
+     "prompt": "Welke gedachte helpt je om achter jezelf te blijven staan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Als hij het zo vaak zegt, zal hij wel weten wat ik kan. Ik kan beter stoppen.”",
+       "explanation": "Dat iemand iets blijft herhalen, maakt het niet waar. Hij kan niet bepalen wat jij allemaal kunt leren. Je mag blijven genieten van voetbal en jezelf de kans geven om te oefenen en vooruit te gaan."
+      },
+      {
+       "key": "B",
+       "text": "“Zijn woorden bepalen niet wat ik kan leren. Ik blijf in mezelf geloven en oefen verder. Ik kan mijn trainer om een bruikbare tip vragen.”",
+       "explanation": "Je geeft zijn woorden niet de leiding over jouw mogelijkheden. Met oefenen en bruikbare tips kun je stappen vooruitzetten. Dat gaat soms sneller en soms rustiger. Blijft hij je kleineren, vertel het dan aan je trainer of een ouder. Je hoeft dat niet alleen op te lossen."
+      },
+      {
+       "key": "C",
+       "text": "“Ik moet nu bewijzen dat ik beter ben dan hij. Anders ben ik niet goed genoeg.”",
+       "explanation": "Jij hoeft jouw waarde niet te bewijzen door hem te verslaan. Je mag jouw eigen vooruitgang belangrijk vinden: een pass die beter aankomt, iets nieuws proberen of fijn samenwerken. Dat geeft jou iets om op verder te bouwen."
+      }
+     ],
+     "takeaway": "Ik blijf in mezelf geloven. Ik kan leren, oefenen en steeds verder groeien."
+    },
+    {
+     "type": "h",
+     "text": "Geef jezelf de ruimte om te stralen"
+    },
+    {
+     "type": "sub",
+     "text": "Dit neem je mee"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Een afwijzende uitspraak bepaalt jouw mogelijkheden niet.",
+      "Een concrete tip kan je helpen groeien.",
+      "Jouw voorkeur verdient ruimte.",
+      "Je kunt jezelf moed geven en een passende volgende stap kiezen.",
+      "Ook als iemand je klein probeert te maken, mag je in jezelf blijven geloven en hulp vragen."
+     ]
+    },
+    {
+     "type": "p",
+     "html": "Ik ben waardevol. Mijn stem telt. Ik geef mezelf de ruimte om te leren, te kiezen en te stralen."
+    }
+   ]
+  },
+  {
+   "title": "Nieuwe situaties: probeer het zelf",
+   "blocks": [
+    {
+     "type": "p",
+     "html": "Maak eerst stap 1 van een situatie. Lees daarna de nieuwe informatie en maak stap 2. Je kunt het onderste deel met een vel papier afdekken totdat je eraan toe bent. De uitleg bij alle keuzes staat in het aparte antwoorddeel. De extra situaties mag je ook proberen; op papier kies je zelf waarmee je verder oefent."
+    },
+    {
+     "type": "h",
+     "text": "De eerste opname"
+    },
+    {
+     "type": "p",
+     "html": "Mila wil een luisterverhaal maken. Ze heeft nog nooit haar stem opgenomen. “Dan zal mijn eerste opname vast niet goed zijn”, denkt ze."
+    },
+    {
+     "type": "q",
+     "id": "O14",
+     "prompt": "Welke stap geeft haar nuttige ervaring?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Wachten tot ze zeker weet dat haar stem perfect klinkt.",
+       "explanation": "Zonder proberen krijgt ze nog geen ervaring."
+      },
+      {
+       "key": "B",
+       "text": "Haar verhaal weggooien omdat de eerste opname kan tegenvallen.",
+       "explanation": "Een eerste poging bepaalt niet wat ze kan leren."
+      },
+      {
+       "key": "C",
+       "text": "Een stukje opnemen en beluisteren.",
+       "explanation": "Zo ontdekt ze wat al werkt en wat ze wil oefenen."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Ze hoort dat haar stem duidelijk is, maar dat ze soms heel snel praat."
+    },
+    {
+     "type": "q",
+     "id": "O15",
+     "prompt": "Wat kan ze met die informatie?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een kort stukje rustiger opnieuw opnemen.",
+       "explanation": "Ze oefent precies wat ze heeft ontdekt."
+      },
+      {
+       "key": "B",
+       "text": "Besluiten dat haar hele stem verkeerd is.",
+       "explanation": "De informatie gaat over het tempo, niet over haar hele stem."
+      },
+      {
+       "key": "C",
+       "text": "Voortaan nooit meer terugluisteren.",
+       "explanation": "Terugluisteren kan juist helpen om een verschil te horen."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een plek in het team"
+    },
+    {
+     "type": "p",
+     "html": "Amir wil helpen bij de schoolkrant. Hij denkt dat alleen kinderen die al heel goed schrijven mee mogen doen. Hij heeft het nog niet gevraagd."
+    },
+    {
+     "type": "q",
+     "id": "O16",
+     "prompt": "Welke stap geeft hem duidelijkheid?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Doen alsof hij alles al kan.",
+       "explanation": "Hij mag eerlijk zijn over wat hij wil leren."
+      },
+      {
+       "key": "B",
+       "text": "Vragen welke taken er zijn en hoe hij kan beginnen.",
+       "explanation": "Zo ontdekt hij mogelijkheden in plaats van ze zelf al uit te sluiten."
+      },
+      {
+       "key": "C",
+       "text": "Aannemen dat iedereen hem zal afwijzen.",
+       "explanation": "Dat weet hij nog niet."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De begeleider vertelt dat hij met een ander kind een kort interview mag voorbereiden."
+    },
+    {
+     "type": "q",
+     "id": "O17",
+     "prompt": "Welke aanpak past daarbij?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Meteen beloven dat hij de hele krant alleen maakt.",
+       "explanation": "Dat is veel meer dan de afgesproken eerste stap."
+      },
+      {
+       "key": "B",
+       "text": "Afzeggen omdat samenwerken betekent dat hij het niet kan.",
+       "explanation": "Samenwerken kan juist helpen om te leren."
+      },
+      {
+       "key": "C",
+       "text": "Samen drie vragen voorbereiden en de afspraak oefenen.",
+       "explanation": "Dat is een concrete manier om te beginnen."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Eén mislukt bouwwerk"
+    },
+    {
+     "type": "p",
+     "html": "Noor bouwde vorige week een stevige brug van papier. Vandaag stort haar nieuwe toren in. “Ik kan helemaal niet bouwen”, zegt ze."
+    },
+    {
+     "type": "q",
+     "id": "O18",
+     "prompt": "Welke reactie gebruikt beide ervaringen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De toren is niet ingestort.",
+       "explanation": "Je hoeft een tegenvaller niet te ontkennen."
+      },
+      {
+       "key": "B",
+       "text": "De toren lukte nog niet; de brug liet zien dat Noor al iets kan bouwen.",
+       "explanation": "Je kijkt naar meer dan één resultaat."
+      },
+      {
+       "key": "C",
+       "text": "De toren bewijst dat haar brug toeval was.",
+       "explanation": "Daar is geen informatie voor."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Noor ontdekt dat de voet van haar toren erg smal was."
+    },
+    {
+     "type": "q",
+     "id": "O19",
+     "prompt": "Wat kan ze nu onderzoeken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Of een bredere voet de toren steviger maakt.",
+       "explanation": "Ze gebruikt de ontdekking voor een volgende proef."
+      },
+      {
+       "key": "B",
+       "text": "Of ze eigenlijk niets kan.",
+       "explanation": "Dat is geen concrete vraag over de toren."
+      },
+      {
+       "key": "C",
+       "text": "Of iedereen haar toren toch de beste wil noemen.",
+       "explanation": "Een compliment maakt de voet niet steviger."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Meer dan één vak"
+    },
+    {
+     "type": "p",
+     "html": "Liv leest langzaam. Ze denkt daarom dat ze nergens goed in is. Bij een groepsopdracht zag ze wel meteen waarom een bouwwerk omviel en bedacht ze een oplossing."
+    },
+    {
+     "type": "q",
+     "id": "O20",
+     "prompt": "Wat kun je op basis hiervan zeggen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Wie langzaam leest, heeft geen sterke kanten.",
+       "explanation": "Dat volgt niet uit haar leestempo."
+      },
+      {
+       "key": "B",
+       "text": "Omdat Liv goed bouwt, hoeft ze niets meer te leren.",
+       "explanation": "Ook een sterke kant kan verder groeien."
+      },
+      {
+       "key": "C",
+       "text": "Lezen vraagt oefening; Liv liet ook zien dat ze een bouwprobleem kon oplossen.",
+       "explanation": "Verschillende vaardigheden kunnen naast elkaar bestaan."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Liv wil een instructie begrijpen. Een klasgenoot biedt aan om om de beurt een stukje te lezen."
+    },
+    {
+     "type": "q",
+     "id": "O21",
+     "prompt": "Welke keuze helpt haar bij dit doel?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Geen hulp aannemen om te bewijzen dat ze alles alleen kan.",
+       "explanation": "Hulp weigeren is geen vereiste voor zelfvertrouwen."
+      },
+      {
+       "key": "B",
+       "text": "De instructie overslaan omdat bouwen al lukt.",
+       "explanation": "Deze opdracht kan nieuwe informatie bevatten."
+      },
+      {
+       "key": "C",
+       "text": "Samen lezen en bespreken wat de stappen betekenen.",
+       "explanation": "De hulp ondersteunt haar doel en laat haar meedoen."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Op het voetbalveld"
+    },
+    {
+     "type": "p",
+     "html": "Een teamgenoot zegt tegen Jesse: “Jij kunt echt niet schieten.” Jesse wil beter worden. De trainer heeft hem een oefening gegeven."
+    },
+    {
+     "type": "q",
+     "id": "O22",
+     "prompt": "Welke reactie helpt Jesse verder?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De losse opmerking bepaalt niet wat hij kan leren; hij kan de oefening blijven doen.",
+       "explanation": "Hij kan achter zichzelf staan en gericht oefenen."
+      },
+      {
+       "key": "B",
+       "text": "Stoppen omdat die teamgenoot het zeker weet.",
+       "explanation": "Die opmerking voorspelt niet wat oefenen oplevert."
+      },
+      {
+       "key": "C",
+       "text": "Nooit meer naar tips luisteren.",
+       "explanation": "Een gerichte tip kan wel nuttig zijn."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De trainer zegt: “Zet je standbeen naast de bal en probeer rustig.”"
+    },
+    {
+     "type": "q",
+     "id": "O23",
+     "prompt": "Wat is het verschil met de opmerking van de teamgenoot?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Jesse moet nu meteen ieder schot raken.",
+       "explanation": "Een tip is een begin om mee te oefenen, geen garantie."
+      },
+      {
+       "key": "B",
+       "text": "De trainer geeft een concrete aanwijzing die Jesse kan uitproberen.",
+       "explanation": "Dat maakt de tip bruikbaar."
+      },
+      {
+       "key": "C",
+       "text": "Er is geen verschil: iedere opmerking is een afwijzing.",
+       "explanation": "De trainer benoemt juist een oefenbare handeling."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een eigen ontwerp"
+    },
+    {
+     "type": "p",
+     "html": "Bo wil een rustige omslag voor haar schrift. Haar vrienden kiezen drukke kleuren. Bo vindt hun omslagen leuk, maar wil haar eigen idee proberen."
+    },
+    {
+     "type": "q",
+     "id": "O24",
+     "prompt": "Welke keuze geeft ruimte aan haar voorkeur?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Eisen dat de anderen ook rustige kleuren gebruiken.",
+       "explanation": "Haar eigen voorkeur hoeft niet voor iedereen te gelden."
+      },
+      {
+       "key": "B",
+       "text": "Haar eigen omslag maken en anderen hun ontwerp laten kiezen.",
+       "explanation": "Verschillende smaken kunnen naast elkaar bestaan."
+      },
+      {
+       "key": "C",
+       "text": "Haar ontwerp weggooien alleen omdat het anders is.",
+       "explanation": "Anders zijn maakt haar idee niet verkeerd."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Een vriend ziet dat de titel bijna dezelfde kleur heeft als de achtergrond. De letters zijn lastig leesbaar."
+    },
+    {
+     "type": "q",
+     "id": "O25",
+     "prompt": "Wat kan Bo doen zonder haar hele idee op te geven?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Iedere tip afwijzen omdat het haar schrift is.",
+       "explanation": "Een eigen keuze kan samengaan met luisteren."
+      },
+      {
+       "key": "B",
+       "text": "Alle kleuren van haar vrienden kopiëren.",
+       "explanation": "Dat is niet nodig om de titel leesbaar te maken."
+      },
+      {
+       "key": "C",
+       "text": "Een duidelijkere kleur voor de titel testen.",
+       "explanation": "Ze gebruikt een tip en houdt haar rustige ontwerp."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: de eerste tekening",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Sem wil een strip tekenen, maar heeft nog geen heel verhaal bedacht."
+    },
+    {
+     "type": "q",
+     "id": "O26",
+     "prompt": "Welke stap helpt hem beginnen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Eén personage en één kort voorval tekenen.",
+       "explanation": "Een klein begin geeft materiaal om mee verder te gaan."
+      },
+      {
+       "key": "B",
+       "text": "Wachten tot alle pagina’s al perfect in zijn hoofd zitten.",
+       "explanation": "Daardoor blijft de eerste poging uit."
+      },
+      {
+       "key": "C",
+       "text": "Concluderen dat hij geen fantasie heeft.",
+       "explanation": "Nog geen compleet verhaal hebben zegt dat niet."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Hij heeft één grappig plaatje getekend en wil weten of de grap duidelijk is."
+    },
+    {
+     "type": "q",
+     "id": "O27",
+     "prompt": "Wat kan hem helpen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Het plaatje aan iemand laten zien en vragen wat die ziet.",
+       "explanation": "Zo krijgt hij informatie over zijn bedoeling."
+      },
+      {
+       "key": "B",
+       "text": "Het meteen weggooien.",
+       "explanation": "Hij kan eerst onderzoeken wat werkt."
+      },
+      {
+       "key": "C",
+       "text": "Alleen vertellen dat het sowieso perfect is.",
+       "explanation": "Daarmee ontdekt hij niet of de grap overkomt."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: een verkeerde noot",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Aya speelde een liedje met één verkeerde noot. De rest lukte."
+    },
+    {
+     "type": "q",
+     "id": "O28",
+     "prompt": "Welke beschrijving klopt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Veel van het liedje lukte en één stukje kan ze oefenen.",
+       "explanation": "Je gebruikt de hele uitvoering."
+      },
+      {
+       "key": "B",
+       "text": "Geen enkele noot lukte.",
+       "explanation": "Dat staat niet in het verhaal."
+      },
+      {
+       "key": "C",
+       "text": "Die ene noot maakt Aya een slechte muzikant.",
+       "explanation": "Eén moment is geen oordeel over haar als persoon."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Aya weet precies bij welke overgang ze struikelde."
+    },
+    {
+     "type": "q",
+     "id": "O29",
+     "prompt": "Wat kan ze gericht oefenen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Doen alsof het nooit gebeurde.",
+       "explanation": "Ze mag het juist gebruiken om te leren."
+      },
+      {
+       "key": "B",
+       "text": "Die overgang langzaam spelen.",
+       "explanation": "Dat sluit aan bij haar ontdekking."
+      },
+      {
+       "key": "C",
+       "text": "Alleen maar denken dat ze slecht is.",
+       "explanation": "Dat geeft geen bruikbare oefenstap."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: een eigen rol",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Ravi wil bij de voorstelling het licht bedienen. Een vriend vindt alleen acteren belangrijk."
+    },
+    {
+     "type": "q",
+     "id": "O30",
+     "prompt": "Wat kan Ravi doen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Doen alsof hij toch liever acteert.",
+       "explanation": "Dat verbergt zijn eigen voorkeur."
+      },
+      {
+       "key": "B",
+       "text": "Zeggen dat acteurs onbelangrijk zijn.",
+       "explanation": "Hij hoeft andere rollen niet kleiner te maken."
+      },
+      {
+       "key": "C",
+       "text": "Vertellen dat hij graag voor het licht kiest.",
+       "explanation": "Ook een rol achter de schermen kan bij hem passen."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De begeleider biedt aan de lichttafel uit te leggen."
+    },
+    {
+     "type": "q",
+     "id": "O31",
+     "prompt": "Welke stap past bij Ravi’s plan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De uitleg volgen en met begeleiding oefenen.",
+       "explanation": "Hij maakt zijn eigen keuze concreet."
+      },
+      {
+       "key": "B",
+       "text": "Zonder uitleg aan alle knoppen draaien.",
+       "explanation": "Voor de apparatuur zijn afspraken nodig."
+      },
+      {
+       "key": "C",
+       "text": "Afzien van hulp om stoer te lijken.",
+       "explanation": "Hulp past bij iets nieuws leren."
+      }
+     ]
+    }
+   ],
+   "kind": "practice"
+  }
+ ],
+ "backpack": {
+  "cards": [
+   {
+    "title": "Ik hoef het nog niet te kunnen om te beginnen.",
+    "text": "Zoek een eerste stap die klein genoeg is om te proberen. Hulp gebruiken hoort daarbij.",
+    "items": []
+   },
+   {
+    "title": "Ik ben meer dan één moment.",
+    "text": "Eén fout of opmerking vertelt niet alles over iemand. Kijk ook naar inzet, kwaliteiten en wat al lukt.",
+    "items": []
+   },
+   {
+    "title": "Mijn stem telt en ik mag leren.",
+    "text": "Maak verschil tussen een losse afwijzing en een concrete tip waarmee je kunt oefenen.",
+    "items": []
+   }
+  ],
+  "tool": {
+   "title": "Het Krachtkompas",
+   "text": "Een herinnering aan wat je hebt geoefend:",
+   "items": [
+    "Ik geef mezelf een kans. Ik mag proberen en hulp gebruiken.",
+    "Ik zie mijn kwaliteiten. Eén moment vertelt niet alles over mij.",
+    "Mijn stem telt. Ik mag kiezen, luisteren en achter mezelf staan."
+   ]
+  }
+ },
+ "parent_info": [
+  {
+   "type": "h",
+   "text": "Voor jou en je ouder"
+  },
+  {
+   "type": "p",
+   "text": "Deze les is gemaakt voor kinderen van 8 tot 12 jaar. Je oefent met gedachten en keuzes rond zelfvertrouwen. Je krijgt geen cijfer en er wordt geen oordeel over jouw gevoelens of karakter gemaakt."
+  },
+  {
+   "type": "p",
+   "text": "Je kunt rustig lezen en de uitleg bij alle antwoorden bekijken. Een ouder kan meelezen of een woord uitleggen. De situaties zijn verzonnen. Je hoeft geen naam of persoonlijk verhaal in te vullen."
+  },
+  {
+   "type": "p",
+   "text": "Dit is een educatieve les, geen psychologische test of behandeling. Het Krachtkompas laat zien dat je de les hebt doorlopen; het bewijst niet hoeveel zelfvertrouwen je hebt."
+  },
+  {
+   "type": "p",
+   "text": "Als iets je bezighoudt of je je onveilig voelt, praat dan met een ouder of een andere volwassene die je vertrouwt."
+  },
+  {
+   "type": "h",
+   "text": "Waar is bij het ontwerp op gelet?"
+  },
+  {
+   "type": "p",
+   "text": "Volledige zinnen, uitleg van nieuwe begrippen, concrete situaties, geen tijdsdruk en geen beloofde uitkomsten. Hulp vragen en luisteren naar bruikbare tips horen bij de les. Positieve gedachten worden gebruikt als aanmoediging, niet als garantie dat iets vanzelf gebeurt."
+  }
+ ]
+}

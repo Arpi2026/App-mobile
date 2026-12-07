@@ -1,0 +1,1123 @@
+{
+ "title": "Ik blijf mezelf",
+ "chapters": [
+  {
+   "title": "Gaat dit eigenlijk over mij?",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Weet je dat je een mooi mens bent?"
+    },
+    {
+     "type": "p",
+     "html": "Je bent een mooi mens, met jouw eigen ideeën, humor, talenten en dingen waar je enthousiast van wordt. Je hoeft niet op iemand anders te lijken om erbij te mogen horen."
+    },
+    {
+     "type": "p",
+     "html": "Soms lacht iemand om iets wat je doet. Soms vindt iemand jouw idee gek of houdt diegene van iets anders. <strong>Jij blijft even waardevol.</strong> Je mag jouw tekening mooi vinden, jouw grap grappig vinden en plezier hebben in wat jij graag doet."
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft niet iedere reactie op jezelf te betrekken. Een ander kan lachen om een grappig moment, met iets anders bezig zijn of gewoon een andere smaak hebben."
+    },
+    {
+     "type": "p",
+     "html": "Blijf jezelf de ruimte geven. Je mag proberen, plezier maken en laten zien wie jij bent. Er zit zoveel moois in jou."
+    },
+    {
+     "type": "h",
+     "text": "Kijk rustig mee"
+    },
+    {
+     "type": "p",
+     "html": "In deze les kijk je van buitenaf naar andere kinderen. Je leest wat er gebeurt en kiest wat jij denkt. Daarna open je de uitleg bij <strong>beide antwoorden</strong> ."
+    },
+    {
+     "type": "p",
+     "html": "Je krijgt geen cijfer en hoeft niets over jezelf te schrijven. Je kunt rustig kijken en ontdekken wat de kinderen doen."
+    },
+    {
+     "type": "p",
+     "html": "Soms weet je niet waarom iemand lacht of kort reageert. Dan hoef je daar niet meteen een vervelend verhaal over jezelf bij te bedenken."
+    },
+    {
+     "type": "p",
+     "html": "Ik kan iets opmerken zonder meteen te weten wat het betekent."
+    },
+    {
+     "type": "h",
+     "text": "1 · Het ruimteschip"
+    },
+    {
+     "type": "p",
+     "html": "Bo loopt langs een lokaal met een groot zelfgemaakt ruimteschip. Binnen lachen twee kinderen."
+    },
+    {
+     "type": "p",
+     "html": "“Lachen ze om jouw ruimteschip?” vraagt zijn vriend."
+    },
+    {
+     "type": "p",
+     "html": "“Geen idee. Ik heb niet gehoord wat ze zeiden,” zegt Bo. “Help je even met de deur?”"
+    },
+    {
+     "type": "q",
+     "id": "O01",
+     "prompt": "Weet Bo zeker dat het gelach over hem gaat?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Bo hoort gelach, maar kent de aanleiding niet. De kinderen kunnen met iets heel anders bezig zijn. Alleen doordat hij langsloopt, weet hij nog niet waar ze om lachen."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Hij hoeft geen vervelend verhaal over zijn ruimteschip te bedenken bij iets wat hij nog niet begrijpt. Hij kan verdergaan met waar hij enthousiast over is."
+      }
+     ],
+     "takeaway": "Niet iedere reactie om mij heen gaat over mij."
+    },
+    {
+     "type": "h",
+     "text": "2 · Vandaag iets anders"
+    },
+    {
+     "type": "p",
+     "html": "Sem vraagt of zijn vriend wil voetballen. “Vandaag wil ik tekenen,” zegt die."
+    },
+    {
+     "type": "p",
+     "html": "“Goed,” zegt Sem. “Dan zoek ik iemand om te voetballen. Laat je straks je tekening zien?”"
+    },
+    {
+     "type": "q",
+     "id": "O02",
+     "prompt": "Betekent de keuze voor tekenen dat de vriend Sem niet meer leuk vindt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Zijn vriend heeft verteld waar hij vandaag zin in heeft. Hij heeft niets gezegd over hoe leuk hij Sem vindt. Vrienden kunnen verschillende dingen willen doen."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Sem geeft ruimte aan beide wensen. Hij kan gaan voetballen en later weer iets met zijn vriend doen. Een andere keuze hoeft geen afwijzing van iemand te zijn."
+      }
+     ],
+     "takeaway": "Een andere keuze is niet automatisch een afwijzing van mij."
+    },
+    {
+     "type": "h",
+     "text": "3 · Een spel is geen persoon"
+    },
+    {
+     "type": "p",
+     "html": "Noor laat haar favoriete spel zien. “Dat spel vind ik saai,” zegt een klasgenoot."
+    },
+    {
+     "type": "p",
+     "html": "“Ik vind de geheime gangen juist leuk,” zegt Noor. Ze gaat verder met spelen."
+    },
+    {
+     "type": "q",
+     "id": "O03",
+     "prompt": "Zegt de klasgenoot hiermee dat Noor saai is?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee.",
+       "explanation": "De klasgenoot vertelt iets over het spel. Noor mag er plezier in houden. Mensen kunnen verschillende spellen leuk vinden zonder iets vervelends over elkaar te denken."
+      },
+      {
+       "key": "B",
+       "text": "Ja.",
+       "explanation": "De uitspraak gaat over het spel, niet over Noor als persoon. Als je die twee uit elkaar houdt, hoef je een andere smaak niet als een oordeel over jezelf te zien."
+      }
+     ],
+     "takeaway": "De mening over mijn spel is geen oordeel over mij."
+    },
+    {
+     "type": "h",
+     "text": "4 · Een korte reactie"
+    },
+    {
+     "type": "p",
+     "html": "Noor laat haar bouwwerk aan haar broer zien. “Ja, mooi,” zegt hij, terwijl hij zijn fietsketting probeert vast te maken."
+    },
+    {
+     "type": "p",
+     "html": "Noor ziet waar hij mee bezig is. “Ik laat het straks nog eens zien.”"
+    },
+    {
+     "type": "q",
+     "id": "O04",
+     "prompt": "Bewijst zijn korte antwoord dat hij haar bouwwerk niet mooi vindt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Een kort antwoord kan verschillende redenen hebben. Haar broer probeert nu zijn fiets te maken. Noor heeft nog weinig gehoord over wat hij van haar bouwwerk vindt."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Zijn aandacht is nu bij zijn fiets. Noor kan later opnieuw iets laten zien of vragen. Ze hoeft zijn korte reactie niet meteen op zichzelf te betrekken."
+      }
+     ],
+     "takeaway": "Een korte reactie vertelt niet meteen wat iemand van mij vindt."
+    },
+    {
+     "type": "h",
+     "text": "Je hoeft het niet voor een ander in te vullen"
+    },
+    {
+     "type": "sub",
+     "text": "Dit heb je ontdekt"
+    },
+    {
+     "type": "p",
+     "html": "Gelach, een korte reactie of een andere voorkeur kan allerlei redenen hebben. Je kunt verder kijken, iets vragen of gewoon doorgaan."
+    },
+    {
+     "type": "p",
+     "html": "Ik hoef niet iedere reactie over mezelf te laten gaan."
+    },
+    {
+     "type": "p",
+     "html": "Neem gerust een pauze. In deze browser blijft je plek bewaard."
+    }
+   ]
+  },
+  {
+   "title": "Ik mag mezelf blijven",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Wat vind jij leuk?"
+    },
+    {
+     "type": "p",
+     "html": "De één leest graag over zeedieren. De ander tekent het liefst draken. Iemand houdt van rustige kleuren en een ander van felgroene raketsokken."
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft het niet allemaal hetzelfde te vinden. Je kunt nieuwsgierig zijn naar wat een ander leuk vindt én plezier houden in jouw eigen keuze."
+    },
+    {
+     "type": "p",
+     "html": "Mijn plezier heeft niet steeds de goedkeuring van een ander nodig."
+    },
+    {
+     "type": "h",
+     "text": "1 · De vliegende aardappel"
+    },
+    {
+     "type": "p",
+     "html": "Twee kinderen bekijken een tekening van een draak met piepkleine vleugels en een enorme buik."
+    },
+    {
+     "type": "p",
+     "html": "“Hij lijkt op een vliegende aardappel!” zegt de één lachend."
+    },
+    {
+     "type": "p",
+     "html": "De maker kijkt naar zijn tekening. “Ja! En hij kan alleen opstijgen als hij niest.” Hij tekent er een grote nieswolk bij."
+    },
+    {
+     "type": "q",
+     "id": "O05",
+     "prompt": "Heeft de maker de ander nodig om zijn tekening mooi te vinden?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Hij mag nieuwsgierig zijn naar wat de ander vindt. Maar hij hoeft niet te wachten op goedkeuring om plezier te hebben in zijn eigen idee. Hij kan zelf kiezen wat hij met een reactie doet."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Hij heeft plezier in zijn eigen idee. Het lachen maakt zijn tekening voor hem niet minder leuk. Hij gebruikt de reactie zelfs om verder te fantaseren."
+      }
+     ],
+     "takeaway": "Een ander reageert. Ik bepaal wat ik daarmee doe."
+    },
+    {
+     "type": "h",
+     "text": "2 · Het boek dat niemand kiest"
+    },
+    {
+     "type": "p",
+     "html": "Vier kinderen kiezen iets voor een rustige middag. Drie kiezen een strip. Lotte neemt een dik boek over mysterieuze zeedieren. “Dat lijkt me saai,” zegt iemand."
+    },
+    {
+     "type": "p",
+     "html": "“Er zit een dier in dat zijn eigen licht maakt. Ik wil weten hoe dat werkt,” zegt Lotte. Ze zoekt een fijne plek en begint te lezen."
+    },
+    {
+     "type": "q",
+     "id": "O06",
+     "prompt": "Maakt de mening van de ander Lottes belangstelling minder waardevol?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee.",
+       "explanation": "De ander vertelt wat die zelf leuk vindt. Lotte mag nieuwsgierig blijven naar zeedieren. Ze kunnen verschillende dingen kiezen en allebei een fijne middag hebben."
+      },
+      {
+       "key": "B",
+       "text": "Ja.",
+       "explanation": "Dat iemand anders het saai vindt, neemt Lottes nieuwsgierigheid niet weg. Haar belangstelling hoeft niet dezelfde te zijn als die van de rest."
+      }
+     ],
+     "takeaway": "Wat een ander saai vindt, kan voor mij juist geweldig zijn."
+    },
+    {
+     "type": "h",
+     "text": "3 · De raketsokken"
+    },
+    {
+     "type": "p",
+     "html": "Sara draagt sokken met felgroene raketten. Als ze haar schoenen uitdoet, zegt iemand: “Wat een gekke sokken!”"
+    },
+    {
+     "type": "p",
+     "html": "Sara kijkt naar haar voeten. “Ja, daarom heb ik ze gekozen. Die ene raket vliegt zelfs de verkeerde kant op.” Daarna doet ze mee met het spel."
+    },
+    {
+     "type": "q",
+     "id": "O07",
+     "prompt": "Moet Sara haar sokken nu minder leuk vinden?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Iemand anders kan ze opvallend of gek vinden, terwijl Sara er juist blij van wordt. Ze hoeft die reactie niet over te nemen als haar eigen mening."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Sara weet waarom ze haar sokken leuk vindt. Haar smaak mag blijven bestaan, ook als een ander iets anders zou kiezen."
+      }
+     ],
+     "takeaway": "Ik mag iets leuk vinden zonder dat een ander het ook leuk vindt."
+    },
+    {
+     "type": "h",
+     "text": "4 · Het begin van een idee"
+    },
+    {
+     "type": "p",
+     "html": "Sam stelt voor om een knikkerbaan te bouwen. De anderen praten verder over iets anders."
+    },
+    {
+     "type": "p",
+     "html": "Sam zegt: “Ik ga alvast een begin maken. Wie wil, kan straks meedoen.”"
+    },
+    {
+     "type": "q",
+     "id": "O08",
+     "prompt": "Moet iedereen meteen enthousiast zijn voordat Sam mag beginnen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee.",
+       "explanation": "Hij mag zijn eigen idee de moeite waard vinden en er plezier aan beleven. Hij geeft de anderen ruimte om later mee te doen, zonder dat zij dat hoeven."
+      },
+      {
+       "key": "B",
+       "text": "Ja.",
+       "explanation": "Weinig reactie vertelt nog niet wat zijn idee kan worden. Sam kan een begin maken op een plek waar hij mag bouwen. Zijn plezier hoeft niet te wachten op de hele groep."
+      }
+     ],
+     "takeaway": "Ik mag mijn idee een kans geven."
+    },
+    {
+     "type": "h",
+     "text": "Geef jouw eigen kleur de ruimte"
+    },
+    {
+     "type": "sub",
+     "text": "Dit heb je ontdekt"
+    },
+    {
+     "type": "p",
+     "html": "Jouw tekening, belangstelling, smaak en ideeën hoeven niet van iedereen dezelfde reactie te krijgen. Jij mag ontdekken waar je blij van wordt."
+    },
+    {
+     "type": "p",
+     "html": "Ik mag plezier houden in wat bij mij past."
+    }
+   ]
+  },
+  {
+   "title": "Wat doe ik met die reactie?",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Er is meer dan één reactie mogelijk"
+    },
+    {
+     "type": "p",
+     "html": "Je kunt zelf ook lachen als je iets grappig vindt. Je kunt rustig doorgaan, een vraag stellen of zeggen dat iets genoeg is."
+    },
+    {
+     "type": "p",
+     "html": "<strong>Je hoeft niet altijd mee te lachen.</strong> Kies wat bij jou past. Als iemand blijft doorgaan terwijl jij wilt dat het stopt, mag je hulp vragen."
+    },
+    {
+     "type": "p",
+     "html": "Soms weet je niet meteen wat je wilt zeggen. Dan kun je er later op terugkomen. Je hoeft niet altijd een grappig antwoord klaar te hebben."
+    },
+    {
+     "type": "h",
+     "text": "1 · De gemiste bal"
+    },
+    {
+     "type": "p",
+     "html": "Sem mist de bal. Zijn vriend lacht."
+    },
+    {
+     "type": "p",
+     "html": "Sem vindt het zelf ook grappig. Hij lacht: “Die miste ik goed, hè? Laat jij eens zien hoe het moet!”"
+    },
+    {
+     "type": "q",
+     "id": "O09",
+     "prompt": "Maakt Sem zichzelf minder waard door om deze misser te lachen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Een misser is een moment, geen beschrijving van wie Sem is. Hij mag erom lachen en toch achter zichzelf blijven staan. Hij kan daarna gewoon verder spelen."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Hij maakt er een gezamenlijk grapje van en gaat verder. Hij hoeft niet foutloos te spelen om plezier te hebben. Dit past omdat hij het zelf ook grappig vindt."
+      }
+     ],
+     "takeaway": "Ik kan lachen om een misser en toch achter mezelf blijven staan."
+    },
+    {
+     "type": "h",
+     "text": "2 · Rustig verder kleuren"
+    },
+    {
+     "type": "p",
+     "html": "“Wat een rare kleuren!” zegt iemand over Mila’s tekening."
+    },
+    {
+     "type": "p",
+     "html": "“Ik vind ze juist mooi bij elkaar,” zegt Mila. Ze kleurt verder."
+    },
+    {
+     "type": "q",
+     "id": "O10",
+     "prompt": "Moet Mila de ander overtuigen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nee.",
+       "explanation": "Ze kan haar voorkeur vertellen en verdergaan. Ze hoeven niet hetzelfde mooi te vinden. Mila hoeft van dit verschil geen discussie te maken."
+      },
+      {
+       "key": "B",
+       "text": "Ja.",
+       "explanation": "Mila mag uitleggen wat ze mooi vindt, maar haar smaak hoeft niet door de ander te worden goedgekeurd. Ze kan ook rustig verder kleuren."
+      }
+     ],
+     "takeaway": "Ik mag mijn voorkeur vertellen en doorgaan."
+    },
+    {
+     "type": "h",
+     "text": "3 · Even vragen"
+    },
+    {
+     "type": "p",
+     "html": "“Nou, lekker handig!” zegt Finn wanneer de bal onder een bank rolt."
+    },
+    {
+     "type": "p",
+     "html": "Bo weet niet hoe hij het bedoelt. “Maak je een grapje, of baal je?”"
+    },
+    {
+     "type": "q",
+     "id": "O11",
+     "prompt": "Kan deze vraag helpen om Finn te begrijpen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Bo hoeft de bedoeling niet te raden. Finn kan zelf vertellen wat hij bedoelt. Met het antwoord weet Bo meer dan met alleen een eerste indruk."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Soms helpt een vraag juist wanneer je iets niet begrijpt. Bo vraagt rustig wat Finn bedoelt, zonder alvast te beslissen dat Finn iets vervelends over hem zegt."
+      }
+     ],
+     "takeaway": "Ik kan iets vragen in plaats van de bedoeling te raden."
+    },
+    {
+     "type": "h",
+     "text": "4 · Nu is het genoeg"
+    },
+    {
+     "type": "p",
+     "html": "Eerst lacht Amir mee om zijn gemiste bal. Als zijn vriend er voor de vijfde keer over begint, zegt hij: “Ja, nu weten we het. Ik wil weer spelen.”"
+    },
+    {
+     "type": "q",
+     "id": "O12",
+     "prompt": "Mag Amir stoppen met meelachen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Iets kan eerst grappig zijn en later genoeg zijn geweest. Amir mag dat aangeven. Zijn vriend hoort daar rekening mee te houden. Blijft het doorgaan, dan mag Amir hulp zoeken."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Dat Amir eerst meelachte, betekent niet dat hij moet blijven lachen. Hij mag van gedachten veranderen en zeggen wat hij nu prettig vindt."
+      }
+     ],
+     "takeaway": "Ik mag aangeven wanneer het genoeg is."
+    },
+    {
+     "type": "h",
+     "text": "Jij blijft een mooi mens"
+    },
+    {
+     "type": "sub",
+     "text": "Dit neem je mee"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Niet iedere reactie gaat over mij.",
+      "Mijn ideeën, smaak en plezier mogen er zijn.",
+      "Ik kan samen lachen, doorgaan, vragen of een grens aangeven."
+     ]
+    },
+    {
+     "type": "p",
+     "html": "Ik ben waardevol. Ik mag mezelf zijn."
+    },
+    {
+     "type": "p",
+     "html": "Als iemand je echt uitlacht, uitscheldt of blijft kleineren, hoef je dat niet anders uit te leggen. Vertel het aan een volwassene die je vertrouwt. Je hoeft dat niet alleen op te lossen."
+    }
+   ]
+  },
+  {
+   "title": "Nieuwe situaties: probeer het zelf",
+   "blocks": [
+    {
+     "type": "p",
+     "html": "Maak eerst stap 1 van een situatie. Lees daarna de nieuwe informatie en maak stap 2. Je kunt het onderste deel met een vel papier afdekken totdat je eraan toe bent. De uitleg bij alle keuzes staat in het aparte antwoorddeel. De extra situaties mag je ook proberen; op papier kies je zelf waarmee je verder oefent."
+    },
+    {
+     "type": "h",
+     "text": "Een lach in de gang"
+    },
+    {
+     "type": "p",
+     "html": "Nina loopt langs twee kinderen die lachen. Eén kijkt even haar kant op. Nina denkt dat haar nieuwe kapsel de reden is."
+    },
+    {
+     "type": "q",
+     "id": "O13",
+     "prompt": "Wat staat op dit moment vast?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ze lachen zeker om Nina’s haar.",
+       "explanation": "Dat is een verklaring, geen vastgesteld feit."
+      },
+      {
+       "key": "B",
+       "text": "Ze lachen zeker om iets heel anders.",
+       "explanation": "Ook dat moet nog blijken."
+      },
+      {
+       "key": "C",
+       "text": "De kinderen lachen; de reden is nog niet bekend.",
+       "explanation": "De blik vertelt nog niet waar de lach over gaat."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Een kind zegt: “We oefenen een gekke stem voor ons toneelstuk. Wil jij hem horen?”"
+    },
+    {
+     "type": "q",
+     "id": "O14",
+     "prompt": "Welke uitleg past bij deze informatie?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een blik naar iemand is altijd een uitnodiging voor een toneelstuk.",
+       "explanation": "Dit voorbeeld geldt niet automatisch voor iedere blik."
+      },
+      {
+       "key": "B",
+       "text": "De kinderen noemen hun toneelstem als reden van de lach.",
+       "explanation": "Nina heeft nu een concrete andere verklaring."
+      },
+      {
+       "key": "C",
+       "text": "Nina’s haar moet toch de echte reden zijn.",
+       "explanation": "Dat negeert de nieuwe informatie."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Geen zwaai terug"
+    },
+    {
+     "type": "p",
+     "html": "Ravi zwaait vanaf de overkant naar Bo. Bo zwaait niet terug en fietst door. Ravi denkt dat Bo hem niet meer aardig vindt."
+    },
+    {
+     "type": "q",
+     "id": "O15",
+     "prompt": "Welke vraag houdt ruimte voor wat nog onbekend is?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Waarom wil Bo nooit meer met Ravi spelen?",
+       "explanation": "Die vraag neemt al een verklaring als feit aan."
+      },
+      {
+       "key": "B",
+       "text": "Hoe kan Ravi zorgen dat Bo altijd terugzwaait?",
+       "explanation": "Hij kan niet bepalen wat een ander altijd doet."
+      },
+      {
+       "key": "C",
+       "text": "Heeft Bo Ravi wel gezien?",
+       "explanation": "Dat kan een belangrijk ontbrekend stukje informatie zijn."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Later vertelt Bo dat ze op een auto lette die uit een uitrit kwam."
+    },
+    {
+     "type": "q",
+     "id": "O16",
+     "prompt": "Wat kan Ravi nu concluderen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ravi mag nooit meer teleurgesteld zijn.",
+       "explanation": "Een gevoel hoeft niet verboden te worden om opnieuw te kijken."
+      },
+      {
+       "key": "B",
+       "text": "Er was een andere reden voor haar aandacht dan Ravi eerst dacht.",
+       "explanation": "Hij heeft extra informatie over dit moment."
+      },
+      {
+       "key": "C",
+       "text": "Bo vindt Ravi nu zeker de allerleukste vriend.",
+       "explanation": "Dat volgt niet uit de uitleg over de auto."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een eigen muziekkeuze"
+    },
+    {
+     "type": "p",
+     "html": "Luca wil drummen. Twee vrienden vinden gitaar leuker. Luca houdt van ritmes en mag met een ouder een proefles kiezen."
+    },
+    {
+     "type": "q",
+     "id": "O17",
+     "prompt": "Welke keuze helpt hem ontdekken wat hij zelf leuk vindt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een drumproefles bekijken of proberen.",
+       "explanation": "Zo onderzoekt hij zijn eigen interesse."
+      },
+      {
+       "key": "B",
+       "text": "Gitaar kiezen alleen omdat de vrienden dat het beste vinden.",
+       "explanation": "Dan heeft hij zijn eigen voorkeur nog niet onderzocht."
+      },
+      {
+       "key": "C",
+       "text": "Besluiten dat gitaar slecht is.",
+       "explanation": "Anderen mogen iets anders leuk vinden."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Bij de proefles merkt Luca dat hij het samenspelen leuk vindt, maar een ritme nog lastig is."
+    },
+    {
+     "type": "q",
+     "id": "O18",
+     "prompt": "Wat past bij die ervaring?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Stoppen omdat plezier betekent dat alles meteen moet lukken.",
+       "explanation": "Iets leren kan ook moeite kosten."
+      },
+      {
+       "key": "B",
+       "text": "Zeggen dat hij al alles kan.",
+       "explanation": "Hij hoeft zijn oefenpunt niet te verbergen."
+      },
+      {
+       "key": "C",
+       "text": "Dat ritme rustig oefenen en bekijken of drummen hem blijft bevallen.",
+       "explanation": "Plezier en iets lastig vinden kunnen tegelijk bestaan."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een opvallend ontwerp"
+    },
+    {
+     "type": "p",
+     "html": "Yara maakt een robot met lange dunne benen. Een vriend vindt brede robots mooier. Yara vindt haar ontwerp juist grappig."
+    },
+    {
+     "type": "q",
+     "id": "O19",
+     "prompt": "Welke conclusie past?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ze hebben verschillende smaken; Yara mag haar ontwerp verder onderzoeken.",
+       "explanation": "Een andere smaak maakt haar idee niet verkeerd."
+      },
+      {
+       "key": "B",
+       "text": "Yara’s robot is fout omdat een vriend iets anders mooi vindt.",
+       "explanation": "Een voorkeur is geen algemene ontwerpregel."
+      },
+      {
+       "key": "C",
+       "text": "De vriend mag geen eigen mening hebben.",
+       "explanation": "Beiden mogen een voorkeur hebben."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De robot valt om. De vriend vraagt of een bredere voet helpt."
+    },
+    {
+     "type": "q",
+     "id": "O20",
+     "prompt": "Hoe kan Yara haar idee én die tip gebruiken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De tip afwijzen omdat die van dezelfde vriend komt.",
+       "explanation": "Een andere smaak sluit een bruikbare tip niet uit."
+      },
+      {
+       "key": "B",
+       "text": "De robot helemaal kopiëren van de vriend.",
+       "explanation": "Dat is niet nodig om de voet te testen."
+      },
+      {
+       "key": "C",
+       "text": "Een bredere voet testen onder de lange benen.",
+       "explanation": "Ze kan haar stijl houden en de stevigheid verbeteren."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een sok in de lucht"
+    },
+    {
+     "type": "p",
+     "html": "Bij het omkleden blijft Sems sok aan zijn broek hangen. Een vriend grinnikt. Sem vindt het zelf ook grappig."
+    },
+    {
+     "type": "q",
+     "id": "O21",
+     "prompt": "Welke reactie kan hen samen laten lachen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een geheim van de vriend vertellen als tegenaanval.",
+       "explanation": "Dat maakt een grappig moment persoonlijk kwetsend."
+      },
+      {
+       "key": "B",
+       "text": "Doen alsof lachen altijd gemeen is.",
+       "explanation": "In deze situatie vindt Sem het zelf ook grappig."
+      },
+      {
+       "key": "C",
+       "text": "“Mijn broek wil blijkbaar een huisdier. Heeft die van jou er ook een?”",
+       "explanation": "Hij maakt een luchtige grap zonder iemand neer te halen."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Sem lacht even mee. Daarna zegt hij dat hij klaar wil zijn voor de training."
+    },
+    {
+     "type": "q",
+     "id": "O22",
+     "prompt": "Welke reactie van de vriend past daarbij?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De sok blijven afpakken terwijl Sem wil stoppen.",
+       "explanation": "Dan wordt zijn grens genegeerd."
+      },
+      {
+       "key": "B",
+       "text": "Het filmpje zonder overleg plaatsen.",
+       "explanation": "Samen lachen is geen toestemming om te delen."
+      },
+      {
+       "key": "C",
+       "text": "Meelachen en daarna verder omkleden.",
+       "explanation": "Een grap hoeft niet eindeloos door te gaan."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een bijnaam die doorgaat"
+    },
+    {
+     "type": "p",
+     "html": "Mila vond een bijnaam eerst grappig. Nu noemen kinderen haar steeds zo en vindt ze het vervelend."
+    },
+    {
+     "type": "q",
+     "id": "O23",
+     "prompt": "Welke reactie maakt haar wens duidelijk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Eerst vond ik het grappig. Nu wil ik dat jullie mijn naam gebruiken.”",
+       "explanation": "Een grens mag veranderen en mag duidelijk worden gezegd."
+      },
+      {
+       "key": "B",
+       "text": "Blijven lachen zodat niemand iets merkt.",
+       "explanation": "Dan is haar veranderde wens niet duidelijk."
+      },
+      {
+       "key": "C",
+       "text": "Iemand anders een vervelende bijnaam geven.",
+       "explanation": "Dat vertelt haar eigen wens niet en kan een ander raken."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Een kind blijft na haar verzoek doorgaan."
+    },
+    {
+     "type": "q",
+     "id": "O24",
+     "prompt": "Welke stap kan helpen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Denken dat hulp vragen betekent dat ze zwak is.",
+       "explanation": "Hulp vragen kan juist een duidelijke stap zijn."
+      },
+      {
+       "key": "B",
+       "text": "Nogmaals duidelijk stoppen zeggen en een vertrouwde volwassene inschakelen als het doorgaat.",
+       "explanation": "Ze hoeft het niet alleen op te lossen."
+      },
+      {
+       "key": "C",
+       "text": "Aannemen dat ze het daarom maar leuk moet vinden.",
+       "explanation": "Een ander die doorgaat bepaalt haar grens niet."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: een stil bericht",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Amir stuurt een bericht in een groepschat. Na tien minuten is er nog geen reactie."
+    },
+    {
+     "type": "q",
+     "id": "O25",
+     "prompt": "Wat weet hij zeker?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De groep vindt hem niet leuk.",
+       "explanation": "Daarvoor ontbreekt informatie."
+      },
+      {
+       "key": "B",
+       "text": "Iedereen heeft het al gelezen.",
+       "explanation": "Dat staat niet in het verhaal."
+      },
+      {
+       "key": "C",
+       "text": "Er is nog geen antwoord; de reden weet hij niet.",
+       "explanation": "Mensen kunnen bijvoorbeeld nog bezig zijn."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Later zegt een vriend dat de groep tijdens die tijd aan het sporten was."
+    },
+    {
+     "type": "q",
+     "id": "O26",
+     "prompt": "Wat doet die informatie?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ze maakt Amirs eerste gevoel verboden.",
+       "explanation": "Je kunt een gevoel hebben en daarna opnieuw kijken."
+      },
+      {
+       "key": "B",
+       "text": "Ze geeft een verklaring die niet over Amir als persoon gaat.",
+       "explanation": "De stilte kan bij hun activiteit horen."
+      },
+      {
+       "key": "C",
+       "text": "Ze bewijst dat berichten altijd snel moeten worden beantwoord.",
+       "explanation": "Dat volgt er niet uit."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: een nieuw boek",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Noor houdt van ruimteboeken. Een vriend leest liever avonturen."
+    },
+    {
+     "type": "q",
+     "id": "O27",
+     "prompt": "Wat kan Noor doen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Zeggen dat avonturenboeken waardeloos zijn.",
+       "explanation": "Ze hoeft de voorkeur van de ander niet af te wijzen."
+      },
+      {
+       "key": "B",
+       "text": "Haar ruimteboek lezen en de ander zijn boek laten kiezen.",
+       "explanation": "Verschillende interesses passen naast elkaar."
+      },
+      {
+       "key": "C",
+       "text": "Haar interesse verbergen om hetzelfde te lijken.",
+       "explanation": "Dat is niet nodig om vrienden te zijn."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De vriend wil weten wat Noor interessant vindt aan de maan."
+    },
+    {
+     "type": "q",
+     "id": "O28",
+     "prompt": "Welke reactie geeft verbinding?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Eisen dat hij alle ruimteboeken gaat lezen.",
+       "explanation": "Interesse vragen is geen belofte om dezelfde hobby te krijgen."
+      },
+      {
+       "key": "B",
+       "text": "Stoppen met praten omdat hun boeken verschillen.",
+       "explanation": "Ze kunnen juist iets aan elkaar vertellen."
+      },
+      {
+       "key": "C",
+       "text": "Een leuk weetje delen en ook vragen naar zijn boek.",
+       "explanation": "Beiden krijgen ruimte voor hun interesse."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: de grap is klaar",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Bo struikelt over een woord tijdens het voorlezen. Ze lacht zelf kort."
+    },
+    {
+     "type": "q",
+     "id": "O29",
+     "prompt": "Wat betekent haar lach?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Dat iedereen haar voortaan zo mag noemen.",
+       "explanation": "Dat is niet afgesproken."
+      },
+      {
+       "key": "B",
+       "text": "Dat zij nooit hulp mag vragen.",
+       "explanation": "Lachen sluit een grens of hulp niet uit."
+      },
+      {
+       "key": "C",
+       "text": "Dat zij dit moment grappig kan vinden; het geeft geen toestemming om haar steeds na te doen.",
+       "explanation": "Een lach heeft geen onbeperkte betekenis."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Een kind doet haar na. Bo zegt dat zij dat niet leuk vindt."
+    },
+    {
+     "type": "q",
+     "id": "O30",
+     "prompt": "Welke reactie past daarbij?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Zeggen dat Bo dan maar niet had moeten lachen.",
+       "explanation": "Zij mag van mening of gevoel veranderen."
+      },
+      {
+       "key": "B",
+       "text": "Stoppen met nadoen en haar laten verderlezen.",
+       "explanation": "Dat respecteert haar duidelijke wens."
+      },
+      {
+       "key": "C",
+       "text": "Doorgaan omdat Bo eerst zelf lachte.",
+       "explanation": "Haar eerste lach vervangt haar huidige grens niet."
+      }
+     ]
+    }
+   ],
+   "kind": "practice"
+  }
+ ],
+ "backpack": {
+  "cards": [
+   {
+    "title": "Niet alles gaat over mij.",
+    "text": "Kijk eerst wat je weet. Er kunnen meerdere verklaringen zijn voor wat iemand doet.",
+    "items": []
+   },
+   {
+    "title": "Mijn plezier mag er zijn.",
+    "text": "Je mag onderzoeken wat bij jou past. De voorkeur van een ander hoeft niet jouw voorkeur te worden.",
+    "items": []
+   },
+   {
+    "title": "Ik kies mijn reactie bewust.",
+    "text": "Een grap kan verbinden als iedereen mee kan lachen. Blijft iets vervelend, zeg het duidelijk en vraag zo nodig hulp.",
+    "items": []
+   }
+  ],
+  "tool": {
+   "title": "De Eigen Ster",
+   "text": "Een herinnering aan wat je hebt geoefend:",
+   "items": [
+    "Ik kijk verder. Niet iedere reactie gaat over mij.",
+    "Ik houd mijn plezier. Mijn ideeën en smaak mogen er zijn.",
+    "Ik kies mijn reactie. Ik kan lachen, doorgaan, vragen of een grens aangeven."
+   ]
+  }
+ },
+ "parent_info": [
+  {
+   "type": "h",
+   "text": "Voor jou en je ouder"
+  },
+  {
+   "type": "p",
+   "text": "Deze les is gemaakt voor kinderen van 8 tot 12 jaar. Je bekijkt twaalf verzonnen situaties van buitenaf. Je hoeft niets over jezelf te vertellen of op te schrijven."
+  },
+  {
+   "type": "p",
+   "text": "Na je eigen antwoord open je de uitleg bij beide antwoorden. Een vinkje betekent dat een kaart is geopend. De les kan niet meten of alles is begrepen. Samen nalezen en bespreken mag altijd."
+  },
+  {
+   "type": "p",
+   "text": "Je krijgt geen cijfer en je gevoelens krijgen geen goed-of-foutscore. De les is educatief en is geen psychologische test of behandeling. Er wordt geen verandering van het brein of gedrag gegarandeerd."
+  },
+  {
+   "type": "p",
+   "text": "Je hoeft jezelf niet te veranderen om een ander tevreden te houden. Je kunt ook luisteren, rekening houden met anderen en jouw grens aangeven. Meelachen hoeft nooit. Als iemand je kwetst of je je onveilig voelt, zoek je hulp bij een volwassene die je vertrouwt."
+  },
+  {
+   "type": "p",
+   "text": "De Eigen Ster herinnert je aan het doorlopen van de les. Je bent ook zonder die ster even waardevol."
+  }
+ ]
+}

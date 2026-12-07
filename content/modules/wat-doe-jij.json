@@ -1,0 +1,1391 @@
+{
+ "title": "Wat doe jij?",
+ "chapters": [
+  {
+   "title": "Zie je de ander?",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Kleine keuzes, groot verschil"
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft geen groot cadeau te geven of een heldendaad te doen om iets voor iemand te betekenen. Even luisteren, iets teruggeven of iemand laten meedoen kan al verschil maken."
+    },
+    {
+     "type": "p",
+     "html": "In deze les bekijk je korte situaties. Je kiest eerst zelf een antwoord. Daarna open je de uitleg bij <strong>alle antwoorden</strong> . Zo ontdek je ook wat een andere keuze kan betekenen."
+    },
+    {
+     "type": "p",
+     "html": "Je krijgt geen cijfer. Je onderzoekt gedrag: wat iemand doet of zegt. Een keuze maakt iemand niet meteen een goed of slecht mens. Je kunt leren, herstellen en opnieuw kiezen."
+    },
+    {
+     "type": "p",
+     "html": "We beginnen met aandacht voor anderen. Je kunt iets opmerken en een vraag stellen. De ander mag zelf vertellen wat die prettig vindt."
+    },
+    {
+     "type": "h",
+     "text": "1 · Je zus heeft het moeilijk"
+    },
+    {
+     "type": "p",
+     "html": "Je ziet dat je zus het moeilijk heeft. Je vraagt: “Wil je vertellen wat er is?”"
+    },
+    {
+     "type": "q",
+     "id": "O01",
+     "prompt": "Is dat behulpzaam?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Je laat merken dat je aandacht voor haar hebt. Alleen al luisteren kan fijn zijn. Je hoeft haar probleem niet op te lossen om iets voor haar te betekenen."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Misschien weet je nog niet wat je kunt doen. Een rustige vraag kan juist helpen om dat te ontdekken. Je zus mag zelf kiezen of ze wil praten."
+      }
+     ],
+     "takeaway": "Met aandacht en een vraag kan ik iets voor iemand betekenen."
+    },
+    {
+     "type": "h",
+     "text": "2 · Je moeder is moe"
+    },
+    {
+     "type": "p",
+     "html": "Je ziet dat je moeder moe is. Je ruimt uit jezelf je spullen op."
+    },
+    {
+     "type": "q",
+     "id": "O02",
+     "prompt": "Is dat lief?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Je ziet iets wat je kunt doen om te helpen. Een kleine actie kan voor iemand veel betekenen. Jij hoeft haar vermoeidheid niet op te lossen; jouw spullen opruimen is een fijne bijdrage."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Je hoeft niet verantwoordelijk te zijn voor hoe je moeder zich voelt om toch iets liefs te kunnen doen. Je eigen spullen opruimen kan haar helpen en maakt de ruimte voor jullie allebei prettiger."
+      }
+     ],
+     "takeaway": "Ik kan uit mezelf een kleine, behulpzame bijdrage leveren."
+    },
+    {
+     "type": "h",
+     "text": "3 · Iemand zit alleen"
+    },
+    {
+     "type": "p",
+     "html": "Een klasgenoot zit op een bankje terwijl anderen spelen."
+    },
+    {
+     "type": "q",
+     "id": "O03",
+     "prompt": "Weet je zeker dat diegene verdrietig is?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Dat zou kunnen, maar het hoeft niet. Misschien geniet diegene even van de rust. Je kunt vragen: “Wil je gezelschap?” Dan hoeft jouw eerste indruk niet het antwoord te zijn."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Alleen zitten kan verschillende redenen hebben. Je kunt vriendelijk vragen of diegene gezelschap wil. Luister naar het antwoord; ook graag even alleen willen zijn is prima."
+      }
+     ],
+     "takeaway": "Ik vraag wat iemand wil, in plaats van het alleen te raden."
+    },
+    {
+     "type": "h",
+     "text": "4 · Echt luisteren"
+    },
+    {
+     "type": "p",
+     "html": "Je vriend vertelt iets wat hem bezighoudt. Op jouw scherm speelt nog een filmpje."
+    },
+    {
+     "type": "q",
+     "id": "O04",
+     "prompt": "Wat geeft hem op dat moment meer aandacht?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ondertussen naar het filmpje blijven kijken.",
+       "explanation": "Je kunt misschien een paar woorden horen, maar een filmpje trekt ook jouw aandacht. Door het even te stoppen, maak je meer ruimte om te begrijpen wat je vriend vertelt."
+      },
+      {
+       "key": "B",
+       "text": "Het filmpje even stoppen en luisteren.",
+       "explanation": "Je geeft jezelf de kans om echt te horen wat hij vertelt. Als je nu niet kunt luisteren, kun je dat ook eerlijk zeggen en afspreken wanneer je wel tijd hebt."
+      }
+     ],
+     "takeaway": "Ik kan bewust ruimte maken om te luisteren."
+    },
+    {
+     "type": "h",
+     "text": "5 · Eerst vragen"
+    },
+    {
+     "type": "p",
+     "html": "Je broertje probeert zijn jas dicht te maken. Het lukt nog niet meteen."
+    },
+    {
+     "type": "q",
+     "id": "O05",
+     "prompt": "Wat doe je eerst?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Het meteen van hem overnemen.",
+       "explanation": "Misschien wil hij nog even zelf proberen. Als je het meteen overneemt, weet je niet welke hulp hij wil. Een vraag geeft hem ruimte om dat te vertellen."
+      },
+      {
+       "key": "B",
+       "text": "Vragen of hij hulp wil.",
+       "explanation": "Je ontdekt of hij hulp prettig vindt. Misschien wil hij een aanwijzing, misschien samen proberen of nog even zelf zoeken. Zo past jouw hulp beter bij hem."
+      }
+     ],
+     "takeaway": "Ik vraag welke hulp prettig is."
+    },
+    {
+     "type": "h",
+     "text": "6 · Mag je ernaar vragen?"
+    },
+    {
+     "type": "p",
+     "html": "Iemand zegt dat het goed gaat, maar huilt even later."
+    },
+    {
+     "type": "q",
+     "id": "O06",
+     "prompt": "Mag je rustig vragen hoe het gaat?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Je kunt laten merken dat je wilt luisteren. De ander mag zelf kiezen wat die wil vertellen. Een rustig “Wil je dat ik even bij je blijf?” kan ook fijn zijn."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Je hoeft niet te doen alsof je niets ziet. Je kunt vriendelijk iets vragen zonder door te dringen. Respecteer het als diegene nu niet wil praten."
+      }
+     ],
+     "takeaway": "Ik kan betrokken zijn en de ander ruimte geven."
+    },
+    {
+     "type": "h",
+     "text": "7 · Een nieuw kind doet mee"
+    },
+    {
+     "type": "p",
+     "html": "Een nieuw kind kent jullie spel nog niet."
+    },
+    {
+     "type": "q",
+     "id": "O07",
+     "prompt": "Wat helpt om mee te kunnen doen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De regels voordoen.",
+       "explanation": "Wat voor jullie bekend is, kan voor iemand anders nieuw zijn. Een voorbeeld maakt aansluiten makkelijker. Vraag daarna of diegene wil beginnen of nog iets wil weten."
+      },
+      {
+       "key": "B",
+       "text": "Zeggen dat het vanzelf duidelijk wordt.",
+       "explanation": "Misschien ontdekt diegene een deel tijdens het spelen. Toch kan een kort voorbeeld het begin veel prettiger maken. Dan hoeft het kind niet steeds te raden wat de bedoeling is."
+      }
+     ],
+     "takeaway": "Met een beetje uitleg kan iemand makkelijker aansluiten."
+    },
+    {
+     "type": "h",
+     "text": "8 · Niet willen vertellen"
+    },
+    {
+     "type": "p",
+     "html": "Je vriend is verdrietig, maar wil niet vertellen waarom."
+    },
+    {
+     "type": "q",
+     "id": "O08",
+     "prompt": "Wat doe je?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Blijven vragen tot hij antwoord geeft.",
+       "explanation": "Je wilt misschien graag helpen, maar blijven vragen kan als druk voelen. Je kunt laten merken dat je er bent en hem zelf laten kiezen wanneer hij iets vertelt."
+      },
+      {
+       "key": "B",
+       "text": "Zeggen dat je wilt luisteren als hij daar later zin in heeft.",
+       "explanation": "Je geeft ruimte en laat tegelijk merken dat je betrokken bent. Je kunt ook vragen of hij liever even samen iets doet. Bij zorgen over zijn veiligheid vraag je hulp aan een volwassene."
+      }
+     ],
+     "takeaway": "Aandacht geven kan ook betekenen dat ik ruimte laat."
+    },
+    {
+     "type": "h",
+     "text": "Aandacht begint klein"
+    },
+    {
+     "type": "sub",
+     "text": "Dit heb je onderzocht"
+    },
+    {
+     "type": "p",
+     "html": "Je kunt opmerken hoe het met iemand gaat, een vraag stellen en luisteren. Welke hulp prettig is, ontdek je samen."
+    },
+    {
+     "type": "p",
+     "html": "Ik zie de ander en vraag wat fijn is."
+    },
+    {
+     "type": "p",
+     "html": "Je kunt hier stoppen of doorgaan naar de volgende ronde. Je plek blijft in deze browser bewaard."
+    }
+   ]
+  },
+  {
+   "title": "Wat doet jouw keuze?",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Jouw gedrag doet iets"
+    },
+    {
+     "type": "p",
+     "html": "Een grap, een compliment, een bedankje of even wachten: het zijn kleine dingen die iemand kan merken."
+    },
+    {
+     "type": "p",
+     "html": "Je bedoelt het misschien goed en ontdekt toch dat een ander iets vervelend vindt. Door te luisteren kun je jouw gedrag aanpassen. Ook een fout kun je proberen te herstellen."
+    },
+    {
+     "type": "p",
+     "html": "In deze ronde onderzoek je acht situaties. Je hoeft nooit eerst een perfecte keuze te maken om iets te kunnen leren."
+    },
+    {
+     "type": "h",
+     "text": "9 · Welk gedrag geef jij aandacht?"
+    },
+    {
+     "type": "p",
+     "html": "Een klasgenoot verstoort de les met grapjes. Een ander helpt iemand rustig verder."
+    },
+    {
+     "type": "q",
+     "id": "O09",
+     "prompt": "Wie geef je positieve aandacht?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Degene die de les verstoort.",
+       "explanation": "Grappen trekken gemakkelijk aandacht. Als je meedoet, kan de verstoring groter worden. Je kunt ook bewust laten merken dat je het behulpzame gedrag van de ander waardeert."
+      },
+      {
+       "key": "B",
+       "text": "Degene die helpt.",
+       "explanation": "Rustig, behulpzaam gedrag verdient het om gezien te worden. Door te benoemen wat je waardeert, geef je dat gedrag positieve aandacht. Je beoordeelt hiermee het gedrag, niet wie beter is als persoon."
+      }
+     ],
+     "takeaway": "Ook rustig en behulpzaam gedrag verdient aandacht."
+    },
+    {
+     "type": "h",
+     "text": "10 · Lacht iedereen mee?"
+    },
+    {
+     "type": "p",
+     "html": "Iedereen lacht om een bijnaam, behalve degene die zo genoemd wordt."
+    },
+    {
+     "type": "q",
+     "id": "O10",
+     "prompt": "Is de grap dan voor iedereen leuk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Dat veel mensen lachen, vertelt niet hoe het voelt voor degene over wie de grap gaat. Kijk ook naar die persoon en stop als de bijnaam vervelend is."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "De persoon over wie de grap gaat, telt ook mee. Vraag niet om bewijs dat het vervelend is. Laat de naam weg en kies iets waar jullie samen plezier in kunnen hebben."
+      }
+     ],
+     "takeaway": "Samen lachen betekent ook rekening houden met elkaar."
+    },
+    {
+     "type": "h",
+     "text": "11 · Je bedoelde het anders"
+    },
+    {
+     "type": "p",
+     "html": "Je hebt iemand pijn gedaan zonder dat je dat bedoelde."
+    },
+    {
+     "type": "q",
+     "id": "O11",
+     "prompt": "Hoef je dan niets te herstellen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Dat klopt.",
+       "explanation": "Jouw bedoeling kan goed zijn geweest, terwijl de ander toch pijn had. Luister naar wat er gebeurde. Je kunt sorry zeggen en kijken wat je kunt rechtzetten."
+      },
+      {
+       "key": "B",
+       "text": "Dat klopt niet.",
+       "explanation": "Ook zonder kwade bedoeling kun je iemand kwetsen. Door te luisteren en iets te herstellen, neem je de ervaring van de ander serieus. Dat is iets anders dan jezelf een slecht mens noemen."
+      }
+     ],
+     "takeaway": "Ik kan luisteren en herstellen, ook als ik het anders bedoelde."
+    },
+    {
+     "type": "h",
+     "text": "12 · Iets nieuws proberen"
+    },
+    {
+     "type": "p",
+     "html": "Een klasgenoot probeert iets nieuws. Het lukt nog niet meteen."
+    },
+    {
+     "type": "q",
+     "id": "O12",
+     "prompt": "Welke reactie geeft ruimte om verder te oefenen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Je hebt het geprobeerd. Wil je nog een keer?”",
+       "explanation": "Je laat merken dat proberen ertoe doet. Je klasgenoot mag zelf kiezen of die nog een keer wil. Een aanmoediging kan fijn zijn zonder iemand te dwingen."
+      },
+      {
+       "key": "B",
+       "text": "“Dat zag er raar uit.”",
+       "explanation": "Misschien viel je iets op, maar deze opmerking helpt nog niet verder. Je kunt ruimte geven om opnieuw te proberen of vragen of diegene een tip wil."
+      }
+     ],
+     "takeaway": "Ik kan iemand ruimte geven om te oefenen."
+    },
+    {
+     "type": "h",
+     "text": "13 · Een compliment dat iets vertelt"
+    },
+    {
+     "type": "p",
+     "html": "Iemand heeft een tekening met heel veel kleine details gemaakt."
+    },
+    {
+     "type": "q",
+     "id": "O13",
+     "prompt": "Welk compliment vertelt duidelijk wat jij waardeert?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Mooi.”",
+       "explanation": "“Mooi” kan oprecht en fijn zijn. Als je er iets bij vertelt wat je opmerkt, begrijpt de ander beter wat jij zo waardeert aan het werk."
+      },
+      {
+       "key": "B",
+       "text": "“Je hebt al die kleine details getekend. Daar heb je veel aandacht aan gegeven.”",
+       "explanation": "Je benoemt precies wat je hebt gezien. Daardoor wordt het compliment persoonlijk. Geef alleen een compliment dat je ook echt meent."
+      }
+     ],
+     "takeaway": "Ik kan vertellen wat ik precies waardeer."
+    },
+    {
+     "type": "h",
+     "text": "14 · Een verhaal over je vriend"
+    },
+    {
+     "type": "p",
+     "html": "Je vertelt een verhaal over een vriend dat hij zelf gênant vindt. Gênant betekent dat iets je een ongemakkelijk of beschaamd gevoel geeft. De anderen lachen, maar je vriend niet."
+    },
+    {
+     "type": "q",
+     "id": "O14",
+     "prompt": "Wat kun je doen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Stoppen en vragen of hij het vervelend vindt.",
+       "explanation": "Zijn ervaring telt mee. Gelach van anderen maakt het verhaal niet automatisch prettig voor hem. Als hij het niet wil, vertel je het verhaal niet verder."
+      },
+      {
+       "key": "B",
+       "text": "Doorgaan omdat de anderen lachen.",
+       "explanation": "Je vriend is degene over wie het verhaal gaat. Neem zijn reactie serieus, ook als anderen lachen. Je kunt stoppen en later rustig luisteren naar wat hij ervan vond."
+      }
+     ],
+     "takeaway": "Ik houd rekening met degene over wie ik iets vertel."
+    },
+    {
+     "type": "h",
+     "text": "15 · Blij zijn met winnen"
+    },
+    {
+     "type": "p",
+     "html": "Jij wint een wedstrijd en bent daar heel blij mee."
+    },
+    {
+     "type": "q",
+     "id": "O15",
+     "prompt": "Kun je jouw overwinning vieren én rekening houden met de verliezer?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Je mag genieten van wat je hebt gedaan. Je kunt de ander bedanken voor het spelen en blij zijn zonder diegene uit te lachen of kleiner te maken."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Blij zijn en rekening houden met iemand kunnen samengaan. Je hoeft jouw plezier niet weg te stoppen. Kies een manier van vieren waarbij je de ander respecteert."
+      }
+     ],
+     "takeaway": "Ik kan trots zijn zonder een ander kleiner te maken."
+    },
+    {
+     "type": "h",
+     "text": "16 · Boos zijn"
+    },
+    {
+     "type": "p",
+     "html": "Je bent boos op iemand."
+    },
+    {
+     "type": "q",
+     "id": "O16",
+     "prompt": "Maakt dat het goed om diegene uit te schelden?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Boosheid mag er zijn, maar schelden kan iemand pijn doen en het gesprek moeilijker maken. Je kunt even afstand nemen en later vertellen wat je dwarszit."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Je gevoel hoeft niet te verdwijnen voordat je een andere aanpak kunt kiezen. Je kunt zeggen dat je boos bent, rust nemen of hulp vragen zonder iemand uit te schelden."
+      }
+     ],
+     "takeaway": "Mijn gevoel mag er zijn. Ik kan kiezen hoe ik ermee omga."
+    },
+    {
+     "type": "h",
+     "text": "Kies wat je wilt meegeven"
+    },
+    {
+     "type": "sub",
+     "text": "Dit heb je onderzocht"
+    },
+    {
+     "type": "p",
+     "html": "Je kunt plezier maken, aanmoedigen en eerlijk zeggen wat je voelt. Daarbij kun je letten op wat jouw gedrag voor iemand anders betekent."
+    },
+    {
+     "type": "p",
+     "html": "Mijn woorden en gedrag kunnen iets goeds bijdragen."
+    }
+   ]
+  },
+  {
+   "title": "Waar kies jij voor?",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Jij hebt een keuze"
+    },
+    {
+     "type": "p",
+     "html": "Soms weet je wat je wilt doen. Soms voel je druk om mee te doen met anderen. <strong>Groepsdruk</strong> is het gevoel dat je iets moet doen om bij een groep te horen."
+    },
+    {
+     "type": "p",
+     "html": "Je kunt rekening houden met anderen én jouw eigen wensen en grenzen serieus nemen. <strong>Verantwoordelijkheid nemen</strong> betekent hier: eerlijk kijken naar wat je hebt gedaan en doen wat nodig is om iets recht te zetten."
+    },
+    {
+     "type": "p",
+     "html": "Je hoeft moeilijke situaties niet alleen op te lossen. Een ouder, leerkracht of andere vertrouwde volwassene kan helpen."
+    },
+    {
+     "type": "h",
+     "text": "17 · Een gevonden pen"
+    },
+    {
+     "type": "p",
+     "html": "Je vindt een mooie pen. Je weet dat die van een klasgenoot is."
+    },
+    {
+     "type": "q",
+     "id": "O17",
+     "prompt": "Wat doe je?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De pen teruggeven.",
+       "explanation": "De pen blijft van je klasgenoot, ook als die hem kwijt is. Teruggeven helpt iemand en maakt duidelijk dat je zorgvuldig met andermans spullen omgaat."
+      },
+      {
+       "key": "B",
+       "text": "De pen houden zolang niemand ernaar vraagt.",
+       "explanation": "Dat niemand ernaar vraagt, maakt de pen niet van jou. Je weet wie de eigenaar is. Door de pen terug te geven, help je diegene zijn spullen terug te krijgen."
+      }
+     ],
+     "takeaway": "Ik ga zorgvuldig om met spullen van een ander."
+    },
+    {
+     "type": "h",
+     "text": "18 · Er ging iets kapot"
+    },
+    {
+     "type": "p",
+     "html": "Je maakt per ongeluk iets kapot."
+    },
+    {
+     "type": "q",
+     "id": "O18",
+     "prompt": "Wat is verantwoordelijk?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Vertellen wat er gebeurde.",
+       "explanation": "Dat kan spannend zijn. Door eerlijk te vertellen wat er gebeurde, kunnen jullie samen kijken of het gerepareerd kan worden en wat er verder nodig is."
+      },
+      {
+       "key": "B",
+       "text": "Wachten of iemand het ontdekt.",
+       "explanation": "Misschien hoop je dat het vanzelf goedkomt. Toch heeft de ander informatie nodig over wat er is gebeurd. Eerlijk vertellen geeft jullie de kans om samen een oplossing te zoeken."
+      }
+     ],
+     "takeaway": "Ik durf te vertellen wat er is gebeurd en denk mee over herstel."
+    },
+    {
+     "type": "h",
+     "text": "19 · Iemand wordt buitengesloten"
+    },
+    {
+     "type": "p",
+     "html": "Je vrienden laten een kind steeds niet meedoen."
+    },
+    {
+     "type": "q",
+     "id": "O19",
+     "prompt": "Welke keuze helpt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Meedoen om erbij te blijven horen.",
+       "explanation": "Het is begrijpelijk dat je bij jouw vrienden wilt horen. Je hoeft daarvoor niet iemand anders buiten te sluiten. Je kunt iemand uitnodigen of hulp vragen als dat alleen lastig is."
+      },
+      {
+       "key": "B",
+       "text": "Een veilige manier zoeken om het kind te betrekken of hulp vragen.",
+       "explanation": "Je kunt een kind uitnodigen of een leerkracht inschakelen. Kies wat veilig voelt. Je hoeft een groep niet in je eentje te overtuigen om iets voor iemand te betekenen."
+      }
+     ],
+     "takeaway": "Ik kan een veilige manier zoeken om iemand erbij te betrekken."
+    },
+    {
+     "type": "h",
+     "text": "20 · Een afspraak verandert"
+    },
+    {
+     "type": "p",
+     "html": "Je had beloofd te helpen, maar je kunt toch niet."
+    },
+    {
+     "type": "q",
+     "id": "O20",
+     "prompt": "Wat doe je?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Op tijd iets laten weten.",
+       "explanation": "De ander rekent op jou. Door het op tijd te vertellen, weet diegene waar die aan toe is en kan die een andere oplossing zoeken. Leg rustig uit wat er is veranderd."
+      },
+      {
+       "key": "B",
+       "text": "Niets zeggen en wegblijven.",
+       "explanation": "Dan weet de ander niet waar je blijft. Ook als afzeggen ongemakkelijk voelt, helpt een eerlijk bericht of gesprek om duidelijkheid te geven."
+      }
+     ],
+     "takeaway": "Ik laat het weten als een afspraak verandert."
+    },
+    {
+     "type": "h",
+     "text": "21 · Altijd ja zeggen?"
+    },
+    {
+     "type": "p",
+     "html": "Iemand wil jouw spullen lenen."
+    },
+    {
+     "type": "q",
+     "id": "O21",
+     "prompt": "Moet je altijd ja zeggen om aardig te zijn?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Delen kan fijn zijn, maar jouw spullen en grenzen tellen ook mee. Je mag vriendelijk nee zeggen of een afspraak maken over wat je wel wilt uitlenen."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Je mag zorgvuldig omgaan met jouw spullen en vriendelijk nee zeggen. Aardig zijn betekent ook elkaars grenzen respecteren. Het antwoord van een ander mag dus ook nee zijn."
+      }
+     ],
+     "takeaway": "Ik kan vriendelijk zijn en mijn grens aangeven."
+    },
+    {
+     "type": "h",
+     "text": "22 · Helpen en belonen"
+    },
+    {
+     "type": "p",
+     "html": "Je helpt iemand met opruimen."
+    },
+    {
+     "type": "q",
+     "id": "O22",
+     "prompt": "Is jouw hulp alleen waardevol als je een beloning krijgt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ja.",
+       "explanation": "Een bedankje of afgesproken beloning kan fijn zijn. Jouw hulp heeft ook waarde doordat je iets bijdraagt. Je mag wel kiezen hoeveel tijd en energie je kunt geven."
+      },
+      {
+       "key": "B",
+       "text": "Nee.",
+       "explanation": "Je kunt helpen omdat je iets voor iemand wilt betekenen. Je hoeft daar niet altijd iets voor terug te krijgen. Je mag ook grenzen stellen en duidelijke afspraken maken."
+      }
+     ],
+     "takeaway": "Mijn bijdrage kan waardevol zijn zonder beloning."
+    },
+    {
+     "type": "h",
+     "text": "23 · Een onveilig geheim"
+    },
+    {
+     "type": "p",
+     "html": "Een vriend vraagt je iets geheim te houden waardoor iemand gevaar kan lopen."
+    },
+    {
+     "type": "q",
+     "id": "O23",
+     "prompt": "Wat doe je?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Het geheim bewaren.",
+       "explanation": "Een belofte kan belangrijk zijn, maar veiligheid gaat voor. Vertel het aan een volwassene die je vertrouwt. Je hoeft het gevaar niet zelf te beoordelen of op te lossen."
+      },
+      {
+       "key": "B",
+       "text": "Een volwassene vertellen wat er speelt.",
+       "explanation": "Vraag hulp aan een volwassene die je vertrouwt, zoals een ouder of leerkracht. Die kan meedenken over wat nodig is. Voor iemands veiligheid hulp zoeken is geen verraad."
+      }
+     ],
+     "takeaway": "Een onveilig geheim hoef ik niet alleen te dragen."
+    },
+    {
+     "type": "h",
+     "text": "24 · Opnieuw kiezen"
+    },
+    {
+     "type": "p",
+     "html": "Je hebt iets onaardigs gedaan."
+    },
+    {
+     "type": "q",
+     "id": "O24",
+     "prompt": "Welke reactie laat zien dat je verantwoordelijkheid neemt?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Ik ben nu eenmaal zo.”",
+       "explanation": "Je gedrag hoeft niet voor altijd hetzelfde te blijven. Je kunt erkennen wat er gebeurde en een andere keuze oefenen. Dat geeft ruimte om iets recht te zetten."
+      },
+      {
+       "key": "B",
+       "text": "“Dat was niet fijn van mij. Ik ga kijken hoe ik het kan herstellen.”",
+       "explanation": "Je kijkt eerlijk naar jouw gedrag en denkt aan herstel. Je kunt luisteren, sorry zeggen en bespreken wat helpt. Een fout maakt jou niet voor altijd een onaardig persoon."
+      }
+     ],
+     "takeaway": "Ik kan herstellen en een nieuwe keuze maken."
+    },
+    {
+     "type": "h",
+     "text": "Extra · Jouw eigen keuze in de klas"
+    },
+    {
+     "type": "p",
+     "html": "Je begrijpt de les goed en wilt verder met jouw opdracht. Een paar jongens die jij stoer vindt, maken steeds grapjes door de uitleg heen. Ze kijken naar jou en proberen je mee te laten doen."
+    },
+    {
+     "type": "p",
+     "html": "Je vindt ze aardig, maar merkt dat je afgeleid raakt."
+    },
+    {
+     "type": "q",
+     "id": "O25",
+     "prompt": "Welke gedachte helpt jou om bij jezelf te blijven?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Ik doe mee, anders vinden ze mij misschien niet meer leuk.”",
+       "explanation": "Het is begrijpelijk dat je erbij wilt horen. Toch hoef je daarvoor niet alles mee te doen. Wat jij wilt leren en doen, verdient ook ruimte."
+      },
+      {
+       "key": "B",
+       "text": "“Ik kan hen aardig vinden en toch mijn eigen keuze maken. Ik wil nu opletten en verder met mijn opdracht.”",
+       "explanation": "Je kiest wat nu bij jou past. Je kunt met iemand bevriend zijn en ander gedrag kiezen. Je kunt zeggen: “Ik wil dit even afmaken. In de pauze doe ik weer mee.” Blijven ze je hinderen, vraag de leerkracht dan om hulp of een rustigere werkplek."
+      },
+      {
+       "key": "C",
+       "text": "“Ik moet laten zien dat ik slimmer ben dan zij.”",
+       "explanation": "Je hoeft jezelf niet boven anderen te plaatsen om jouw eigen weg te volgen. Het gaat om jouw keuze om te leren, niet om bewijzen wie beter is."
+      }
+     ],
+     "takeaway": "Ik kan erbij horen én mijn eigen keuzes maken."
+    },
+    {
+     "type": "h",
+     "text": "Jij kunt verschil maken"
+    },
+    {
+     "type": "sub",
+     "text": "Dit neem je mee"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ik zie de ander en vraag welke hulp prettig is.",
+      "Ik denk na over wat mijn woorden en gedrag doen.",
+      "Ik mag mijn eigen keuze maken en mijn grens aangeven.",
+      "Ik kan eerlijk zijn, herstellen en hulp vragen."
+     ]
+    },
+    {
+     "type": "p",
+     "html": "Ik zie de ander, denk na over mijn keuzes en ontdek hoe ik iets goeds kan bijdragen."
+    }
+   ]
+  },
+  {
+   "title": "Nieuwe situaties: probeer het zelf",
+   "blocks": [
+    {
+     "type": "p",
+     "html": "Maak eerst stap 1 van een situatie. Lees daarna de nieuwe informatie en maak stap 2. Je kunt het onderste deel met een vel papier afdekken totdat je eraan toe bent. De uitleg bij alle keuzes staat in het aparte antwoorddeel. De extra situaties mag je ook proberen; op papier kies je zelf waarmee je verder oefent."
+    },
+    {
+     "type": "h",
+     "text": "Een doos die niet dichtgaat"
+    },
+    {
+     "type": "p",
+     "html": "Yara ziet dat haar zus worstelt met een doos vol bouwstenen. Yara wil helpen. Haar zus heeft al een eigen sorteersysteem."
+    },
+    {
+     "type": "q",
+     "id": "O26",
+     "prompt": "Welke vraag geeft passende informatie?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“Wat lukt niet en waarmee zal ik helpen?”",
+       "explanation": "Haar zus kan zelf zeggen wat nodig is."
+      },
+      {
+       "key": "B",
+       "text": "“Zal ik alles meteen opnieuw sorteren?”",
+       "explanation": "Dat verandert al veel voordat het probleem bekend is."
+      },
+      {
+       "key": "C",
+       "text": "“Waarom heb je zoveel spullen?”",
+       "explanation": "Daarmee weet Yara nog niet welke hulp past."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Haar zus zegt: “Ik wil deze indeling houden. Kun jij de deksel even vasthouden terwijl ik de laatste bak rechtzet?”"
+    },
+    {
+     "type": "q",
+     "id": "O27",
+     "prompt": "Welke hulp sluit daarop aan?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Een nieuw sorteersysteem opleggen.",
+       "explanation": "Dat is niet wat haar zus nodig heeft."
+      },
+      {
+       "key": "B",
+       "text": "De deksel even vasthouden.",
+       "explanation": "Dat is de gevraagde hulp."
+      },
+      {
+       "key": "C",
+       "text": "Alle bakjes leeggooien.",
+       "explanation": "Dat maakt haar eigen indeling ongedaan."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Mama komt thuis"
+    },
+    {
+     "type": "p",
+     "html": "Mama komt thuis met twee tassen en zegt dat ze moe is. Otis heeft net zijn spel afgerond en wil iets aardigs doen."
+    },
+    {
+     "type": "q",
+     "id": "O28",
+     "prompt": "Welke stap helpt ontdekken wat welkom is?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Vragen: “Zal ik een tas aanpakken of kun je iets anders gebruiken?”",
+       "explanation": "Zo kan mama kiezen wat op dat moment helpt."
+      },
+      {
+       "key": "B",
+       "text": "Zonder te vragen alle spullen in andere kasten zetten.",
+       "explanation": "Dan moet mama misschien zoeken."
+      },
+      {
+       "key": "C",
+       "text": "Besluiten dat alleen een duur cadeau kan helpen.",
+       "explanation": "Kleine hulp kan ook waardevol zijn."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Mama zegt: “Graag die lichte tas. Er zit brood in; die mag op het aanrecht.”"
+    },
+    {
+     "type": "q",
+     "id": "O29",
+     "prompt": "Wat past bij haar antwoord?",
+     "options": [
+      {
+       "key": "A",
+       "text": "De zwaarste tas snel over de vloer slepen.",
+       "explanation": "Mama vroeg iets anders; slepen kan spullen beschadigen."
+      },
+      {
+       "key": "B",
+       "text": "Het brood ergens verstoppen als verrassing.",
+       "explanation": "Dan wordt het voor mama juist lastiger."
+      },
+      {
+       "key": "C",
+       "text": "De lichte tas op het aanrecht zetten.",
+       "explanation": "Dat volgt de concrete vraag."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Twee voorbeelden"
+    },
+    {
+     "type": "p",
+     "html": "Finn wil leren hoe hij zijn werk duidelijk kan uitleggen. De ene klasgenoot roept steeds door anderen heen. Een andere legt rustig uit en laat zien hoe hij tot zijn antwoord kwam."
+    },
+    {
+     "type": "q",
+     "id": "O30",
+     "prompt": "Naar welk gedrag kan Finn voor dit doel kijken?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Naar wie de meeste aandacht krijgt door te roepen.",
+       "explanation": "Aandacht krijgen is niet hetzelfde als duidelijk uitleggen."
+      },
+      {
+       "key": "B",
+       "text": "Naar wie het duurste etui heeft.",
+       "explanation": "Dat vertelt niets over uitleggen."
+      },
+      {
+       "key": "C",
+       "text": "Naar hoe de tweede klasgenoot rustig en duidelijk uitlegt.",
+       "explanation": "Dat gedrag past bij zijn leerdoel."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Finn merkt dat die klasgenoot eerst het probleem noemt en daarna de stappen laat zien."
+    },
+    {
+     "type": "q",
+     "id": "O31",
+     "prompt": "Wat kan Finn zelf proberen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Zijn uitleg ook in een probleem en stappen verdelen.",
+       "explanation": "Hij gebruikt een concrete aanpak."
+      },
+      {
+       "key": "B",
+       "text": "Alles van de klasgenoot letterlijk nadoen, ook buiten school.",
+       "explanation": "Hij hoeft geen kopie van iemand te worden."
+      },
+      {
+       "key": "C",
+       "text": "Alleen harder spreken.",
+       "explanation": "Dat maakt de stappen niet vanzelf duidelijker."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een bruikbare tip"
+    },
+    {
+     "type": "p",
+     "html": "Lina leert tekenen op een tablet. Iemand zegt: “Dat is lelijk.” Een ander vraagt of zij een truc wil zien om een lijn terug te draaien."
+    },
+    {
+     "type": "q",
+     "id": "O32",
+     "prompt": "Welke reactie bevat iets dat Lina kan leren?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Geen enkele reactie kan bruikbaar zijn.",
+       "explanation": "Er is wel een gerichte tip aangeboden."
+      },
+      {
+       "key": "B",
+       "text": "De uitleg over het terugdraaien van een lijn.",
+       "explanation": "Dat is een concrete techniek."
+      },
+      {
+       "key": "C",
+       "text": "Alleen “dat is lelijk”.",
+       "explanation": "Dat vertelt niet wat ze kan proberen."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Lina wist nog niet hoe de ongedaan-knop werkte. Ze wil de tip proberen."
+    },
+    {
+     "type": "q",
+     "id": "O33",
+     "prompt": "Welke stap helpt haar dit te leren?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Haar hele tekening verwijderen.",
+       "explanation": "Dat hoeft niet om de knop te oefenen."
+      },
+      {
+       "key": "B",
+       "text": "Voortaan niets meer tekenen.",
+       "explanation": "Dat sluit haar leerdoel af in plaats van het te helpen."
+      },
+      {
+       "key": "C",
+       "text": "De handeling bekijken en daarna zelf op een oefenlijn proberen.",
+       "explanation": "Zo kan ze de techniek toepassen."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een geleend spel"
+    },
+    {
+     "type": "p",
+     "html": "Amir mag een spel van de buren lenen. Het moet vrijdag terug omdat zij het zaterdag meenemen. Vrijdag vraagt een vriend of hij het weekend ook kan lenen."
+    },
+    {
+     "type": "q",
+     "id": "O34",
+     "prompt": "Welke informatie moet Amir meenemen in zijn keuze?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Alleen dat zijn vriend graag wil spelen.",
+       "explanation": "Dan mist de afspraak met de buren."
+      },
+      {
+       "key": "B",
+       "text": "Dat lenen hetzelfde is als krijgen.",
+       "explanation": "Het spel blijft van de buren."
+      },
+      {
+       "key": "C",
+       "text": "Het spel is van de buren en moet vrijdag terug.",
+       "explanation": "De afspraak en de plannen van de eigenaar tellen mee."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De buren zijn vrijdag thuis. Amir en zijn vriend kunnen dan vragen of zij het een andere keer mogen lenen."
+    },
+    {
+     "type": "q",
+     "id": "O35",
+     "prompt": "Welke stap past?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Het stiekem een week langer houden.",
+       "explanation": "Dan kunnen de buren hun plan niet uitvoeren."
+      },
+      {
+       "key": "B",
+       "text": "Zeggen dat de vriend het kwijt heeft gemaakt.",
+       "explanation": "Dat is niet wat er is gebeurd."
+      },
+      {
+       "key": "C",
+       "text": "Het spel terugbrengen en een volgende keer overleggen.",
+       "explanation": "Zo houdt hij de afspraak en blijft een mogelijkheid open."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Een foto doorsturen"
+    },
+    {
+     "type": "p",
+     "html": "Bo krijgt een grappige foto van een klasgenoot toegestuurd. Ze weet niet of de persoon op de foto wil dat die verder wordt gedeeld."
+    },
+    {
+     "type": "q",
+     "id": "O36",
+     "prompt": "Wat is een zorgvuldige eerste stap?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Snel doorsturen voordat iemand anders het doet.",
+       "explanation": "Snelheid zegt niets over toestemming."
+      },
+      {
+       "key": "B",
+       "text": "Aannemen dat één ontvangen foto overal gedeeld mag worden.",
+       "explanation": "Ontvangen is geen algemene toestemming."
+      },
+      {
+       "key": "C",
+       "text": "Niet doorsturen en eerst toestemming laten checken.",
+       "explanation": "Een foto kan voor degene erop een andere betekenis hebben."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "De klasgenoot op de foto zegt dat de foto alleen voor de familie bedoeld was."
+    },
+    {
+     "type": "q",
+     "id": "O37",
+     "prompt": "Wat doet Bo met die nieuwe informatie?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Ze deelt de foto niet verder en vraagt een ouder om hulp als hij al rondgaat.",
+       "explanation": "Zo gebruikt ze de wens van de persoon en kan verspreiding worden aangepakt."
+      },
+      {
+       "key": "B",
+       "text": "Ze voegt een grappig onderschrift toe en deelt hem alsnog.",
+       "explanation": "Dat verandert de toestemming niet."
+      },
+      {
+       "key": "C",
+       "text": "Ze zegt dat de klasgenoot zich nooit iets mag aantrekken.",
+       "explanation": "Dat neemt de ongewenste verspreiding niet weg."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: een vastgelopen rits",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Liv wil haar broertje helpen. Zijn jasrits zit vast."
+    },
+    {
+     "type": "q",
+     "id": "O38",
+     "prompt": "Welke aanpak ontdekt eerst wat nodig is?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Meteen de jas weggooien.",
+       "explanation": "Ze weet nog niet wat er aan de hand is."
+      },
+      {
+       "key": "B",
+       "text": "Rustig kijken en vragen voordat ze trekt.",
+       "explanation": "Zo voorkomt ze blind meer kracht zetten."
+      },
+      {
+       "key": "C",
+       "text": "Zo hard mogelijk rukken.",
+       "explanation": "Daardoor kan de rits verder vastlopen of kapotgaan."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Er zit stof tussen de rits. Een ouder is dichtbij."
+    },
+    {
+     "type": "q",
+     "id": "O39",
+     "prompt": "Wat kan Liv doen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Doen alsof de jas nu altijd kapot blijft.",
+       "explanation": "Dat weet ze nog niet."
+      },
+      {
+       "key": "B",
+       "text": "Een ouder vragen om mee te kijken.",
+       "explanation": "Gerichte hulp is een goede volgende stap."
+      },
+      {
+       "key": "C",
+       "text": "Met een scherp mes proberen te snijden.",
+       "explanation": "Dat is geen veilige oplossing voor deze situatie."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: een spel leren",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Sem wil leren schaken. Hij ziet iemand die na elke partij één zet onderzoekt."
+    },
+    {
+     "type": "q",
+     "id": "O40",
+     "prompt": "Wat kan hij van die aanpak leren?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Dat hij precies dezelfde persoon moet worden.",
+       "explanation": "Een aanpak gebruiken is iets anders dan iemand kopiëren."
+      },
+      {
+       "key": "B",
+       "text": "Een eigen zet terugkijken om iets te ontdekken.",
+       "explanation": "Dat geeft concrete informatie voor een volgende partij."
+      },
+      {
+       "key": "C",
+       "text": "Dat winnen de enige reden is om te spelen.",
+       "explanation": "Dat volgt niet uit het terugkijken."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Zijn tegenstander biedt aan samen één moment te bekijken."
+    },
+    {
+     "type": "q",
+     "id": "O41",
+     "prompt": "Wat past bij Sems doel?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Samen onderzoeken welke zetten mogelijk waren.",
+       "explanation": "Dat maakt het leren concreet."
+      },
+      {
+       "key": "B",
+       "text": "Alleen bespreken wie het populairst is.",
+       "explanation": "Dat gaat niet over schaken leren."
+      },
+      {
+       "key": "C",
+       "text": "Nooit meer spelen na een verloren partij.",
+       "explanation": "Dan stopt ook het oefenen."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nog één: de groepsafspraak",
+     "extra": true
+    },
+    {
+     "type": "p",
+     "html": "Drie kinderen maken een filmpje. Ze spreken af het eerst samen te bekijken voordat iemand het deelt."
+    },
+    {
+     "type": "q",
+     "id": "O42",
+     "prompt": "Wat telt mee als één kind het meteen wil plaatsen?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Dat de camera automatisch toestemming geeft.",
+       "explanation": "Een camera beslist niet voor de kinderen."
+      },
+      {
+       "key": "B",
+       "text": "De afspraak dat iedereen eerst mag meekijken.",
+       "explanation": "Iedereen heeft aan het filmpje meegewerkt."
+      },
+      {
+       "key": "C",
+       "text": "Alleen dat snel plaatsen meer reacties kan geven.",
+       "explanation": "Dat laat de afspraak weg."
+      }
+     ]
+    },
+    {
+     "type": "sub",
+     "text": "Nieuwe informatie"
+    },
+    {
+     "type": "p",
+     "html": "Een kind wil een stukje met zijn gezicht eruit halen."
+    },
+    {
+     "type": "q",
+     "id": "O43",
+     "prompt": "Welke stap past bij de afspraak?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Dat kind beloven dat niemand zal kijken.",
+       "explanation": "Dat kun je na plaatsing niet garanderen."
+      },
+      {
+       "key": "B",
+       "text": "Dat stukje aanpassen voordat ze verder over delen beslissen.",
+       "explanation": "Zo nemen ze de wens mee."
+      },
+      {
+       "key": "C",
+       "text": "Het toch plaatsen omdat het al af is.",
+       "explanation": "Af zijn vervangt de afspraak niet."
+      }
+     ]
+    }
+   ],
+   "kind": "practice"
+  }
+ ],
+ "backpack": {
+  "cards": [
+   {
+    "title": "Ik kijk, vraag en help gericht.",
+    "text": "Vraag eerst welke hulp welkom is. Overnemen hoeft niet altijd te helpen.",
+    "items": []
+   },
+   {
+    "title": "Ik kies mijn voorbeelden bewust.",
+    "text": "Vraag: helpt dit gedrag bij wat ik wil leren of bereiken?",
+    "items": []
+   },
+   {
+    "title": "Mijn kleine keuze kan verschil maken.",
+    "text": "Kijk verder dan het eerste leuke moment. Wat betekent jouw keuze voor de ander?",
+    "items": []
+   }
+  ],
+  "tool": {
+   "title": "De Verschilmaker",
+   "text": "Een speldje als herinnering aan wat je hebt geoefend:",
+   "items": [
+    "Ik zie de ander. Ik vraag wat iemand prettig vindt.",
+    "Mijn gedrag doet iets. Ik denk na over mijn woorden en keuzes.",
+    "Ik kies bewust. Ik kan grenzen aangeven, herstellen en hulp vragen."
+   ]
+  }
+ },
+ "parent_info": [
+  {
+   "type": "h",
+   "text": "Voor jou en je ouder"
+  },
+  {
+   "type": "p",
+   "text": "Deze les is gemaakt voor kinderen van 8 tot 12 jaar. Je oefent met aandacht, respect, grenzen en verantwoordelijkheid. Je krijgt geen cijfer of oordeel over jouw karakter. De vragen gaan over gedrag in verzonnen situaties."
+  },
+  {
+   "type": "p",
+   "text": "Je kiest eerst zelf en opent daarna de uitleg bij alle antwoorden. Een vinkje betekent dat een kaart is geopend. De les kan niet meten of je alles hebt begrepen. Je kunt rustig lezen en samen bespreken wat je ontdekt."
+  },
+  {
+   "type": "p",
+   "text": "Je hoeft geen naam, leeftijd of persoonlijk verhaal in te vullen. De Verschilmaker laat zien dat je de les hebt doorlopen; het is geen beoordeling van hoe lief of behulpzaam jij bent."
+  },
+  {
+   "type": "p",
+   "text": "Bij zorgen of onveilige situaties vraag je hulp aan een volwassene die je vertrouwt. Je hoeft de problemen van anderen niet alleen op te lossen."
+  }
+ ]
+}
