@@ -10,7 +10,11 @@
     },
     {
      "type": "p",
-     "html": "Kijk even naar het witte vlak. Wat valt jou als eerste op?"
+     "html": "Kijk even naar het vlak hieronder. Wat valt jou als eerste op?"
+    },
+    {
+     "type": "visual",
+     "name": "stip"
     },
     {
      "type": "q",
@@ -20,27 +24,36 @@
       {
        "key": "A",
        "text": "De zwarte stip.",
-       "explanation": "De stip trok jouw aandacht. Dat is geen goed of fout antwoord. Kijk ook naar hoeveel ruimte eromheen is."
+       "explanation": "Dat zien de meeste mensen als eerste. Een klein donker ding trekt snel je aandacht. Maar kijk nog eens: bijna het hele vlak is wit. De stip is maar een heel klein stukje."
       },
       {
        "key": "B",
        "text": "De witte ruimte.",
-       "explanation": "Jij zag de ruimte om de stip heen. Een ander kan eerst de stip zien. Er is geen goed of fout antwoord."
+       "explanation": "Jij zag eerst de ruimte. Dat doen niet veel mensen. De meeste mensen zien eerst de stip, terwijl die veel kleiner is. Onthoud dit maar: wat opvalt, is niet altijd het grootste deel."
       },
       {
        "key": "C",
        "text": "Allebei.",
-       "explanation": "Jij zag beide delen. Er is geen goed of fout antwoord. Je kunt daarna bewust verder kijken."
+       "explanation": "Jij keek naar het hele vlak. Knap! De meeste mensen zien eerst alleen de stip. Terwijl bijna alles wit is."
       }
-     ]
+     ],
+     "takeaway": "Iets kleins kan al je aandacht trekken. Ook als er veel meer omheen staat."
     },
     {
      "type": "sub",
-     "text": "Een betekenis voor de stip"
+     "text": "Wat betekent de stip?"
     },
     {
      "type": "p",
-     "html": "Stel: je hebt een fijne dag, maar bij voetbal gaat één schot mis. Je baalt. Dat moment is in dit voorbeeld de stip. Als het alle aandacht krijgt, kun je denken: “Vandaag ging alles verkeerd.” Het moment voelt dan groot, maar is het de hele dag?"
+     "html": "Stel: je hebt een fijne dag. Maar bij voetbal mis je één schot. Je baalt."
+    },
+    {
+     "type": "p",
+     "html": "Dat ene moment is de stip. Als het al je aandacht krijgt, denk je misschien: “Vandaag ging alles mis.”"
+    },
+    {
+     "type": "p",
+     "html": "Maar klopt dat wel?"
     },
     {
      "type": "sub",
@@ -48,23 +61,20 @@
     },
     {
      "type": "p",
-     "html": "De vier momenten hieronder vormen de witte ruimte om dat ene moment heen. Lees ze alle vier."
+     "html": "Dit gebeurde er ook op die dag:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "<strong>In de pauze:</strong> je moest zo lachen om een grap van je vriend.",
+      "<strong>Bij rekenen:</strong> je snapte eindelijk een lastige som.",
+      "<strong>Na school:</strong> je speelde buiten en had het fijn.",
+      "<strong>Op weg naar huis:</strong> je maakte een plan voor iets leuks."
+     ]
     },
     {
      "type": "p",
-     "html": "<strong>In de pauze:</strong> Je moest zo lachen om een grap van je vriend."
-    },
-    {
-     "type": "p",
-     "html": "<strong>Tijdens rekenen:</strong> Je begreep eindelijk hoe een lastige som werkte."
-    },
-    {
-     "type": "p",
-     "html": "<strong>Na school:</strong> Je speelde samen buiten en had het fijn."
-    },
-    {
-     "type": "p",
-     "html": "<strong>Bij het naar huis gaan:</strong> Je maakte een plan voor iets waar je naar uitkijkt. Het schot ging nog steeds mis. Maar het was niet het enige van jouw dag. Het wit eromheen staat hier voor plezier, leren, mensen en iets om naar uit te kijken. Geef dat mooie ook ruimte in je gedachten."
+     "html": "Dat is de witte ruimte rond de stip. Het schot ging nog steeds mis. Maar het was niet je hele dag."
     },
     {
      "type": "h",
@@ -72,23 +82,23 @@
     },
     {
      "type": "p",
-     "html": "De zwarte stip stond voor het vervelende moment waarop een schot mislukte. De witte ruimte stond voor alle andere dingen van die dag: het plezier, de mensen en wat je hebt geleerd."
+     "html": "Als je steeds aan dat ene schot denkt, wordt het in je hoofd steeds groter. Dan lijkt het alsof de hele dag mislukt is. Terwijl er veel meer gebeurde."
     },
     {
      "type": "p",
-     "html": "Als je steeds aan dat ene schot denkt, kan het in je hoofd de hele dag vullen. Dan zeg je misschien: “Het was een rotdag.” Maar er gebeurde meer."
+     "html": "<strong>Verder kijken betekent: het fijne ook ruimte geven.</strong> Je hoeft het gemiste schot niet leuk te vinden. Je mag balen. En je mag óók denken aan die grappige pauze."
     },
     {
      "type": "p",
-     "html": "<strong>Verder kijken betekent hier: het fijne weer ruimte geven.</strong> Je hoeft het gemiste schot niet leuk te vinden. Je mag ervan balen én terugdenken aan die grappige pauze of fijne middag met je vriend."
+     "html": "Waarom helpt dat? Je gedachten bepalen voor een groot deel hoe je je voelt. Denk je alleen aan wat misging, dan voel je je rot. Denk je ook aan wat goed ging, dan voel je je weer sterker."
     },
     {
      "type": "p",
-     "html": "Dat vervelende moment is een stukje van mijn dag. Het is niet mijn hele dag. Het mooie verdient ook mijn aandacht."
+     "html": "<strong>Dat vervelende moment is een stukje van mijn dag. Het is niet mijn hele dag.</strong>"
     },
     {
      "type": "p",
-     "html": "Blijft iets je dwarszitten? Dan mag je erover praten en hulp vragen. Verder kijken betekent niet dat je alles alleen moet oplossen."
+     "html": "Blijft iets je dwarszitten? Praat er dan over met iemand die je vertrouwt. Je hoeft het niet alleen op te lossen."
     },
     {
      "type": "h",
@@ -96,31 +106,31 @@
     },
     {
      "type": "p",
-     "html": "<strong>Aandacht</strong> is waar je op dat moment bewust mee bezig bent. Bijvoorbeeld wat je bekijkt of waar je naar luistert."
+     "html": "<strong>Aandacht</strong> is waar je op dat moment mee bezig bent. Wat je bekijkt, of waar je naar luistert."
     },
     {
      "type": "p",
-     "html": "Bekijk de vormen hieronder. <strong>Zoek eerst de drie ronde vormen.</strong> Neem de tijd; je hoeft niet op de vormen te tikken."
+     "html": "Bekijk de vormen hieronder. <strong>Zoek eerst de drie ronde vormen.</strong>"
     },
     {
-     "type": "h",
-     "text": "Kijk nog eens"
-    },
-    {
-     "type": "p",
-     "html": "Bekijk dezelfde afbeelding opnieuw. <strong>Zoek nu de drie hoekige vormen.</strong>"
+     "type": "visual",
+     "name": "vormen"
     },
     {
      "type": "p",
-     "html": "De afbeelding is niet veranderd. Jouw opdracht wel. Daardoor richt je je blik op andere dingen."
+     "html": "Kijk nu opnieuw naar dezelfde vormen. <strong>Zoek nu de drie hoekige vormen.</strong>"
     },
     {
      "type": "p",
-     "html": "Ook in je dag kun je bewust letten op iets fijns: een moment waarop je lacht, iets wat je graag doet of iets waar je naar uitkijkt."
+     "html": "Merk je het? De vormen zijn niet veranderd. Alleen je opdracht. En daardoor zag je andere dingen."
     },
     {
      "type": "p",
-     "html": "Wanneer zo’n moment er is, mag je er even bij stilstaan. Je hoeft niet meteen door naar het volgende."
+     "html": "Zo werkt het in je dag ook. Waar je naar zoekt, dat zie je. Zoek je naar wat misgaat? Dan vind je dat. Zoek je naar fijne momenten? Dan vind je die ook."
+    },
+    {
+     "type": "p",
+     "html": "Je kunt jezelf dus een opdracht geven: “Ik let vandaag op iets fijns.” Een moment waarop je lacht. Iets wat je graag doet. Is zo’n moment er? Sta er dan even bij stil."
     },
     {
      "type": "h",
@@ -128,29 +138,34 @@
     },
     {
      "type": "p",
-     "html": "Dit glas is voor de helft gevuld met water. Wat zou jij zeggen?"
+     "html": "In dit glas zit precies tot de helft water."
+    },
+    {
+     "type": "visual",
+     "name": "glas"
     },
     {
      "type": "q",
      "id": "O02",
-     "prompt": "Welke beschrijving past bij het glas?",
+     "prompt": "Hoe zou jij dit glas beschrijven?",
      "options": [
       {
        "key": "A",
        "text": "Het glas is halfleeg.",
-       "explanation": "De helft is leeg. De omschrijving halfvol klopt ook. Er komt geen water bij door een andere omschrijving."
+       "explanation": "Dat klopt: de helft is leeg. Maar kijk wat deze gedachte doet. Je kijkt naar wat er níet is. Dan voel je vooral wat je mist. Van een lege helft kun je niet drinken."
       },
       {
        "key": "B",
        "text": "Het glas is halfvol.",
-       "explanation": "De helft is gevuld. De omschrijving halfleeg klopt ook. Het verschil is waar je naar kijkt."
+       "explanation": "Ook dat klopt. Maar nu kijk je naar wat er wél is. Dat water kun je drinken. Zo zie je sneller wat je hebt en wat je ermee kunt doen. Daarom helpt deze gedachte je verder."
       },
       {
        "key": "C",
        "text": "Beide beschrijvingen kloppen.",
-       "explanation": "Beide beschrijvingen kloppen: de helft is leeg en de helft is gevuld."
+       "explanation": "Klopt, het is hetzelfde glas. Het verschil zit in jou: waar geef jij aandacht aan? Jij mag kiezen naar welke helft je kijkt. Kies je de volle helft, dan zie je wat je hebt."
       }
-     ]
+     ],
+     "takeaway": "Het glas verandert niet. Wat jij ziet wel. Kijk naar wat er wél is."
     },
     {
      "type": "sub",
@@ -163,36 +178,38 @@
     {
      "type": "q",
      "id": "O03",
-     "prompt": "Welke gedachte geeft iets om naar uit te kijken?",
+     "prompt": "Welke gedachte geeft jou zin in je feestje?",
      "options": [
       {
        "key": "A",
        "text": "Vier vrienden kunnen niet komen.",
-       "explanation": "Je denkt aan wie ontbreekt. Dat mag je jammer vinden. Kijk ook naar de vrienden die wel komen. Beide zinnen vertellen iets waars."
+       "explanation": "Dat is waar, en het is jammer. Maar deze gedachte kijkt alleen naar de lege helft van het glas. Je denkt aan wie er níet is. Daar krijg je geen zin in je feestje van."
       },
       {
        "key": "B",
        "text": "Vier vrienden komen mijn verjaardag met mij vieren.",
-       "explanation": "Je denkt aan met wie je gaat vieren. Dat geeft iets om naar uit te kijken. De gastenlijst verandert niet; je aandacht gaat naar een ander deel."
+       "explanation": "Ook dit is waar. Nu kijk je naar de volle helft: de vrienden die wél komen. Met hen ga je plezier maken. Daardoor krijg je zin in je feestje. De gastenlijst is hetzelfde. Alleen je blik is anders."
       }
-     ]
+     ],
+     "takeaway": "Je mag het jammer vinden. Maar kijk ook naar wie er wél is."
     },
     {
      "type": "q",
      "id": "O04",
-     "prompt": "Welke vraag helpt om er samen iets fijns van te maken?",
+     "prompt": "Welke vraag helpt je om er een fijn feest van te maken?",
      "options": [
       {
        "key": "A",
-       "text": "Wat kunnen we samen doen waar we zin in hebben?",
-       "explanation": "Je maakt een plan met de vrienden die komen. Misschien willen jullie een speurtocht doen, een spel spelen of zelf iets organiseren."
+       "text": "Wat kunnen we met z’n vijven doen waar we zin in hebben?",
+       "explanation": "Deze vraag kijkt vooruit. Je gaat iets bedenken met de vrienden die komen. Misschien een speurtocht of een spel. Zo maak je zelf je feest leuk."
       },
       {
        "key": "B",
-       "text": "Waarom kan het niet precies worden zoals ik had bedacht?",
-       "explanation": "Je blijft bij wat ontbreekt. Je mag teleurgesteld zijn en daarna ook kijken wat met deze vrienden wel mogelijk is."
+       "text": "Waarom kan het niet gaan zoals ik had bedacht?",
+       "explanation": "Deze vraag kijkt achteruit. Je blijft hangen bij wat niet lukte. Daar komt geen plan uit. Je mag even teleurgesteld zijn. Daarna helpt het om te kijken wat wél kan."
       }
-     ]
+     ],
+     "takeaway": "Vraag niet alleen: waarom gaat het niet? Vraag ook: wat kan wél?"
     },
     {
      "type": "h",
@@ -200,11 +217,7 @@
     },
     {
      "type": "p",
-     "html": "“Het glas is halfvol” is een uitdrukking. Het betekent dat je bewust kijkt naar wat er wél is, wat goed gaat en waar je iets mee kunt."
-    },
-    {
-     "type": "p",
-     "html": "Bij het feestje kon je vooral denken aan de vier kinderen die niet komen. Je kon ook aandacht geven aan de vier die wél komen en bedenken wat jullie samen gaan doen. De gastenlijst veranderde niet. Wat jij zag om naar uit te kijken wel."
+     "html": "“Het glas is halfvol” is een uitdrukking. Het betekent: je kijkt bewust naar wat er wél is. Naar wat goed gaat. En naar waar je iets mee kunt."
     },
     {
      "type": "p",
@@ -212,11 +225,11 @@
     },
     {
      "type": "p",
-     "html": "Ik zie wat ik mis. En ik kijk ook naar wat er al is om blij mee te zijn en iets mee te doen."
+     "html": "<strong>Ik zie wat ik mis. En ik kijk ook naar wat er al is om blij mee te zijn.</strong>"
     },
     {
      "type": "h",
-     "text": "Het eerste hoofdstuk is afgerond"
+     "text": "Je hebt het eerste hoofdstuk af"
     },
     {
      "type": "sub",
@@ -225,14 +238,14 @@
     {
      "type": "list",
      "items": [
-      "Eén klein deel kan veel aandacht trekken.",
-      "Je kunt bewust ook naar de ruimte eromheen kijken.",
-      "Je kunt aandacht geven aan het fijne en aan wat je al hebt."
+      "Eén klein moment kan al je aandacht trekken.",
+      "Je kunt zelf kiezen om ook naar de rest te kijken.",
+      "Waar je naar zoekt, dat zie je. Zoek dus ook naar het fijne."
      ]
     },
     {
      "type": "p",
-     "html": "Je kunt nu verdergaan of hier stoppen. Op dit apparaat onthoudt de les waar je bent gebleven."
+     "html": "Je kunt nu verdergaan of hier stoppen. De les onthoudt waar je bent gebleven."
     }
    ]
   },
@@ -245,23 +258,27 @@
     },
     {
      "type": "p",
-     "html": "Je ziet wat iemand doet en je hoort wat iemand zegt. Daarna bedenk je vaak een verklaring: een idee over waarom diegene dat doet."
+     "html": "Je ziet wat iemand doet. Je hoort wat iemand zegt. En dan bedenk je er vaak meteen iets bij: waaróm doet die ander dat?"
     },
     {
      "type": "p",
-     "html": "Die verklaring kan kloppen. Er kan ook iets anders aan de hand zijn. In dit hoofdstuk bekijk je vier situaties. Je kiest eerst wat jij denkt. Pas daarna ontdek je meer."
+     "html": "Dat heet een <strong>verklaring</strong>. Een verklaring kan kloppen. Maar vaak weet je het nog niet zeker. Een gedachte is nog geen feit."
     },
     {
      "type": "p",
-     "html": "Mijn eerste indruk kan een begin zijn. Er valt vaak nog meer te ontdekken."
+     "html": "Waarom is dat belangrijk? Je gedachte bepaalt wat je doet. Denk je “Hij is boos op mij”, dan doe je misschien boos terug. Terwijl er iets heel anders aan de hand kan zijn."
+    },
+    {
+     "type": "p",
+     "html": "In dit hoofdstuk bekijk je vier situaties. Je kiest eerst. Daarna ontdek je wat er echt aan de hand was."
     },
     {
      "type": "h",
-     "text": "Jij kiest. Wat gebeurt er daarna?"
+     "text": "1 · Hij wil niet meer"
     },
     {
      "type": "p",
-     "html": "Jij en je vriend spelen voetbal. Jij wint vaak en hebt bijna steeds de bal. Als jij opnieuw scoort, legt hij de bal stil."
+     "html": "Jij en je vriend spelen voetbal. Jij wint vaak en hebt bijna steeds de bal. Als jij weer scoort, legt hij de bal stil."
     },
     {
      "type": "p",
@@ -269,7 +286,7 @@
     },
     {
      "type": "p",
-     "html": "Je ziet dat hij stopt. Zijn reden weet je nog niet. Wat doe je?"
+     "html": "Je weet nog niet waarom hij stopt. Wat doe je?"
     },
     {
      "type": "q",
@@ -279,27 +296,20 @@
       {
        "key": "A",
        "text": "Ik zeg: “Dan speel ik wel alleen verder.”",
-       "explanation": "Je vriend loopt naar de kant. Jij kunt doorspelen, maar weet nog steeds niet waarom hij wilde stoppen. Samen spelen lukt zo niet."
+       "explanation": "Je vriend loopt naar de kant. Jij kunt doorspelen, maar je weet nog steeds niet waarom hij stopte. En samen spelen lukt zo niet meer."
       },
       {
        "key": "B",
-       "text": "Ik vraag: “Wat zou jij graag willen?”",
-       "explanation": "Je vriend vertelt: “Ik vind voetbal leuk. Maar jij hebt bijna steeds de bal. Ik wil ook schoten oefenen.” Je weet nu iets waarmee jullie verder kunnen."
+       "text": "Ik vraag: “Wat is er? Wat zou jij graag willen?”",
+       "explanation": "Je vriend vertelt: “Ik vind voetbal leuk. Maar jij hebt steeds de bal. Ik wil ook schieten.” Nu weet je wat er speelt. Daar kun je iets mee."
       },
       {
        "key": "C",
        "text": "Ik stel meteen een ander spel voor.",
-       "explanation": "Je vriend zegt: “Maar ik wil eigenlijk wel voetballen.” Jouw voorstel lost nog niet op waar hij mee zit."
+       "explanation": "Je vriend zegt: “Maar ik wil eigenlijk wel voetballen.” Je dacht dat hij voetbal niet leuk vond. Dat had je zelf ingevuld. Daardoor los je niet op waar hij mee zit."
       }
-     ]
-    },
-    {
-     "type": "sub",
-     "text": "Pak een denktool"
-    },
-    {
-     "type": "p",
-     "html": "Je mag opnieuw kijken. Welke vraag helpt jou nu? “Wat weet ik al echt?” Of: “Wat zou de ander graag willen?”"
+     ],
+     "takeaway": "Weet je niet waarom iemand iets doet? Vraag het. Dan hoef je niet te raden."
     },
     {
      "type": "sub",
@@ -307,7 +317,11 @@
     },
     {
      "type": "p",
-     "html": "“Ik vind voetbal leuk. Ik wil ook schoten oefenen zonder dat ik de bal meteen kwijt ben.” Je vriend wil dus nog steeds voetballen. Hij wil ook tijd met de bal. Jij wilt samen plezier maken."
+     "html": "“Ik vind voetbal leuk. Maar ik wil ook schieten zonder dat ik de bal meteen kwijt ben.”"
+    },
+    {
+     "type": "p",
+     "html": "Je vriend wil dus wél voetballen. Hij wil alleen ook de bal krijgen."
     },
     {
      "type": "q",
@@ -316,41 +330,21 @@
      "options": [
       {
        "key": "A",
-       "text": "Zullen we om de beurt schieten en de bal aangeven?",
-       "explanation": "Je vriend wil dat wel proberen. Jullie spreken af om na vijf schoten te wisselen. Nu krijgen jullie allebei oefentijd."
+       "text": "Zullen we om de beurt vijf keer schieten?",
+       "explanation": "Hiermee los je precies op waar hij mee zat. Jullie krijgen allebei de bal. En jullie blijven samen voetballen."
       },
       {
        "key": "B",
        "text": "Welke manier van voetballen lijkt jou leuk?",
-       "explanation": "Je vriend stelt voor om samen op kleine doelen te mikken. Jij bedenkt een afstand waarvandaan jullie kunnen beginnen."
+       "explanation": "Je laat hem meedenken. Misschien bedenkt hij iets waar jij niet aan dacht, zoals mikken op een klein doel. Zo maak je samen een plan."
       },
       {
        "key": "C",
-       "text": "We kunnen nu iets anders doen en straks samen schoten oefenen.",
-       "explanation": "Je vriend wil nu even iets anders doen. Jullie spreken af om daarna om de beurt te oefenen. Je hebt zijn wens gehoord en samen een plan gemaakt."
+       "text": "Ik let wel beter op, maar we spelen gewoon door zoals eerst.",
+       "explanation": "Je bedoelt het goed. Maar als jullie spelen zoals eerst, heb jij weer steeds de bal. Er verandert dan niets aan waar hij mee zat."
       }
      ],
-     "takeaway": "Er waren meerdere mogelijkheden. Nu kies je met informatie van je vriend. Zijn reactie kan in het echte leven anders zijn. Je kunt vragen, luisteren en jouw aanpak aanpassen."
-    },
-    {
-     "type": "h",
-     "text": "Wat veranderde er door jouw vraag?"
-    },
-    {
-     "type": "p",
-     "html": "Je vriend wilde juist graag voetballen. Hij wilde alleen ook de kans krijgen om schoten te oefenen."
-    },
-    {
-     "type": "p",
-     "html": "Door ernaar te vragen, ontdekte je iets waarmee jullie verder konden. Jullie kunnen om de beurt schieten en de bal aangeven, een andere voetbalvorm kiezen of samen een nieuw voorstel bedenken."
-    },
-    {
-     "type": "p",
-     "html": "Je kunt ook iets herstellen als je eerst al voor de ander had ingevuld wat hij bedoelde. Bijvoorbeeld: “Ik dacht dat je boos op mij was. Wat zou jij graag willen?”"
-    },
-    {
-     "type": "p",
-     "html": "Ik hoef niet bij mijn eerste gedachte te blijven. Ik kan vragen, luisteren en opnieuw kiezen."
+     "takeaway": "Als je weet wat de ander wil, kun je samen iets bedenken dat voor jullie allebei werkt."
     },
     {
      "type": "h",
@@ -358,37 +352,38 @@
     },
     {
      "type": "p",
-     "html": "Jullie maken een poster over dieren. Jij legt de titel in het midden, met foto’s eromheen."
+     "html": "Jullie maken samen een poster over dieren. Jij legt de titel in het midden, met foto’s eromheen."
     },
     {
      "type": "p",
-     "html": "Terwijl jij lijm pakt, schuift Lila de titel omhoog. Ze verplaatst ook twee foto’s."
+     "html": "Terwijl jij de lijm pakt, schuift Lila de titel omhoog. Ze verplaatst ook twee foto’s."
     },
     {
      "type": "q",
      "id": "O07",
-     "prompt": "Wat denk jij dat er gebeurt?",
+     "prompt": "Welke gedachte helpt jou om goed samen verder te werken?",
      "options": [
       {
        "key": "A",
-       "text": "Lila probeert een idee voor de indeling uit.",
-       "explanation": "Dat kan. Je ziet haar iets verschuiven, maar je kent haar bedoeling nog niet. Vraag wat ze aan het uitproberen is. Dan kunnen jullie samen bekijken of het werkt."
+       "text": "“Lila vindt mijn indeling niet goed.”",
+       "explanation": "Die gedachte komt snel op. Maar je weet het niet. Lila heeft niets gezegd. Als je dit denkt, word je misschien boos of verdrietig. Terwijl je nog niet weet wat ze bedoelt."
       },
       {
        "key": "B",
-       "text": "Lila vindt haar eigen ontwerp mooier.",
-       "explanation": "Misschien heeft ze een voorkeur, maar je weet nog niet of dat de reden is. Er kan ook informatie zijn die jij nog niet hebt. Vraag waarom ze de titel verplaatst."
+       "text": "“Lila heeft misschien een idee. Ik vraag wat ze van plan is.”",
+       "explanation": "Je blijft nieuwsgierig in plaats van boos. Je weet nog niet wat ze bedoelt, en dat zeg je ook. Door te vragen, krijg je het echte antwoord. Daarom helpt deze gedachte je verder."
       },
       {
        "key": "C",
-       "text": "Lila denkt dat jullie nog verschillende indelingen proberen.",
-       "explanation": "Dat kan. Misschien hebben jullie verschillende ideeën over wat al vaststaat. Door te overleggen, ontdekken jullie wat ieder dacht en wat er nog moet gebeuren."
+       "text": "“Lila wil de poster helemaal alleen maken.”",
+       "explanation": "Dat is een grote conclusie. Je zag alleen dat ze twee foto’s en een titel verschoof. Daaruit kun je niet opmaken dat ze alles alleen wil doen."
       }
-     ]
+     ],
+     "takeaway": "Je weet niet wat een ander denkt. Je kunt het wel vragen."
     },
     {
-     "type": "h",
-     "text": "Een stukje informatie erbij"
+     "type": "sub",
+     "text": "Er komt informatie bij"
     },
     {
      "type": "p",
@@ -396,29 +391,30 @@
     },
     {
      "type": "p",
-     "html": "“Ik bedacht dat we deze weetjes naast de foto’s kunnen zetten. Daarom schoof ik de titel omhoog. Dan past het misschien allemaal. Wat vind jij?”"
+     "html": "“Ik wil deze weetjes naast de foto’s zetten. Daarom schoof ik de titel omhoog. Dan past alles. Wat vind jij?”"
     },
     {
      "type": "q",
      "id": "O08",
-     "prompt": "Wat ontdek je nu?",
+     "prompt": "Wat weet je nu?",
      "options": [
       {
        "key": "A",
-       "text": "Lila wil ruimte maken voor informatie die jij nog niet had gezien.",
-       "explanation": "Je kent nu de reden van haar verandering. Jij keek naar de titel en foto’s. Lila dacht ook aan de weetjes. Met die extra informatie kunnen jullie samen een indeling kiezen."
+       "text": "Lila wilde ruimte maken voor de weetjes. Daar had ik nog niet aan gedacht.",
+       "explanation": "Precies. Jij keek naar de titel en de foto’s. Lila dacht ook aan de weetjes. Ze had dus een idee, en ze vraagt jouw mening. Nu kunnen jullie samen kiezen."
       },
       {
        "key": "B",
-       "text": "Lila heeft bewezen dat haar indeling de beste is.",
-       "explanation": "Je weet waarom ze iets verschoof. Of het zo het beste past, moeten jullie nog samen bekijken. Haar uitleg geeft informatie; jullie kunnen nog steeds verschillende ontwerpen proberen."
+       "text": "Lila vond mijn indeling toch niet goed.",
+       "explanation": "Dat zegt ze niet. Ze zegt dat ze ruimte zocht voor de weetjes. Dat gaat over plek op de poster, niet over jouw idee. Kijk naar wat ze écht zegt."
       },
       {
        "key": "C",
-       "text": "Lila wil de poster alleen maken.",
-       "explanation": "Lila vraagt wat jij vindt. Ze nodigt je uit om mee te denken. Dat ze iets verplaatst, betekent dus niet automatisch dat ze alles alleen wil bepalen."
+       "text": "Lila wil alles alleen bepalen.",
+       "explanation": "Ze vraagt juist: “Wat vind jij?” Ze wil dus dat je meedenkt. Je eerste gedachte klopte niet. Dat is niet erg. Je weet nu meer."
       }
-     ]
+     ],
+     "takeaway": "Een nieuw stukje informatie kan je hele beeld veranderen."
     },
     {
      "type": "h",
@@ -430,67 +426,69 @@
     },
     {
      "type": "p",
-     "html": "Amir heeft erbij gestaan en geluisterd. Nu blijft hij aan de kant staan."
+     "html": "Amir stond erbij en luisterde. Nu blijft hij aan de kant staan."
     },
     {
      "type": "q",
      "id": "O09",
-     "prompt": "Wat denk jij dat er aan de hand is?",
+     "prompt": "Welke gedachte helpt je om te ontdekken wat er met Amir is?",
      "options": [
       {
        "key": "A",
-       "text": "Hij wil eerst kijken hoe het spel werkt.",
-       "explanation": "Dat zou kunnen. Eerst kijken kan helpen om een spel te begrijpen. Je weet alleen nog niet of dat ook Amirs reden is. Door iets te vragen, kun je meer ontdekken."
+       "text": "“Amir vindt ons spel stom.”",
+       "explanation": "Dat kan je denken, maar het is een gok. Amir heeft niets gezegd. Als je dit denkt, vraag je hem waarschijnlijk niet meer. Dan blijft hij aan de kant staan."
       },
       {
        "key": "B",
-       "text": "Hij kijkt vandaag liever dan dat hij meespeelt.",
-       "explanation": "Dat zou kunnen. Soms vindt iemand kijken prettig. Toch kun je uit zijn stilte niet zeker weten wat hij wil. Je kunt hem uitnodigen om dat te vertellen."
+       "text": "“Ik weet niet waarom hij aan de kant staat. Ik vraag of hij mee wil doen.”",
+       "explanation": "Je vult niets voor hem in. Door het te vragen, krijgt Amir de kans om het zelf te vertellen. Zo ontdek je de echte reden."
       },
       {
        "key": "C",
-       "text": "Hij wil meedoen, maar weet niet welke rol hij kan kiezen.",
-       "explanation": "Dat zou kunnen. De rollen waren al verdeeld. Maar misschien heeft hij een andere reden. Vraag wat hij graag wil, zodat je niet voor hem hoeft te raden."
+       "text": "“Als hij mee wil, zegt hij het zelf wel.”",
+       "explanation": "Sommige kinderen durven dat niet zo goed. Of ze weten niet hoe. Wachten tot hij zelf iets zegt, kan dus lang duren. Een vraag maakt het makkelijker."
       }
-     ]
+     ],
+     "takeaway": "Stil zijn betekent niet altijd: ik wil niet. Vraag het gewoon."
     },
     {
-     "type": "h",
+     "type": "sub",
      "text": "Er was nog geen rol voor hem"
     },
     {
      "type": "p",
-     "html": "Je vraagt of Amir wil meedoen."
+     "html": "Je vraagt of Amir mee wil doen."
     },
     {
      "type": "p",
-     "html": "“Ja, maar alle rollen waren al verdeeld. Ik wist niet wat ik nog kon zijn.”"
+     "html": "“Ja, graag! Maar alle rollen waren al verdeeld. Ik wist niet wat ik nog kon zijn.”"
     },
     {
      "type": "p",
-     "html": "Zijn stilte betekende dus niet dat hij geen belangstelling had."
+     "html": "Hij wilde dus wél meedoen."
     },
     {
      "type": "q",
      "id": "O10",
-     "prompt": "Welke mogelijkheid wil je met hem bespreken?",
+     "prompt": "Wat stel je voor?",
      "options": [
       {
        "key": "A",
-       "text": "Vragen welke rol hij leuk zou vinden.",
-       "explanation": "Je ontdekt wat Amir graag zou doen. Daarna kunnen jullie met de groep kijken hoe die rol erbij past. Vraag ook wat de anderen ervan vinden."
+       "text": "“Welke rol zou jij leuk vinden?”",
+       "explanation": "Je laat Amir zelf kiezen. Daarna bekijken jullie samen met de groep hoe die rol erbij past. Zo hoort hij er echt bij."
       },
       {
        "key": "B",
-       "text": "Voorstellen om iedere ronde van rol te wisselen.",
-       "explanation": "Wisselen kan meer kinderen de kans geven verschillende rollen te proberen. Bespreek samen wanneer je wisselt, zodat iedereen weet wat jullie afspreken."
+       "text": "“Zullen we elke ronde van rol wisselen?”",
+       "explanation": "Goed idee. Dan krijgt iedereen een kans, ook Amir. Spreek met de groep af wanneer jullie wisselen."
       },
       {
        "key": "C",
-       "text": "Vragen of hij een idee heeft voor een extra rol.",
-       "explanation": "Amir kan misschien iets toevoegen waar jullie nog niet aan dachten. Luister naar zijn voorstel en bekijk met de groep of de nieuwe rol bij het spel past."
+       "text": "“Je mag wel scheidsrechter zijn, er is niks anders meer.”",
+       "explanation": "Je bedenkt nu zelf iets voor hem. Misschien vindt hij dat leuk, maar misschien niet. Vraag liever wat hij wil. Dan doet hij echt mee in plaats van aan de zijlijn."
       }
-     ]
+     ],
+     "takeaway": "Iemand laten meedoen werkt het best als die ander zelf mag meedenken."
     },
     {
      "type": "h",
@@ -498,36 +496,37 @@
     },
     {
      "type": "p",
-     "html": "Je maakt een hut in de woonkamer. Voor het dak pak je twee bankkussens."
+     "html": "Je bouwt een hut in de woonkamer. Voor het dak pak je twee kussens van de bank."
     },
     {
      "type": "p",
-     "html": "Mama zegt: “Die kussens blijven op de bank. Leg ze maar terug.” Je baalt, want ze zouden precies passen."
+     "html": "Mama zegt: “Die kussens blijven op de bank. Leg ze maar terug.” Je baalt. Ze pasten precies."
     },
     {
      "type": "q",
      "id": "O11",
-     "prompt": "Waar zou mama op letten?",
+     "prompt": "Welke gedachte helpt jou op dit moment?",
      "options": [
       {
        "key": "A",
-       "text": "Ze wil voorkomen dat de kussens beschadigen.",
-       "explanation": "Dat kan. Je weet nog niet waarom deze kussens moeten blijven liggen. Je kunt ze terugleggen en rustig vragen waarom je ze niet mag gebruiken."
+       "text": "“Mama gunt mij ook nooit iets leuks.”",
+       "explanation": "Die gedachte komt snel als je baalt. Maar klopt hij? Mama zei iets over de kussens, niet over jou of over je hut. Met deze gedachte word je boos, en kom je niet verder."
       },
       {
        "key": "B",
-       "text": "Ze wil de bank kunnen blijven gebruiken.",
-       "explanation": "Dat kan. Misschien let mama op iets anders dan jij. Leg de kussens terug en vraag naar haar uitleg. Dan begrijp je beter waar de afspraak vandaan komt."
+       "text": "“Mama heeft vast een reden. Ik leg ze terug en vraag waarom.”",
+       "explanation": "Je luistert naar mama én je bent nieuwsgierig. Als je haar reden weet, snap je het beter. En misschien weet ze iets anders voor je dak."
       },
       {
        "key": "C",
-       "text": "Ze vindt de kussens te zwaar voor het dak.",
-       "explanation": "Dat kan. Misschien denkt mama aan het gewicht of aan iets anders. Vraag naar haar reden, terwijl je rekening houdt met wat ze heeft gevraagd."
+       "text": "“Ik pak ze straks gewoon als mama het niet ziet.”",
+       "explanation": "Dan doe je iets wat mama net heeft verboden. Daar wordt het niet beter van. En je weet nog steeds niet waarom ze nee zei."
       }
-     ]
+     ],
+     "takeaway": "Achter een nee zit vaak een reden. Vragen helpt je die te snappen."
     },
     {
-     "type": "h",
+     "type": "sub",
      "text": "Een hut met ander materiaal"
     },
     {
@@ -536,11 +535,11 @@
     },
     {
      "type": "p",
-     "html": "“De vorige keer ging de naad los toen die kussens tussen de stoelen zaten. Ik wil ze heel houden. Je mag wel het lichte deken uit de kast gebruiken.”"
+     "html": "“De vorige keer ging de naad kapot toen die kussens tussen de stoelen zaten. Ik wil ze heel houden. Je mag wel het lichte deken uit de kast gebruiken.”"
     },
     {
      "type": "p",
-     "html": "Een <strong>naad</strong> is de plek waar stukken stof met draad aan elkaar vastzitten."
+     "html": "Een <strong>naad</strong> is de plek waar stukken stof aan elkaar zijn genaaid."
     },
     {
      "type": "q",
@@ -549,20 +548,21 @@
      "options": [
       {
        "key": "A",
-       "text": "Mama wil de kussens beschermen. Met ander materiaal kun je verder bouwen.",
-       "explanation": "Jij dacht aan je dak. Mama dacht aan de kussens. Nu je beide kanten kent, kun je met het deken een ander dak proberen. Je mag het nog steeds jammer vinden van de kussens."
+       "text": "Mama wil de kussens heel houden. Met het deken kan ik toch verder bouwen.",
+       "explanation": "Precies. Jij dacht aan je dak. Mama dacht aan de kussens. Nu je allebei de kanten kent, kun je verder. Je mag het nog steeds jammer vinden van de kussens."
       },
       {
        "key": "B",
-       "text": "Mama vindt jouw idee voor een hut niet leuk.",
-       "explanation": "Mama vertelde iets over het materiaal. Ze heeft niet gezegd dat ze jouw idee niet leuk vindt. Ze biedt juist een deken aan waarmee je kunt verdergaan."
+       "text": "Mama vindt mijn hut niet leuk.",
+       "explanation": "Dat heeft ze niet gezegd. Ze geeft je zelfs een deken om verder te bouwen. Haar nee ging over de kussens, niet over jouw hut."
       },
       {
        "key": "C",
-       "text": "Mama wil dat je helemaal stopt met bouwen.",
-       "explanation": "Mama vraagt je deze kussens te laten liggen. Ze noemt ook materiaal dat je wel mag gebruiken. Er blijft dus ruimte voor je hut, met een andere aanpak."
+       "text": "Ik mag niets meer gebruiken om te bouwen.",
+       "explanation": "Mama noemt juist iets wat je wél mag gebruiken: het deken. Je kunt dus gewoon verder."
       }
-     ]
+     ],
+     "takeaway": "Wie een nee krijgt, hoort soms ook een ja. Luister naar het hele antwoord."
     },
     {
      "type": "h",
@@ -574,15 +574,15 @@
     },
     {
      "type": "p",
-     "html": "Je vriend wilde ook oefenen. Lila dacht aan extra weetjes. Amir zocht een rol. Mama wilde de kussens heel houden."
+     "html": "Je vriend wilde ook schieten. Lila dacht aan de weetjes. Amir zocht een rol. Mama wilde de kussens heel houden."
     },
     {
      "type": "p",
-     "html": "Je zag eerst maar een deel. Door te vragen en te luisteren, ontdekte je meer."
+     "html": "Steeds zag je eerst maar een deel. Door te vragen en te luisteren, ontdekte je de rest."
     },
     {
      "type": "p",
-     "html": "In het volgende hoofdstuk oefen je welke vragen je daarbij kunnen helpen."
+     "html": "<strong>Mijn eerste gedachte is een begin. Er valt vaak meer te ontdekken.</strong>"
     }
    ]
   },
@@ -595,11 +595,15 @@
     },
     {
      "type": "p",
-     "html": "Soms doe jij iets met een goed idee in je hoofd, terwijl de ander het anders ervaart. Je helpt met een puzzel, maar de ander wilde het zelf proberen."
+     "html": "Soms doe jij iets met een goed idee in je hoofd. Maar de ander ervaart het anders. Jij helpt met een puzzel, terwijl de ander het zelf wilde doen."
     },
     {
      "type": "p",
-     "html": "Een vraag helpt je ontdekken wat de ander bedoelt. Daarna geef je diegene tijd om te antwoorden. Gebruik wat je hoort en vertel ook wat jij graag wilt. Je oefent met vier situaties. Je krijgt geen cijfer. De uitleg helpt je ontdekken wat een vraag kan doen."
+     "html": "Een goede vraag helpt je ontdekken wat de ander bedoelt. Daarna luister je naar het antwoord. En je vertelt ook wat jij graag wilt."
+    },
+    {
+     "type": "p",
+     "html": "Hoe herken je een goede vraag? De ander kan er zelf iets op vertellen. Jij vult het antwoord niet alvast in."
     },
     {
      "type": "h",
@@ -616,27 +620,28 @@
     {
      "type": "q",
      "id": "O13",
-     "prompt": "Welke vraag helpt je eerst begrijpen wat Dani bedoelt?",
+     "prompt": "Welke vraag helpt je begrijpen wat Dani bedoelt?",
      "options": [
       {
        "key": "A",
        "text": "“Vind je een station niet leuk?”",
-       "explanation": "Misschien vindt Dani een station juist leuk. Je weet nog niet waar de reactie over gaat. Vraag eerst wat er vervelend was aan wat je deed."
+       "explanation": "Jij vult al in waar het om gaat: het station. Maar misschien vindt Dani een station juist leuk. Dani zei iets over wat jij deed. Daar kun je beter naar vragen."
       },
       {
        "key": "B",
        "text": "“Wat vind je niet fijn aan wat ik net deed?”",
-       "explanation": "Je vraagt naar wat er gebeurde en laat Dani zelf uitleggen wat er vervelend was. Je bedenkt het antwoord nog niet voor de ander."
+       "explanation": "Met deze vraag kan Dani zelf vertellen wat er mis was. Jij vult niets in. Zo hoor je het echte antwoord."
       },
       {
        "key": "C",
        "text": "“Waar moet mijn station dan komen?”",
-       "explanation": "Die vraag kan straks helpen bij de indeling. Eerst wil je begrijpen waarom Dani het niet leuk vindt. Misschien gaat het om het verplaatsen van de toren."
+       "explanation": "Die vraag is handig, maar later. Je weet nog niet wat Dani dwarszit. Misschien gaat het helemaal niet om je station, maar om de toren."
       }
-     ]
+     ],
+     "takeaway": "Een goede vraag laat de ander zelf vertellen wat er is."
     },
     {
-     "type": "h",
+     "type": "sub",
      "text": "Dani heeft ook een plan"
     },
     {
@@ -646,32 +651,33 @@
     {
      "type": "q",
      "id": "O14",
-     "prompt": "Welke vraag sluit aan op Dani’s antwoord?",
+     "prompt": "Welke vraag past bij Dani’s antwoord?",
      "options": [
       {
        "key": "A",
-       "text": "“Wat was je met de ingang van plan? Dan kan ik daar rekening mee houden.”",
-       "explanation": "Je geeft Dani ruimte om het eigen plan te laten zien. Als je weet waar de ingang komt, kun je samen bekijken waar ook jouw station past."
+       "text": "“Wat wil je met de ingang doen? Dan kan ik daar rekening mee houden.”",
+       "explanation": "Je laat Dani het eigen plan vertellen. Als je weet waar de ingang komt, kunnen jullie samen een plek zoeken voor jouw station. Zo past alles."
       },
       {
        "key": "B",
-       "text": "“Mag ik de toren straks verplaatsen als je klaar bent?”",
-       "explanation": "Je vraagt nu toestemming, maar gaat er al van uit dat de toren moet verhuizen. Misschien kunnen beide gebouwen blijven staan. Ontdek eerst Dani’s plan."
+       "text": "“Mag ik de toren verplaatsen als je klaar bent?”",
+       "explanation": "Je vraagt het netjes. Maar je gaat er al van uit dat de toren weg moet. Misschien kunnen het hotel en het station allebei blijven staan."
       },
       {
        "key": "C",
        "text": "“Zal ik de ingang voor je maken?”",
-       "explanation": "Je biedt hulp aan, maar Dani vroeg daar nog niet om. Dani wil zelf kunnen bouwen. Vraag naar het idee voordat je iets overneemt."
+       "explanation": "Je wilt helpen. Maar Dani wil zelf bouwen. Daar vroeg Dani ook niet om. Je neemt dan iets over wat Dani leuk vindt."
       }
-     ]
+     ],
+     "takeaway": "Vraag naar het plan van de ander voordat je iets verandert."
     },
     {
-     "type": "h",
-     "text": "Laat het antwoord meetellen"
+     "type": "sub",
+     "text": "Een afspraak"
     },
     {
      "type": "p",
-     "html": "Jullie vinden een plek voor het hotel en het station, met een plein ertussen. Jullie spreken af om eerst te vragen voordat je iets van de ander verplaatst."
+     "html": "Jullie vinden een plek voor het hotel én het station, met een plein ertussen. Jullie spreken af: eerst vragen, dan pas iets van de ander verplaatsen."
     },
     {
      "type": "p",
@@ -684,20 +690,21 @@
      "options": [
       {
        "key": "A",
-       "text": "Je vraagt of Dani wil overleggen en wacht met verplaatsen.",
-       "explanation": "Je geeft Dani echt ruimte om mee te beslissen. Jullie kunnen eerst naar beide plannen kijken en daarna kiezen wat er verandert."
+       "text": "Je vraagt het aan Dani en wacht op het antwoord.",
+       "explanation": "Zo houd je je aan de afspraak. Dani kan meebeslissen. Daarna kiezen jullie samen wat er verandert."
       },
       {
        "key": "B",
        "text": "Je vraagt het, maar verplaatst de blokken alvast.",
-       "explanation": "Als je alvast verplaatst, kan Dani weinig meer kiezen. Laat het bouwwerk staan terwijl je de vraag stelt en naar het antwoord luistert."
+       "explanation": "Dan is je vraag niet echt een vraag. Dani kan niets meer kiezen, want het is al gebeurd. Wacht dus op het antwoord."
       },
       {
        "key": "C",
        "text": "Je verplaatst ze en legt daarna uit waarom de weg handig is.",
-       "explanation": "Je legt je idee uit, maar Dani krijgt vooraf geen kans om mee te denken. Vraag eerst en wacht op het antwoord voordat je iets verandert."
+       "explanation": "Je uitleg is misschien goed. Maar Dani kon niet meedenken. Jullie afspraak was: eerst vragen."
       }
-     ]
+     ],
+     "takeaway": "Een vraag is pas echt een vraag als je naar het antwoord luistert."
     },
     {
      "type": "h",
@@ -709,7 +716,7 @@
     },
     {
      "type": "p",
-     "html": "Je herhaalt de naam een paar keer. Dan zegt hij: “Hou nou op met die naam.”"
+     "html": "Je zegt de naam nog een paar keer. Dan zegt hij: “Hou nou op met die naam.”"
     },
     {
      "type": "q",
@@ -718,28 +725,29 @@
      "options": [
       {
        "key": "A",
-       "text": "Je vraagt waarom hij eerst wel lachte en gebruikt de naam tot hij het uitlegt.",
-       "explanation": "Je mag willen begrijpen wat er veranderde. Je hoeft die reden niet eerst te weten om te stoppen. Je vriend heeft duidelijk gezegd dat hij de naam niet meer wil horen."
+       "text": "Je vraagt waarom hij eerst wel lachte. Tot hij het uitlegt, gebruik je de naam nog.",
+       "explanation": "Je mag willen snappen wat er veranderde. Maar daarvoor hoef je niet door te gaan. Hij heeft duidelijk gezegd: stop. Daar luister je eerst naar."
       },
       {
        "key": "B",
        "text": "Je stopt met de naam.",
-       "explanation": "Je laat merken dat je hebt gehoord wat je vriend vraagt. Een grap kan eerst leuk zijn en later genoeg zijn geweest. Je stopt en geeft hem ruimte."
+       "explanation": "Je laat merken dat je hem hoort. Een grap kan eerst leuk zijn en later niet meer. Als iemand vraagt om te stoppen, dan stop je."
       },
       {
        "key": "C",
-       "text": "Je zegt de naam nog één keer om het grappig af te sluiten.",
-       "explanation": "Voor jou voelt het misschien als een laatste grapje. Voor je vriend is het opnieuw de naam die hij niet meer wil horen. Laat de grap meteen eindigen."
+       "text": "Je zegt de naam nog één keer, als grappig einde.",
+       "explanation": "Voor jou is het een laatste grapje. Maar voor hem is het weer die naam die hij niet wil horen. Stop dus meteen."
       }
-     ]
+     ],
+     "takeaway": "Vraagt iemand je te stoppen? Dan stop je. Vragen waarom kan daarna."
     },
     {
-     "type": "h",
+     "type": "sub",
      "text": "Vraag rustig wat er veranderde"
     },
     {
      "type": "p",
-     "html": "Je hebt gezegd: “Oké, ik stop.” Later zitten jullie rustig samen. Je wilt begrijpen wat je vriend vervelend vond."
+     "html": "Je hebt gezegd: “Oké, ik stop.” Later zitten jullie samen. Je wilt snappen wat hij vervelend vond."
     },
     {
      "type": "q",
@@ -749,27 +757,28 @@
       {
        "key": "A",
        "text": "“Je weet toch dat ik het grappig bedoelde?”",
-       "explanation": "Je vertelt vooral wat jouw bedoeling was. Je vriend kan de naam toch vervelend hebben gevonden. Vraag naar zijn ervaring om daar meer over te ontdekken."
+       "explanation": "Hier vertel je vooral over jezelf. Maar hij kan het toch vervelend hebben gevonden. Jouw bedoeling en zijn gevoel zijn twee verschillende dingen."
       },
       {
        "key": "B",
-       "text": "“Wat vond je vervelend aan die bijnaam?”",
-       "explanation": "Je vriend kan zelf vertellen wat hem stoorde. Misschien de naam, de herhaling of het moment. Jij hoeft dat antwoord niet vooraf te raden."
+       "text": "“Wat vond je vervelend aan die naam?”",
+       "explanation": "Hij kan zelf vertellen wat hem stoorde. Misschien de naam, of dat je hem steeds herhaalde. Jij hoeft het niet te raden."
       },
       {
        "key": "C",
        "text": "“Welke bijnaam mag ik dan wel gebruiken?”",
-       "explanation": "Misschien wil je vriend helemaal geen bijnaam. Vraag eerst wat er vervelend was. Een vraag is bedoeld om te begrijpen, niet om toch door te kunnen gaan."
+       "explanation": "Misschien wil hij helemaal geen bijnaam. Met deze vraag zoek je een manier om toch door te gaan. Vraag eerst wat er vervelend was."
       }
-     ]
+     ],
+     "takeaway": "Wil je snappen hoe iets voor een ander voelde? Vraag naar zíjn kant."
     },
     {
-     "type": "h",
+     "type": "sub",
      "text": "Je hoort wat het met hem deed"
     },
     {
      "type": "p",
-     "html": "“Eén keer vond ik het grappig. Maar toen je het bleef zeggen, leek het alsof dat het enige was wat je nog aan mij zag.”"
+     "html": "“Eén keer vond ik het grappig. Maar toen je het bleef zeggen, leek het alsof je alleen dat nog aan mij zag.”"
     },
     {
      "type": "q",
@@ -778,20 +787,21 @@
      "options": [
       {
        "key": "A",
-       "text": "“Dus als jij eerst lacht, kan ik nooit weten of het leuk is?”",
-       "explanation": "Je vriend vertelt dat zijn gevoel veranderde. Dat kan gebeuren. Je kunt die uitleg gebruiken om beter op te letten en te stoppen als hij dat vraagt."
+       "text": "“Ja, maar jij lachte eerst zelf mee.”",
+       "explanation": "Dat is waar. Maar zijn gevoel veranderde. Dat mag. Met deze reactie zeg je eigenlijk: jouw gevoel klopt niet. Dan voelt hij zich niet gehoord."
       },
       {
        "key": "B",
-       "text": "“Ik snap het. Door de herhaling werd het vervelend. Ik laat de naam weg.”",
-       "explanation": "Je benoemt wat je hebt gehoord en vertelt wat je ermee doet. Je vriend hoeft niet te bewijzen dat het vervelend was. Jullie kunnen weer iets anders gaan doen."
+       "text": "“Ik snap het. Door het herhalen werd het vervelend. Ik laat de naam weg.”",
+       "explanation": "Je zegt wat je hebt gehoord en wat je ermee doet. Zo weet hij dat je echt hebt geluisterd. Daarna kunnen jullie weer gewoon samen verder."
       },
       {
        "key": "C",
-       "text": "“Dan moet je volgende keer meteen stoppen met lachen.”",
-       "explanation": "Iets kan eerst grappig voelen en later niet meer. Je vriend mag dat aangeven. Als hij vraagt om te stoppen, kun jij daarmee rekening houden."
+       "text": "“Oké, sorry hoor.”",
+       "explanation": "Je zegt sorry, maar het klinkt een beetje kortaf. Hij weet niet of je hem echt snapt. Zeg erbij wát je hebt begrepen."
       }
-     ]
+     ],
+     "takeaway": "Laat merken wat je hebt gehoord. Dan voelt de ander zich begrepen."
     },
     {
      "type": "h",
@@ -808,84 +818,87 @@
     {
      "type": "q",
      "id": "O19",
-     "prompt": "Welke vraag helpt je begrijpen wat ze prettig vindt?",
+     "prompt": "Welke vraag helpt je begrijpen wat ze fijn vindt?",
      "options": [
       {
        "key": "A",
-       "text": "“Wil je zelf zoeken, een kleine aanwijzing of samen kijken?”",
-       "explanation": "Je biedt verschillende manieren aan en laat haar kiezen. Zo ontdek je welke hulp bij haar past. Misschien wil ze juist nog even zelf proberen."
+       "text": "“Wil je zelf zoeken, een kleine hint, of samen kijken?”",
+       "explanation": "Je geeft haar keuzes en laat haar kiezen. Zo hoor je welke hulp zij fijn vindt. Misschien wil ze helemaal geen hulp."
       },
       {
        "key": "B",
        "text": "“Wil je de puzzel dan niet snel af hebben?”",
-       "explanation": "Misschien vindt ze het zoeken het leukste deel. Snel klaar zijn hoeft niet haar doel te zijn. Vraag welke hulp ze wil, in plaats van dat doel voor haar te kiezen."
+       "explanation": "Jij denkt dat snel af hebben het doel is. Maar voor haar is zoeken misschien juist het leukste. Vraag wat zíj wil."
       },
       {
        "key": "C",
-       "text": "“Zie je hoe goed het past?”",
-       "explanation": "Het stukje kan goed liggen, terwijl zij het graag zelf wilde vinden. Vraag wat ze prettig vindt. Dan gaat jouw hulp ook over haar plezier in het puzzelen."
+       "text": "“Maar zie je hoe goed het past?”",
+       "explanation": "Het stukje past inderdaad. Maar daar ging het niet om. Ze wilde het zelf vinden. Hulp is pas fijn als de ander erom vraagt."
       }
-     ]
+     ],
+     "takeaway": "Goed bedoelde hulp is pas fijn als die past bij wat de ander wil."
     },
     {
-     "type": "h",
-     "text": "Een kleine aanwijzing"
+     "type": "sub",
+     "text": "Een kleine hint"
     },
     {
      "type": "p",
-     "html": "Je zusje zegt: “Een kleine aanwijzing mag wel.”"
+     "html": "Je zusje zegt: “Een kleine hint mag wel.”"
     },
     {
      "type": "q",
      "id": "O20",
-     "prompt": "Wat past bij haar verzoek?",
+     "prompt": "Welke hint past bij haar vraag?",
      "options": [
       {
        "key": "A",
-       "text": "Je wijst precies aan waar het stukje moet komen.",
-       "explanation": "Je geeft bijna het hele antwoord. Zij vroeg om een kleine aanwijzing. Je kunt haar op een kleur of vorm wijzen en het zoeken bij haar laten."
+       "text": "Je wijst precies aan waar het stukje moet.",
+       "explanation": "Dan geef je het hele antwoord. Zij vroeg om een kleine hint. Ze wil het zoeken zelf doen."
       },
       {
        "key": "B",
-       "text": "Je zegt: “Kijk eens naar de kleur. Waar zie je die kleur nog meer?”",
-       "explanation": "Je helpt haar op weg zonder het hele antwoord te geven. Ze kan zelf vergelijken en uitproberen. Dat past bij de kleine aanwijzing die ze vroeg."
+       "text": "“Kijk eens naar de kleur. Waar zie je die kleur nog meer?”",
+       "explanation": "Dit is een echte hint. Je helpt haar op weg, maar het vinden doet ze zelf. Zo heeft ze het toch zelf opgelost."
       },
       {
        "key": "C",
        "text": "Je legt alvast de volgende drie stukjes neer.",
-       "explanation": "Je neemt meer over dan ze heeft gevraagd. Ook goedbedoelde hulp kan het plezier wegnemen wanneer iemand iets zelf wil proberen."
+       "explanation": "Je doet veel meer dan ze vroeg. Dan neem je de puzzel van haar over. Het plezier van zelf zoeken is dan weg."
       }
-     ]
+     ],
+     "takeaway": "Help zoveel als de ander vraagt. Niet meer."
     },
     {
-     "type": "h",
+     "type": "sub",
      "text": "En het volgende stukje?"
     },
     {
      "type": "p",
-     "html": "Ze vindt de plek en pakt een nieuw stukje."
+     "html": "Ze vindt de plek. Ze pakt een nieuw stukje."
     },
     {
      "type": "q",
      "id": "O21",
-     "prompt": "Welke vraag geeft haar ruimte?",
+     "prompt": "Welke vraag laat haar zelf kiezen?",
      "options": [
       {
        "key": "A",
-       "text": "“Zal ik deze ook meteen doen?”",
-       "explanation": "Je biedt meteen weer aan om het over te nemen. Vraag eerst of ze zelf verder wil. Ze kan opnieuw om hulp vragen wanneer ze dat fijn vindt."
+       "text": "“Zal ik deze meteen doen?”",
+       "explanation": "Je biedt weer aan om het over te nemen. Ze wil het juist zelf doen. Laat haar eerst proberen."
       },
       {
        "key": "B",
-       "text": "“Wil je weer zelf verder?”",
-       "explanation": "Je laat haar bepalen of ze nog hulp wil. Wat bij het vorige stukje prettig was, hoeft niet bij het volgende stukje nodig te zijn."
+       "text": "“Wil je weer zelf verder? Zeg het maar als je een hint wilt.”",
+       "explanation": "Zij bepaalt of ze hulp wil. Ze weet ook dat ze het kan vragen. Zo voelt ze zich vrij om zelf te puzzelen."
       },
       {
        "key": "C",
        "text": "“Zal ik vertellen waar alle blauwe stukjes moeten?”",
-       "explanation": "Je biedt veel antwoorden tegelijk aan. Misschien wil ze juist zelf zoeken. Vraag eerst wat ze prettig vindt voordat je meer vertelt."
+       "explanation": "Je geeft heel veel antwoorden tegelijk. Dan hoeft ze niets meer zelf te zoeken. Vraag eerst wat ze wil."
       }
-     ]
+     ],
+     "takeaway": "Wat de ander net fijn vond, wil die nu misschien niet. Blijf vragen."
     },
     {
      "type": "h",
@@ -897,7 +910,7 @@
     },
     {
      "type": "p",
-     "html": "Je vriend zegt: “Ik wil wel een filmpje maken, maar ik wil niet zelf in beeld.”"
+     "html": "Je vriend zegt: “Ik wil wel een filmpje maken. Maar ik wil niet zelf in beeld.”"
     },
     {
      "type": "q",
@@ -907,22 +920,23 @@
       {
        "key": "A",
        "text": "“Wat lijkt jou leuk om te doen bij het maken?”",
-       "explanation": "Je ontdekt waar je vriend wel plezier in heeft. Bij een filmpje horen ook filmen, geluiden maken en een verhaal bedenken. Er zijn verschillende rollen mogelijk."
+       "explanation": "Je ontdekt wat hij wel leuk vindt. Bij een filmpje hoort meer dan acteren: filmen, geluiden maken, een verhaal bedenken. Er is vast iets voor hem."
       },
       {
        "key": "B",
        "text": "“Wat als je maar heel even in beeld komt?”",
-       "explanation": "Je vriend heeft gezegd dat hij niet in beeld wil. Vraag naar een andere rol die hij leuk vindt. Hij hoeft niet voor de camera te staan om mee te doen."
+       "explanation": "Hij zei duidelijk dat hij niet in beeld wil. Met deze vraag probeer je hem toch over te halen. Vraag liever naar wat hij wél wil."
       },
       {
        "key": "C",
-       "text": "“Waarom kwam je dan een filmpje maken?”",
-       "explanation": "Je vriend wil nog steeds meedoen. Misschien had hij een andere taak in gedachten. Vraag naar zijn idee om daar meer over te ontdekken."
+       "text": "“Waarom doe je dan mee?”",
+       "explanation": "Hij wil nog steeds meedoen, alleen niet voor de camera. Deze vraag kan klinken alsof hij niet welkom is."
       }
-     ]
+     ],
+     "takeaway": "Als iemand iets niet wil, vraag dan wat die wél wil."
     },
     {
-     "type": "h",
+     "type": "sub",
      "text": "Verbind jullie ideeën"
     },
     {
@@ -936,40 +950,40 @@
     {
      "type": "q",
      "id": "O23",
-     "prompt": "Welke twee vragen geven ruimte aan beide ideeën?",
+     "prompt": "Welke twee vragen geven ruimte aan allebei jullie ideeën?",
      "options": [
       {
        "key": "A",
        "text": "“Welke geluiden kun jij maken? Dan bedenken we daar een scène bij.”",
-       "explanation": "Je vraagt naar het idee van je vriend en laat ruimte om samen een scène te bedenken. Een scène is een stukje van een film of toneelstuk. Jouw ontdekkingsreiziger kan een rol krijgen in wat jullie samen bedenken."
+       "explanation": "Je vraagt naar zijn idee en maakt er samen iets van. Een **scène** is een stukje van een film. Jouw ontdekkingsreiziger kan daarin een rol krijgen."
       },
       {
        "key": "B",
        "text": "“Hoe kunnen we een ontdekkingsreiziger in een grappige storm laten belanden?”",
-       "explanation": "Je gebruikt jouw idee voor een ontdekkingsreiziger en zijn idee voor een storm. Zo wordt het een gezamenlijke uitdaging. Jullie kunnen allebei iets toevoegen waar jullie plezier in hebben."
+       "explanation": "Jouw idee en zijn idee in één vraag! De ontdekkingsreiziger is van jou, de storm van hem. Zo doen jullie allebei waar je zin in hebt."
       },
       {
        "key": "C",
        "text": "“Kun je jouw idee bewaren? Mijn plan was er eerst.”",
-       "explanation": "Hier krijgt vooral jouw oorspronkelijke plan ruimte. Dat jouw idee er eerder was, betekent niet dat het idee van je vriend moet wachten. Onderzoek eerst hoe jullie ze kunnen combineren."
+       "explanation": "Hier telt alleen jouw plan. Dat jouw idee er eerder was, maakt het niet belangrijker. Zijn idee verdient ook ruimte."
       },
       {
        "key": "D",
-       "text": "“Zullen we alleen jouw idee doen? Dan hoef ik niets meer te bedenken.”",
-       "explanation": "Je geeft jouw vriend ruimte, maar legt jouw eigen idee meteen weg. Jouw wensen tellen ook mee. Vraag hoe jullie allebei iets kunnen bijdragen in plaats van direct voor één plan te kiezen."
+       "text": "“Laten we alleen jouw idee doen. Dan hoef ik niks meer te bedenken.”",
+       "explanation": "Lief bedoeld, maar nu laat je jouw eigen idee vallen. Jouw wensen tellen ook mee. Het mooiste is als jullie allebei iets toevoegen."
       }
      ],
      "instruction": "Kies twee antwoorden.",
      "pick": 2,
-     "takeaway": "Je kunt beide ideeën onderzoeken en combineren. Vraag wat de ander wil, vertel ook jouw wens en ontdek hoe jullie samen verder kunnen."
+     "takeaway": "Twee ideeën kun je vaak combineren. Dan wordt het iets van jullie samen."
     },
     {
-     "type": "h",
+     "type": "sub",
      "text": "Geef een idee de ruimte"
     },
     {
      "type": "p",
-     "html": "Je vriend laat horen hoe een vel papier donder kan maken. Jij krijgt meteen een idee voor de scène."
+     "html": "Je vriend laat horen hoe een vel papier als donder kan klinken. Jij krijgt meteen een idee voor de scène."
     },
     {
      "type": "q",
@@ -978,20 +992,21 @@
      "options": [
       {
        "key": "A",
-       "text": "Je vertelt je idee meteen en praat door zijn uitleg heen.",
-       "explanation": "Je bent enthousiast, maar je vriend krijgt zo weinig ruimte om zijn idee af te maken. Luister eerst. Daarna kun jij jouw idee vertellen."
+       "text": "Je vertelt meteen je idee en praat door zijn uitleg heen.",
+       "explanation": "Je bent enthousiast, en dat is fijn. Maar zo kan hij zijn idee niet afmaken. Dan voelt het alsof jouw idee belangrijker is."
       },
       {
        "key": "B",
-       "text": "Je laat hem uitpraten en vraagt daarna: “Zal ik vertellen wat ik hierbij voor me zie?”",
-       "explanation": "Je geeft zijn idee aandacht en maakt daarna ruimte voor jouw idee. Zo kunnen jullie voortbouwen op wat de ander heeft bedacht."
+       "text": "Je laat hem uitpraten. Dan vraag je: “Mag ik vertellen wat ik erbij zie?”",
+       "explanation": "Eerst krijgt zijn idee aandacht, daarna het jouwe. Zo kunnen jullie op elkaars ideeën verder bouwen."
       },
       {
        "key": "C",
-       "text": "Je neemt het papier over om te laten zien hoe jij het doet.",
-       "explanation": "Misschien heb jij ook een manier bedacht. Laat je vriend eerst zijn idee laten horen. Vraag daarna of je ook iets mag proberen."
+       "text": "Je pakt het papier om te laten zien hoe jij het zou doen.",
+       "explanation": "Je wilt iets laten zien, maar je neemt het van hem over. Laat hem eerst zijn idee afmaken. Vraag daarna of jij ook mag."
       }
-     ]
+     ],
+     "takeaway": "Eerst luisteren, dan vertellen. Zo krijgt ieder idee een kans."
     },
     {
      "type": "h",
@@ -999,15 +1014,15 @@
     },
     {
      "type": "p",
-     "html": "Bewaar jullie filmpje op het apparaat. Vraag toestemming voordat je iemand filmt. Ook iemand die eerst wel wilde, kan later vragen om te stoppen."
+     "html": "Vraag toestemming voordat je iemand filmt. Ook wie eerst ja zei, mag later vragen om te stoppen."
     },
     {
      "type": "p",
-     "html": "<strong>Of je iets mag delen en met wie, bespreek je met een ouder of verzorger.</strong> Vraag ook toestemming van de mensen die in beeld of te horen zijn. Plaats hun filmpje niet zomaar op internet."
+     "html": "<strong>Wil je een filmpje delen? Bespreek dat eerst met een ouder.</strong> Vraag ook toestemming aan iedereen die je ziet of hoort. Zet een filmpje van een ander nooit zomaar op internet."
     },
     {
      "type": "p",
-     "html": "Als iets in een gesprek onveilig of heel vervelend voelt, hoef je het niet alleen op te lossen. Vraag hulp aan een ouder of een andere volwassene die je vertrouwt."
+     "html": "Voelt iets onveilig of heel vervelend? Vraag hulp aan een volwassene die je vertrouwt."
     },
     {
      "type": "h",
@@ -1015,24 +1030,24 @@
     },
     {
      "type": "sub",
-     "text": "Je hebt vier manieren geoefend"
+     "text": "Je hebt vier soorten vragen geoefend"
     },
     {
      "type": "list",
      "items": [
-      " <strong>Begrijpen:</strong> “Wat vind je niet fijn aan wat ik deed?”",
-      " <strong>Een grens begrijpen:</strong> “Wat vond je vervelend?” Stop eerst als iemand daarom vraagt.",
-      " <strong>Passend helpen:</strong> “Wil je zelf proberen, een aanwijzing of samen kijken?”",
-      " <strong>Samen iets bedenken:</strong> “Wat lijkt jou leuk, en hoe kunnen we onze ideeën combineren?”"
+      "<strong>Begrijpen:</strong> “Wat vind je niet fijn aan wat ik deed?”",
+      "<strong>Een grens snappen:</strong> “Wat vond je vervelend?” Maar stop eerst als iemand daarom vraagt.",
+      "<strong>Goed helpen:</strong> “Wil je het zelf doen, een hint, of samen kijken?”",
+      "<strong>Samen iets bedenken:</strong> “Wat lijkt jou leuk? Hoe combineren we onze ideeën?”"
      ]
     },
     {
      "type": "p",
-     "html": "Je hoeft niet alle vragen te onthouden. Kies een vraag die past, luister naar het antwoord en vertel ook wat jij wilt."
+     "html": "Je hoeft ze niet allemaal te onthouden. Kies een vraag die past. Luister naar het antwoord. En vertel ook wat jij wilt."
     },
     {
      "type": "p",
-     "html": "Met een vraag ontdek ik meer. Door te luisteren kunnen we samen verder."
+     "html": "<strong>Met een vraag ontdek ik meer. Door te luisteren, komen we samen verder.</strong>"
     }
    ]
   },
@@ -1041,7 +1056,7 @@
    "blocks": [
     {
      "type": "p",
-     "html": "Maak eerst stap 1 van een situatie. Lees daarna de nieuwe informatie en maak stap 2. Je kunt het onderste deel met een vel papier afdekken totdat je eraan toe bent. De uitleg bij alle keuzes staat in het aparte antwoorddeel. De extra situaties mag je ook proberen; op papier kies je zelf waarmee je verder oefent."
+     "html": "Elke situatie heeft twee stappen. Kies eerst bij stap 1. Daarna krijg je nieuwe informatie en kies je bij stap 2."
     },
     {
      "type": "h",
@@ -1049,29 +1064,34 @@
     },
     {
      "type": "p",
-     "html": "Noor vertelt over haar dag: ze maakte een strip af, speelde met haar buurjongen en leerde een truc met haar skateboard. Bij één poging viel ze. Haar knie deed even pijn. Later zegt ze: “Mijn hele dag was mislukt.”"
+     "html": "Noor maakte vandaag een strip af. Ze speelde met haar buurjongen. En ze leerde een truc op haar skateboard. Bij één poging viel ze. Haar knie deed even pijn."
+    },
+    {
+     "type": "p",
+     "html": "’s Avonds zegt ze: “Mijn hele dag was mislukt.”"
     },
     {
      "type": "q",
      "id": "O25",
-     "prompt": "Welke beschrijving past bij alles wat je hebt gelezen?",
+     "prompt": "Welke beschrijving klopt met alles wat er gebeurde?",
      "options": [
       {
        "key": "A",
-       "text": "Noor heeft een vervelend moment gehad én dingen gedaan waar ze plezier in had.",
-       "explanation": "Dit neemt de fijne momenten én de val mee."
+       "text": "Noor had een vervelend moment. Maar ze deed ook veel leuke dingen.",
+       "explanation": "Deze beschrijving ziet de stip én de witte ruimte. De val was echt vervelend. De strip, het spelen en de truc waren er ook. Allebei hoort bij haar dag."
       },
       {
        "key": "B",
-       "text": "De hele dag was mislukt, want Noor is gevallen.",
-       "explanation": "Dit maakt één moment tot de hele dag."
+       "text": "Haar dag was mislukt, want ze is gevallen.",
+       "explanation": "Hier wordt één moment de hele dag. Dat is de stip die alle aandacht krijgt. Maar Noor deed die dag ook drie leuke dingen."
       },
       {
        "key": "C",
-       "text": "De val doet er niet toe, want de rest was leuk.",
-       "explanation": "De val hoort er ook bij. Iets fijns wist pijn niet uit."
+       "text": "Ze moet niet zeuren over die val, de rest was toch leuk.",
+       "explanation": "De val deed echt pijn. Dat mag ze vervelend vinden. Kijken naar het fijne betekent niet dat het vervelende er niet mag zijn."
       }
-     ]
+     ],
+     "takeaway": "Een vervelend moment hoort bij je dag. Het is niet je hele dag."
     },
     {
      "type": "sub",
@@ -1079,29 +1099,30 @@
     },
     {
      "type": "p",
-     "html": "Noor zegt: “Mijn knie voelt weer goed. Ik vind het jammer dat ik viel, maar die truc wil ik nog eens oefenen.”"
+     "html": "Noor zegt: “Mijn knie voelt weer goed. Ik vind het jammer dat ik viel. Maar ik wil die truc nog eens oefenen.”"
     },
     {
      "type": "q",
      "id": "O26",
-     "prompt": "Welke reactie sluit aan bij wat Noor vertelt?",
+     "prompt": "Welke reactie past bij wat Noor nu zegt?",
      "options": [
       {
        "key": "A",
-       "text": "“Je moet die val maar vergeten.”",
-       "explanation": "Vergeten hoeft niet. Ze kan ook leren van die poging."
+       "text": "“Je moet die val maar gewoon vergeten.”",
+       "explanation": "Vergeten hoeft niet. Van een val kun je juist leren. Misschien weet ze nu wat ze anders kan doen. En Noor kijkt zelf al vooruit."
       },
       {
        "key": "B",
-       "text": "“Je hebt al veel geprobeerd. Als je knie goed blijft voelen, kun je rustig verder oefenen.”",
-       "explanation": "Dit geeft ruimte aan haar ervaring en aan een volgende poging."
+       "text": "“Je hebt al veel geleerd. Als je knie goed blijft, kun je rustig verder oefenen.”",
+       "explanation": "Deze reactie ziet wat Noor al kan én wat ze wil. Ze krijgt zin in de volgende poging. Zo help je haar vooruit kijken."
       },
       {
        "key": "C",
-       "text": "“Dan moet je vandaag alles opnieuw doen om de dag goed te maken.”",
-       "explanation": "De fijne delen van haar dag waren er al. Ze hoeft haar dag niet goed te maken."
+       "text": "“Misschien is skateboarden niks voor jou.”",
+       "explanation": "Eén val zegt niets over wat iemand kan. Iedereen die iets nieuws leert, valt weleens. Noor wil het juist blijven proberen."
       }
-     ]
+     ],
+     "takeaway": "Een fout is geen eindpunt. Je kunt ervan leren en verder oefenen."
     },
     {
      "type": "h",
@@ -1109,29 +1130,30 @@
     },
     {
      "type": "p",
-     "html": "Vier kinderen willen een stop-motionfilm maken: een film van veel losse foto’s. Hun statief is stuk. Ze hebben nog een tablet, klei en boeken waarmee de tablet stevig kan staan."
+     "html": "Vier kinderen willen een stop-motionfilm maken. Dat is een film van heel veel losse foto’s achter elkaar. Hun statief is kapot. Ze hebben wel een tablet, klei en een stapel boeken."
     },
     {
      "type": "q",
      "id": "O27",
-     "prompt": "Welke samenvatting gebruikt alle informatie?",
+     "prompt": "Welke gedachte helpt de kinderen verder?",
      "options": [
       {
        "key": "A",
-       "text": "Het statief is stuk, dus de film kan niet worden gemaakt.",
-       "explanation": "Dit laat de andere spullen buiten beeld."
+       "text": "“Het statief is kapot, dus de film gaat niet door.”",
+       "explanation": "Hier kijken ze alleen naar wat kapot is. De lege helft van het glas. Ze vergeten de spullen die ze nog wél hebben."
       },
       {
        "key": "B",
-       "text": "Alles is precies zoals gepland.",
-       "explanation": "Er is echt iets veranderd: het statief is stuk."
+       "text": "“Het statief is kapot. Wat kunnen we met de spullen die we nog hebben?”",
+       "explanation": "Ze zien het probleem én wat er nog is. Met de boeken kunnen ze misschien de tablet laten staan. Zo bedenken ze een oplossing."
       },
       {
        "key": "C",
-       "text": "Een hulpmiddel is stuk. Ze hebben ook spullen waarmee ze een andere opstelling kunnen proberen.",
-       "explanation": "Dit ziet het probleem en de middelen die nog beschikbaar zijn."
+       "text": "“Wie heeft het statief kapotgemaakt?”",
+       "explanation": "Dat willen ze misschien weten. Maar het maakt het statief niet heel. En de film komt er niet dichterbij door."
       }
-     ]
+     ],
+     "takeaway": "Als iets niet lukt, kijk dan naar wat je nog wél hebt."
     },
     {
      "type": "sub",
@@ -1139,37 +1161,42 @@
     },
     {
      "type": "p",
-     "html": "Ze zetten de tablet stevig tussen twee boeken. De eerste foto is scherp, maar een boek staat in beeld."
+     "html": "Ze zetten de tablet stevig tussen twee boeken. De eerste foto is scherp. Maar een boek staat ook in beeld."
     },
     {
      "type": "q",
      "id": "O28",
-     "prompt": "Welke volgende stap gebruikt wat ze nu weten?",
+     "prompt": "Wat is een slimme volgende stap?",
      "options": [
       {
        "key": "A",
-       "text": "Ze proberen de boeken buiten beeld te zetten en maken een nieuwe proeffoto.",
-       "explanation": "De eerste proef geeft informatie waarmee ze de opstelling kunnen verbeteren."
+       "text": "De boeken een stukje verschuiven en een nieuwe proeffoto maken.",
+       "explanation": "De eerste foto liet zien wat er nog niet goed was. Met een kleine aanpassing lossen ze dat op. Zo werkt testen: proberen, kijken, verbeteren."
       },
       {
        "key": "B",
-       "text": "Ze gooien het filmplan weg.",
-       "explanation": "Er werkt al een deel. Ze kunnen eerst een kleine aanpassing proberen."
+       "text": "Stoppen, want het lukt toch niet goed.",
+       "explanation": "Er lukt al veel: de tablet staat stil en de foto is scherp. Alleen het boek moet anders. Daarvoor hoeven ze niet te stoppen."
       },
       {
        "key": "C",
-       "text": "Ze doen alsof het boek niet op de foto staat.",
-       "explanation": "Het boek staat er wel. Ze kunnen iets aan de opstelling veranderen."
+       "text": "Toch maar een nieuw statief kopen.",
+       "explanation": "Dat kan, maar het hoeft niet. Hun eigen oplossing werkt bijna. Een klein stukje verschuiven is sneller dan iets nieuws kopen."
       }
-     ]
+     ],
+     "takeaway": "Een proef die niet helemaal lukt, vertelt je wat je kunt verbeteren."
     },
     {
      "type": "h",
-     "text": "Wat gebeurde er werkelijk?"
+     "text": "Wat gebeurde er echt?"
     },
     {
      "type": "p",
-     "html": "Ravi komt het lokaal binnen. Twee kinderen kijken naar een tablet en lachen. Ravi denkt: “Ze lachen om mij.” Je hebt nog niet gehoord wat de kinderen zeggen."
+     "html": "Ravi komt de klas binnen. Twee kinderen kijken naar een tablet en lachen. Ravi denkt: “Ze lachen om mij.”"
+    },
+    {
+     "type": "p",
+     "html": "Je hebt nog niet gehoord wat de kinderen zeggen."
     },
     {
      "type": "q",
@@ -1179,19 +1206,20 @@
       {
        "key": "A",
        "text": "Ze lachen om Ravi.",
-       "explanation": "Dat is Ravi’s verklaring. Die is nog niet bevestigd."
+       "explanation": "Dat denkt Ravi. Maar het is een gedachte, geen feit. Niemand heeft iets over Ravi gezegd."
       },
       {
        "key": "B",
-       "text": "Ze kijken naar een tablet en lachen. Waarom ze lachen weet je nog niet.",
-       "explanation": "Dit beschrijft wat zichtbaar is en laat de reden nog open."
+       "text": "Ze kijken naar een tablet en lachen. Waarom weet je nog niet.",
+       "explanation": "Dit is precies wat je hebt gezien. Niet meer en niet minder. De reden weet je nog niet. Dat is eerlijk."
       },
       {
        "key": "C",
-       "text": "Ze hebben Ravi niet gezien.",
-       "explanation": "Dat staat niet in het verhaal. Misschien hebben ze hem gezien, misschien niet."
+       "text": "Ze lachen om iets grappigs op de tablet.",
+       "explanation": "Dat is goed mogelijk, en een vriendelijke gedachte. Maar zeker weten doe je het nog niet. Ook dit is een gok."
       }
-     ]
+     ],
+     "takeaway": "Wat je ziet, is een feit. Waarom het gebeurt, is vaak nog een gok."
     },
     {
      "type": "sub",
@@ -1204,24 +1232,25 @@
     {
      "type": "q",
      "id": "O30",
-     "prompt": "Welke uitleg wordt nu door de nieuwe informatie ondersteund?",
+     "prompt": "Wat leert Ravi hiervan?",
      "options": [
       {
        "key": "A",
-       "text": "De kinderen lachten om een filmpje van een hond.",
-       "explanation": "Het filmpje en wat het kind zegt geven hier een concrete verklaring."
+       "text": "Dat hij zijn eerste gedachte kan checken voordat hij die gelooft.",
+       "explanation": "Precies. Ravi dacht: ze lachen om mij. Dat klopte niet. Volgende keer kan hij eerst kijken of vragen. Dan voelt hij zich minder snel rot."
       },
       {
        "key": "B",
-       "text": "Ravi had moeten weten wat er op de tablet stond.",
-       "explanation": "Ravi kon niet weten wat hij nog niet had gezien."
+       "text": "Dat hij nooit meer mag denken dat iemand om hem lacht.",
+       "explanation": "Een gedachte mag je hebben. Je kunt hem alleen onderzoeken voordat je hem gelooft. Soms klopt hij, vaak niet."
       },
       {
        "key": "C",
-       "text": "Iedereen die lacht, bedoelt het altijd vriendelijk.",
-       "explanation": "Dit voorbeeld vertelt iets over deze situatie, niet over iedere lach."
+       "text": "Dat kinderen altijd om filmpjes lachen.",
+       "explanation": "Dat kun je uit één keer niet weten. Het ging deze keer om een filmpje. Een volgende keer kan het iets anders zijn."
       }
-     ]
+     ],
+     "takeaway": "Een gedachte is nog geen feit. Check hem eerst."
     },
     {
      "type": "h",
@@ -1229,29 +1258,30 @@
     },
     {
      "type": "p",
-     "html": "Tijdens een presentatie kijkt Bo naar beneden en zegt niets. Inez denkt: “Bo vindt mijn verhaal saai.”"
+     "html": "Inez geeft een spreekbeurt over planeten. Bo kijkt de hele tijd naar beneden en zegt niets. Inez denkt: “Bo vindt mijn verhaal saai.”"
     },
     {
      "type": "q",
      "id": "O31",
-     "prompt": "Welke beschrijving blijft bij wat bekend is?",
+     "prompt": "Wat weet Inez zeker?",
      "options": [
       {
        "key": "A",
        "text": "Bo vindt het verhaal saai.",
-       "explanation": "Dat is een mogelijke verklaring, geen vastgesteld feit."
+       "explanation": "Dat denkt Inez. Maar het is een gok. Naar beneden kijken kan veel betekenen. Met deze gedachte wordt ze misschien onzeker, zonder reden."
       },
       {
        "key": "B",
        "text": "Bo is vast moe.",
-       "explanation": "Ook moe zijn is hier een gok."
+       "explanation": "Dat is een vriendelijkere gok. Maar het blijft een gok. Inez weet het niet."
       },
       {
        "key": "C",
-       "text": "Bo kijkt naar beneden en is stil. De reden weet je nog niet.",
-       "explanation": "Dit houdt de waarneming en de verklaring uit elkaar."
+       "text": "Bo kijkt naar beneden en is stil. Waarom weet ze nog niet.",
+       "explanation": "Dit is wat ze echt ziet. De reden laat ze open. Zo raakt ze niet van slag door een gedachte die misschien niet klopt."
       }
-     ]
+     ],
+     "takeaway": "Houd wat je ziet en wat je denkt uit elkaar."
     },
     {
      "type": "sub",
@@ -1259,29 +1289,30 @@
     },
     {
      "type": "p",
-     "html": "Na de presentatie laat Bo een blad zien. Hij heeft de namen van de planeten opgeschreven, omdat hij ze wil onthouden."
+     "html": "Na de spreekbeurt laat Bo een blaadje zien. Hij heeft alle planeten opgeschreven. Die wil hij onthouden."
     },
     {
      "type": "q",
      "id": "O32",
-     "prompt": "Wat kun je nu over deze situatie zeggen?",
+     "prompt": "Wat kan Inez hiervan leren?",
      "options": [
       {
        "key": "A",
-       "text": "Wie stil is, luistert altijd goed.",
-       "explanation": "Dat kun je niet uit één situatie afleiden."
+       "text": "Bo luisterde juist heel goed. Haar eerste gedachte klopte niet.",
+       "explanation": "Precies. Bo keek naar beneden omdat hij aan het schrijven was. Hij vond het verhaal zo leuk dat hij het wilde onthouden."
       },
       {
        "key": "B",
-       "text": "Bo schreef mee. Zijn stilte betekende hier niet dat het verhaal hem niets interesseerde.",
-       "explanation": "Het blad geeft nieuwe informatie over wat Bo deed."
+       "text": "Dat iedereen die naar beneden kijkt, aan het schrijven is.",
+       "explanation": "Dat kun je uit één keer niet weten. Bij Bo was het zo. Bij iemand anders kan het iets anders zijn."
       },
       {
        "key": "C",
-       "text": "Inez kan voortaan altijd weten wat Bo denkt.",
-       "explanation": "Ook een volgende keer moet ze weer kijken of vragen."
+       "text": "Dat ze nooit meer op haar publiek moet letten.",
+       "explanation": "Letten op je publiek is juist goed. Ze kan alleen beter niet meteen conclusies trekken. Als ze twijfelt, kan ze het na afloop vragen."
       }
-     ]
+     ],
+     "takeaway": "Wat iemand doet, kan iets heel anders betekenen dan jij denkt."
     },
     {
      "type": "h",
@@ -1289,7 +1320,7 @@
     },
     {
      "type": "p",
-     "html": "Aya en Sem bouwen een knikkerbaan. Sem schuift een bocht opzij. Aya weet niet waarom. Zij wil de baan afmaken en Sem wil nog iets veranderen."
+     "html": "Aya en Sem bouwen een knikkerbaan. Sem schuift een bocht opzij. Aya weet niet waarom. Ze wil de baan graag afmaken."
     },
     {
      "type": "q",
@@ -1299,19 +1330,20 @@
       {
        "key": "A",
        "text": "“Wat wil je met die bocht veranderen?”",
-       "explanation": "Sem krijgt ruimte om zijn eigen bedoeling uit te leggen."
+       "explanation": "Sem kan zelf vertellen wat zijn plan is. Aya vult niets in. Zo hoort ze de echte reden."
       },
       {
        "key": "B",
-       "text": "“Wil je stoppen of wil je liever tekenen?”",
-       "explanation": "Dit biedt twee verklaringen die Aya zelf al heeft bedacht."
+       "text": "“Vind je mijn bocht niet goed?”",
+       "explanation": "Hier vult Aya al in dat het om háár bocht gaat. Misschien heeft Sem een heel andere reden."
       },
       {
        "key": "C",
-       "text": "“Kun je de bocht meteen terugleggen?”",
-       "explanation": "Dit is een verzoek. De reden blijft onbekend."
+       "text": "“Kun je de bocht terugleggen?”",
+       "explanation": "Dit is geen vraag om te begrijpen. Het is een verzoek. Ze weet daarna nog steeds niet waarom Sem hem verschoof."
       }
-     ]
+     ],
+     "takeaway": "Vraag naar het plan van de ander, in plaats van het zelf in te vullen."
     },
     {
      "type": "sub",
@@ -1319,29 +1351,30 @@
     },
     {
      "type": "p",
-     "html": "Sem zegt: “De knikker vliegt hier van de baan. Ik wil de bocht wat flauwer maken.” Aya wil dat het einde wel op dezelfde plek blijft."
+     "html": "Sem zegt: “De knikker vliegt hier uit de baan. Ik wil de bocht minder scherp maken.” Aya wil dat het einde op dezelfde plek blijft."
     },
     {
      "type": "q",
      "id": "O34",
-     "prompt": "Welk voorstel gebruikt wat ze allebei willen?",
+     "prompt": "Welk voorstel past bij wat ze allebei willen?",
      "options": [
       {
        "key": "A",
-       "text": "Ze laten Sem alleen verder bouwen.",
-       "explanation": "Dat gebruikt Aya’s wens om samen af te maken nog niet."
+       "text": "Sem bouwt de bocht om en Aya kijkt toe.",
+       "explanation": "Dan gebeurt wat Sem wil. Maar Aya wilde samen bouwen, en ze wil het einde op dezelfde plek. Daar wordt nu niet aan gedacht."
       },
       {
        "key": "B",
-       "text": "Ze leggen de bocht terug zonder een knikker te laten rollen.",
-       "explanation": "Dan onderzoeken ze Sems ontdekking niet."
+       "text": "Ze leggen de bocht terug zoals hij was.",
+       "explanation": "Dan vliegt de knikker er weer uit. Sem zag een echt probleem. Dat lossen ze zo niet op."
       },
       {
        "key": "C",
-       "text": "Ze proberen een flauwere bocht en testen of de knikker bij hetzelfde einde komt.",
-       "explanation": "Ze testen Sems oplossing én letten op Aya’s wens."
+       "text": "Ze maken samen een minder scherpe bocht en testen of de knikker bij het einde komt.",
+       "explanation": "Hiermee lossen ze Sems probleem op én letten ze op Aya’s wens. En door te testen zien ze of het werkt."
       }
-     ]
+     ],
+     "takeaway": "Als je allebei zegt wat je wilt, vind je vaak een oplossing voor allebei."
     },
     {
      "type": "h",
@@ -1349,29 +1382,30 @@
     },
     {
      "type": "p",
-     "html": "Liv kijkt naar haar maquette: een klein model van een huis. Ze zucht. Dani wil helpen, maar weet niet waarmee."
+     "html": "Liv bouwt een maquette. Dat is een klein model van een huis. Ze zucht. Dani wil helpen, maar weet niet hoe."
     },
     {
      "type": "q",
      "id": "O35",
-     "prompt": "Met welke vraag ontdekt Dani het beste wat Liv nodig heeft?",
+     "prompt": "Met welke vraag ontdekt Dani wat Liv nodig heeft?",
      "options": [
       {
        "key": "A",
-       "text": "“Zal ik het hele dak voor je maken?”",
-       "explanation": "Dani vult al in dat het dak het probleem is."
+       "text": "“Zal ik het dak voor je maken?”",
+       "explanation": "Dani denkt al te weten dat het dak het probleem is. Misschien klopt dat niet. En misschien wil Liv het juist zelf maken."
       },
       {
        "key": "B",
-       "text": "“Waar loop je vast, en welke hulp zou je fijn vinden?”",
-       "explanation": "Liv kan vertellen wat er speelt en welke hulp past."
+       "text": "“Waar loop je vast? En wat voor hulp zou je fijn vinden?”",
+       "explanation": "Liv kan zelf vertellen wat er mis is. En welke hulp ze wil. Dan helpt Dani precies goed."
       },
       {
        "key": "C",
-       "text": "“Vind je dit huis ook veel te moeilijk?”",
-       "explanation": "Deze vraag stuurt naar Dani’s verklaring."
+       "text": "“Vind je het te moeilijk?”",
+       "explanation": "Dani vult in dat Liv het te moeilijk vindt. Dat kan als een rotopmerking voelen. Misschien is er iets heel anders aan de hand."
       }
-     ]
+     ],
+     "takeaway": "De beste hulp begint met een vraag."
     },
     {
      "type": "sub",
@@ -1379,60 +1413,62 @@
     },
     {
      "type": "p",
-     "html": "Liv zegt: “Ik kan het dak wel maken. Maar het zakt weg terwijl de lijm droogt. Wil je het heel even vasthouden?”"
+     "html": "Liv zegt: “Ik kan het dak wel maken. Maar het zakt weg terwijl de lijm droogt. Wil je het even vasthouden?”"
     },
     {
      "type": "q",
      "id": "O36",
-     "prompt": "Welke hulp past bij Livs antwoord?",
+     "prompt": "Welke hulp past bij wat Liv vraagt?",
      "options": [
       {
        "key": "A",
        "text": "Dani houdt het dak even vast terwijl de lijm droogt.",
-       "explanation": "Deze hulp sluit direct aan op wat Liv vraagt."
+       "explanation": "Dat is precies wat Liv vroeg. Ze maakt het dak zelf, Dani helpt alleen even. Zo blijft het haar maquette."
       },
       {
        "key": "B",
-       "text": "Dani maakt zonder overleg een nieuw dak.",
-       "explanation": "Liv zei dat ze het dak zelf kan maken."
+       "text": "Dani maakt een nieuw dak dat beter blijft zitten.",
+       "explanation": "Liv zei dat ze het dak zelf kan maken. Dani neemt dan iets over wat Liv zelf wil doen."
       },
       {
        "key": "C",
-       "text": "Dani legt uit hoe Liv muren moet knippen.",
-       "explanation": "Livs vraag gaat over het dak vasthouden, niet over knippen."
+       "text": "Dani geeft sterkere lijm, zodat Liv het zelf kan.",
+       "explanation": "Goed bedacht, maar Liv vroeg iets anders. Ze vroeg om vasthouden. Je kunt het idee wel voorstellen: “Wil je ook andere lijm proberen?”"
       }
-     ]
+     ],
+     "takeaway": "Help zoals de ander vraagt. Heb je een ander idee? Stel het dan voor."
     },
     {
      "type": "h",
-     "text": "Nog één: een andere middag",
+     "text": "Een andere middag",
      "extra": true
     },
     {
      "type": "p",
-     "html": "Het buitenzwembad is dicht. Mika baalt. Hij is met zijn neef bij oma. Ze hebben een bal, een schaduwrijk grasveld en de hele middag samen."
+     "html": "Het buitenzwembad is dicht. Mika baalt. Hij is met zijn neef bij oma. Ze hebben een bal, een grasveld in de schaduw en de hele middag samen."
     },
     {
      "type": "q",
      "id": "O37",
-     "prompt": "Welke gedachte neemt de hele situatie mee?",
+     "prompt": "Welke gedachte helpt Mika om er toch een fijne middag van te maken?",
      "options": [
       {
        "key": "A",
-       "text": "Zwemmen kan niet, maar samen spelen kan nog wel.",
-       "explanation": "Dit erkent wat niet kan en ziet wat nog wel kan."
+       "text": "“Zwemmen kan niet. Maar met de bal kunnen we wel iets leuks doen.”",
+       "explanation": "Mika ziet wat niet kan én wat nog wel kan. Hij mag balen over het zwembad. En hij ziet een nieuwe mogelijkheid."
       },
       {
        "key": "B",
-       "text": "Nu kan de middag niet meer leuk worden.",
-       "explanation": "Het zwembad is maar één mogelijkheid."
+       "text": "“De middag is verpest.”",
+       "explanation": "Het zwembad was maar één mogelijkheid. Er is nog een bal, een grasveld en zijn neef. Als hij alleen aan het zwembad denkt, mist hij dat allemaal."
       },
       {
        "key": "C",
-       "text": "Mika mag niet balen, want hij is bij oma.",
-       "explanation": "Balen en iets fijns doen kunnen naast elkaar bestaan."
+       "text": "“Ik mag niet balen, want ik ben bij oma.”",
+       "explanation": "Balen mag. Je kunt balen én daarna iets leuks doen. Die twee kunnen tegelijk."
       }
-     ]
+     ],
+     "takeaway": "Iets kan niet doorgaan. Dan kun je kijken wat wél kan."
     },
     {
      "type": "sub",
@@ -1440,60 +1476,62 @@
     },
     {
      "type": "p",
-     "html": "Zijn neef vertelt dat hij graag een balspel wil leren. Mika kent een spel dat op het gras kan."
+     "html": "Zijn neef wil graag een balspel leren. Mika kent een spel dat goed op het gras kan."
     },
     {
      "type": "q",
      "id": "O38",
-     "prompt": "Welke stap past bij die informatie?",
+     "prompt": "Wat is een goede volgende stap?",
      "options": [
       {
        "key": "A",
-       "text": "Mika blijft alleen naar het hek van het zwembad kijken.",
-       "explanation": "Dat gebruikt de nieuwe mogelijkheid nog niet."
+       "text": "Mika blijft mopperen over het zwembad.",
+       "explanation": "Dat is begrijpelijk, maar zo mist hij een leuke middag. Zijn neef wil juist iets met hem doen."
       },
       {
        "key": "B",
-       "text": "Mika vraagt of zijn neef dat balspel samen wil proberen.",
-       "explanation": "Dit maakt een concreet plan met wat er beschikbaar is."
+       "text": "Mika vraagt of zijn neef het balspel wil leren.",
+       "explanation": "Mika gebruikt wat er is: een bal, gras en een neef die wil spelen. Zo wordt het toch een fijne middag."
       },
       {
        "key": "C",
-       "text": "Mika zegt dat ze moeten doen alsof ze zwemmen.",
-       "explanation": "Dat hoeft niet. Er is een echt ander spel mogelijk."
+       "text": "Mika speelt alleen op zijn tablet.",
+       "explanation": "Dan doet hij niets met de wens van zijn neef. En samen spelen is vaak leuker dan alleen."
       }
-     ]
+     ],
+     "takeaway": "Een nieuwe mogelijkheid zie je pas als je ernaar kijkt."
     },
     {
      "type": "h",
-     "text": "Nog één: geen antwoord",
+     "text": "Geen antwoord",
      "extra": true
     },
     {
      "type": "p",
-     "html": "Mila zwaait naar Timo op het plein. Timo loopt door. Mila denkt dat Timo boos is."
+     "html": "Mila zwaait naar Timo op het plein. Timo loopt gewoon door. Mila denkt: “Timo is boos op mij.”"
     },
     {
      "type": "q",
      "id": "O39",
-     "prompt": "Wat weet je zeker?",
+     "prompt": "Wat weet Mila zeker?",
      "options": [
       {
        "key": "A",
-       "text": "Timo negeert Mila expres.",
-       "explanation": "Zijn bedoeling is niet bekend."
+       "text": "Timo negeert haar expres.",
+       "explanation": "Dat is een gok. Mila weet niet wat Timo denkt. Ze ziet alleen dat hij doorloopt."
       },
       {
        "key": "B",
        "text": "Timo is boos.",
-       "explanation": "Ook dat is nog niet bekend."
+       "explanation": "Ook dat is een gok. Als Mila dit gelooft, gaat ze zich misschien rot voelen. Terwijl ze het niet zeker weet."
       },
       {
        "key": "C",
-       "text": "Timo liep door. Je weet nog niet of hij Mila zag.",
-       "explanation": "Dit beschrijft het gedrag zonder de reden in te vullen."
+       "text": "Timo liep door. Of hij haar zag, weet ze niet.",
+       "explanation": "Dit is wat Mila echt zag. De reden weet ze nog niet. Die kan ze later aan Timo vragen."
       }
-     ]
+     ],
+     "takeaway": "Iemand reageert niet? Je weet nog niet waarom."
     },
     {
      "type": "sub",
@@ -1506,33 +1544,34 @@
     {
      "type": "q",
      "id": "O40",
-     "prompt": "Wat betekent deze informatie?",
+     "prompt": "Wat kan Mila hiervan leren?",
      "options": [
       {
        "key": "A",
-       "text": "Timo geeft een andere verklaring voor het doorlopen.",
-       "explanation": "Zijn uitleg past bij iets wat Mila nog niet wist."
+       "text": "Er was een heel andere reden dan zij dacht.",
+       "explanation": "Precies. Mila dacht dat Timo boos was. Maar hij zocht zijn lens en zag haar niet. Haar gedachte was geen feit."
       },
       {
        "key": "B",
-       "text": "Timo ziet nooit iemand zwaaien.",
-       "explanation": "Eén keer vertelt niets over altijd."
+       "text": "Timo let nooit goed op.",
+       "explanation": "Eén keer zegt niets over altijd. Deze keer was hij iets kwijt."
       },
       {
        "key": "C",
-       "text": "Mila mag nooit meer denken dat iemand boos is.",
-       "explanation": "Een gedachte mag er zijn. Je kunt haar onderzoeken."
+       "text": "Ze had zich voor niks zorgen gemaakt, dus ze moet nooit meer piekeren.",
+       "explanation": "Gedachten komen vanzelf, dat is normaal. Maar ze kan ze checken. Door te vragen, kreeg ze het echte antwoord."
       }
-     ]
+     ],
+     "takeaway": "Je eerste gedachte kan heel anders zijn dan wat er echt is."
     },
     {
      "type": "h",
-     "text": "Nog één: het spel ligt stil",
+     "text": "Het spel ligt stil",
      "extra": true
     },
     {
      "type": "p",
-     "html": "Tijdens een zelfbedacht bordspel legt Yara haar pion neer. “Zo wil ik niet verder.” Amir wil begrijpen wat zij bedoelt."
+     "html": "Yara en Amir spelen een zelfbedacht bordspel. Yara legt haar pion neer. “Zo wil ik niet verder.” Amir wil snappen wat ze bedoelt."
     },
     {
      "type": "q",
@@ -1541,20 +1580,21 @@
      "options": [
       {
        "key": "A",
-       "text": "“Wil je iets zeggen over de regels?”",
-       "explanation": "Dit kan een begin zijn, maar beperkt haar antwoord al tot regels."
+       "text": "“Wat wil je anders aan het spel?”",
+       "explanation": "Yara kan zelf vertellen wat haar dwarszit. Amir vult niets voor haar in."
       },
       {
        "key": "B",
-       "text": "“Welk deel van het spel wil je anders, en waarom?”",
-       "explanation": "Hier kan Yara zelf vertellen wat haar dwarszit."
+       "text": "“Je kunt gewoon niet tegen je verlies, hè?”",
+       "explanation": "Amir vult hier zelf de reden in. En dat ook nog op een vervelende manier. Yara wil dan waarschijnlijk niets meer uitleggen."
       },
       {
        "key": "C",
-       "text": "“Je vindt verliezen vervelend, toch?”",
-       "explanation": "Amir geeft de verklaring zelf al."
+       "text": "“Zullen we dan maar stoppen?”",
+       "explanation": "Misschien wil Yara helemaal niet stoppen. Ze wil alleen iets anders. Vraag eerst wat ze bedoelt."
       }
-     ]
+     ],
+     "takeaway": "Een open vraag geeft de ander de ruimte om zelf te vertellen."
     },
     {
      "type": "sub",
@@ -1562,29 +1602,30 @@
     },
     {
      "type": "p",
-     "html": "Yara zegt: “Ik mag steeds pas als laatste kiezen. Ik wil ook een keer als eerste.” Amir wil graag het spel uitspelen."
+     "html": "Yara zegt: “Ik ben steeds als laatste aan de beurt. Ik wil ook een keer als eerste.” Amir wil het spel graag uitspelen."
     },
     {
      "type": "q",
      "id": "O42",
-     "prompt": "Welk voorstel houdt rekening met hun beide wensen?",
+     "prompt": "Welk voorstel past bij wat ze allebei willen?",
      "options": [
       {
        "key": "A",
-       "text": "Amir gaat alleen verder.",
-       "explanation": "Dan spelen ze niet samen uit."
+       "text": "Amir speelt alleen verder.",
+       "explanation": "Dan speelt Amir het uit, maar niet samen met Yara. En aan haar wens is niets gedaan."
       },
       {
        "key": "B",
-       "text": "Yara moet helemaal stoppen.",
-       "explanation": "Stoppen is niet de wens die Yara benoemde."
+       "text": "Ze stoppen met het spel.",
+       "explanation": "Dat wilde geen van beiden. Yara wilde alleen een keer beginnen. Amir wilde uitspelen."
       },
       {
        "key": "C",
-       "text": "Ze spreken af om de eerste beurt te laten wisselen en spelen daarna verder.",
-       "explanation": "Dit gebruikt haar vraag en laat hen verder spelen."
+       "text": "Ze spreken af dat ze om de beurt mogen beginnen, en spelen verder.",
+       "explanation": "Yara krijgt haar beurt als eerste, en Amir kan het spel uitspelen. Zo krijgen ze allebei wat ze wilden."
       }
-     ]
+     ],
+     "takeaway": "Als je weet wat de ander wil, kun je samen een oplossing vinden."
     }
    ],
    "kind": "practice"
@@ -1594,21 +1635,29 @@
   "cards": [
    {
     "title": "Ik kijk naar het hele plaatje.",
-    "text": "Kijk nog eens naar alle informatie. Wat is er naast het lastige moment ook gebeurd? Welke mogelijkheid is er nog?",
+    "text": "Kijk naar alles wat er gebeurde. Wat ging er naast het lastige moment ook goed? Wat kan er nog wel?",
     "items": []
    },
    {
     "title": "Een gedachte is nog geen feit.",
-    "text": "Vraag je af: heb ik dit gezien of gehoord, of is het een verklaring die ik zelf bedenk?",
+    "text": "Vraag jezelf af: heb ik dit echt gezien of gehoord? Of is het iets wat ik zelf bedenk?",
     "items": []
    },
    {
     "title": "Ik vraag voordat ik invul.",
-    "text": "Zoek een vraag waarop de ander zijn eigen antwoord kan geven. Gebruik dat antwoord voor je volgende stap.",
+    "text": "Stel een vraag waarop de ander zelf iets kan vertellen. Luister naar het antwoord. Gebruik dat voor je volgende stap.",
     "items": []
    }
   ],
-  "tool": null
+  "tool": {
+   "title": "De Verrekijker",
+   "text": "Een herinnering aan wat je hebt ontdekt:",
+   "items": [
+    "Ik zie het hele plaatje. Eén moment is niet mijn hele dag.",
+    "Ik check mijn gedachten. Wat ik denk, is nog niet altijd waar.",
+    "Ik vraag en luister. Zo ontdek ik wat de ander bedoelt."
+   ]
+  }
  },
  "parent_info": [
   {
@@ -1617,27 +1666,27 @@
   },
   {
    "type": "p",
-   "text": "Deze les is gemaakt voor kinderen van 8 tot 12 jaar. Je oefent met aandacht, verschillende verklaringen en vragen stellen. Je mag rustig lezen, alle uitleg bekijken en hulp vragen bij een woord."
+   "text": "Deze les is gemaakt voor kinderen van 8 tot 12 jaar. Je oefent met drie dingen: waar je aandacht aan geeft, het verschil tussen een gedachte en een feit, en vragen stellen."
   },
   {
    "type": "p",
-   "text": "Er is geen tijdslimiet en je krijgt geen cijfer. Je kunt ieder hoofdstuk apart doen. Deze les biedt oefening en uitleg; het is geen test van je karakter en geen behandeling."
+   "text": "Er is geen tijdslimiet en je krijgt geen cijfer. Je kunt elk hoofdstuk apart doen. Deze les is oefening en uitleg. Het is geen test en geen behandeling."
   },
   {
    "type": "p",
-   "text": "De stip en het glas zijn voorbeelden waarmee je een manier van kijken onderzoekt. Een eerste keuze krijgt geen cijfer. In het voetbalverhaal zie je een mogelijk vervolg, pak je een denktool en mag je opnieuw kiezen. Andere mensen kunnen in het echt anders reageren."
+   "text": "Bij elke vraag lees je de uitleg bij alle antwoorden. Ook bij de antwoorden die je niet koos. Daar leer je het meeste van."
   },
   {
    "type": "p",
-   "text": "De denk-rugzak is beschikbaar in deze les. Een hoofdstukvinkje betekent dat de schermen zijn doorlopen, niet dat een vaardigheid gemeten is."
+   "text": "De stip, de vormen en het glas zijn voorbeelden. Ze laten zien dat je zelf kunt kiezen waar je naar kijkt. Dat betekent niet dat vervelende dingen er niet mogen zijn."
   },
   {
    "type": "p",
-   "text": "Een ouder kan samen lezen. Laat het kind eerst zelf kijken en kiezen. Vraag daarna wat het van de uitleg vindt."
+   "text": "Een ouder kan meelezen. Laat het kind eerst zelf kiezen. Praat daarna samen over de uitleg."
   },
   {
    "type": "p",
-   "text": "Je hoeft geen naam, leeftijd of persoonlijk verhaal in te vullen. De les gebruikt verzonnen situaties."
+   "text": "Je hoeft geen naam, leeftijd of persoonlijk verhaal in te vullen. De situaties zijn verzonnen."
   }
  ]
 }

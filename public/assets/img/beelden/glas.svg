@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" role="img" aria-label="Een glas dat precies tot de helft gevuld is met water">
+<defs><clipPath id="g"><path d="M48 30h104l-12 180a10 10 0 0 1-10 9H70a10 10 0 0 1-10-9z"/></clipPath></defs>
+<rect x="30" y="124" width="140" height="110" fill="#4DA3FF" opacity=".85" clip-path="url(#g)"/>
+<path d="M54 124h92" stroke="#2C7FD6" stroke-width="3"/>
+<path d="M48 30h104l-12 180a10 10 0 0 1-10 9H70a10 10 0 0 1-10-9z" fill="none" stroke="#1D2B5C" stroke-width="4" stroke-linejoin="round"/>
+<path d="M70 50l6 120" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+</svg>

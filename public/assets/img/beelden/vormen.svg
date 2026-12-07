@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Een mix van ronde en hoekige vormen">
+<rect x="4" y="4" width="392" height="212" rx="18" fill="#FFF9F0" stroke="#1D2B5C" stroke-width="3"/>
+<g stroke="#1D2B5C" stroke-width="3" stroke-linejoin="round">
+<circle cx="70" cy="70" r="30" fill="#4DA3FF"/>
+<rect x="150" y="40" width="58" height="58" rx="4" fill="#FFC845"/>
+<path d="M300 38l36 62h-72z" fill="#FF6B5B"/>
+<ellipse cx="110" cy="160" rx="42" ry="26" fill="#19B5A5"/>
+<path d="M200 135l30 18v34l-30 18-30-18v-34z" fill="#7B61FF"/>
+<circle cx="320" cy="160" r="28" fill="#FFC845"/>
+</g></svg>
